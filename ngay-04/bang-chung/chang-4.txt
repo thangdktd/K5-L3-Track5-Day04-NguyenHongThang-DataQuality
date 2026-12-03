@@ -1,0 +1,120 @@
+# Hồ sơ: du-lieu\chuyen_di_tuan48.csv
+Số dòng: 363
+
+| cột | rỗng | số giá trị khác nhau | min | max |
+|---|---|---|---|---|
+| chuyen_id | 0 | 360 | CX48001 | CX48360 |
+| dat_luc | 0 | 346 | 2026-11-23 06:01 | 2026-11-29 22:55 |
+| doi_tac_id | 269 | 3 | HK02 | TT03 |
+| ghi_nhan_luc | 0 | 353 | 2026-11-23 06:33 | 2026-11-29 23:25 |
+| gia_cuoc_vnd | 35 | 129 | -145000 | 160000 |
+| hanh_khach_id | 0 | 292 | HK00001 | HK00900 |
+| kenh | 0 | 5 | Doi tac | ung_dung |
+| ket_thuc_luc | 29 | 328 | 2026-11-23 06:18 | 2026-12-29 19:43 |
+| ma_khuyen_mai | 360 | 1 | FREE100 | FREE100 |
+| tai_xe_id | 4 | 61 | TX0001 | TX0060 |
+| trang_thai | 0 | 3 | hoan thanh | huy |
+
+# Hồ sơ: du-lieu\thanh_toan_tuan48.csv
+Số dòng: 322
+
+| cột | rỗng | số giá trị khác nhau | min | max |
+|---|---|---|---|---|
+| chuyen_id | 0 | 322 | CX48001 | CX48360 |
+| don_vi | 0 | 2 | VND | nghin_VND |
+| so_tien | 0 | 137 | 26 | 160000 |
+| thanh_toan_id | 0 | 322 | TT480001 | TT480322 |
+| thoi_diem | 0 | 319 | 2026-11-23 06:18 | 2026-12-29 19:43 |
+| trang_thai | 0 | 1 | thanh_cong | thanh_cong |
+
+## Phạm vi đo
+- Mốc trích cung cấp: 2026-11-30 06:00.
+
+## Phát hiện theo chiều
+- Chính xác: 0 lỗi, 4 nghi vấn
+- Đầy đủ: 10 lỗi, 0 nghi vấn
+- Nhất quán: 7 lỗi, 0 nghi vấn
+- Kịp thời: 18 lỗi, 0 nghi vấn
+- Duy nhất: 8 lỗi, 0 nghi vấn
+- Hợp lệ: 27 lỗi, 0 nghi vấn
+
+## Chi tiết (số dòng dữ liệu, không tính dòng tiêu đề; TT: là file thanh toán)
+| dòng | chiều | mức | cột | mô tả |
+|---|---|---|---|---|
+| 182 | Duy nhất | LOI | chuyen_id | CX48142 trùng với dòng 142 |
+| 222 | Duy nhất | LOI | chuyen_id | CX48181 trùng với dòng 181 |
+| 332 | Duy nhất | LOI | chuyen_id | CX48296 trùng với dòng 298 |
+| 2 | Hợp lệ | LOI | trang_thai | 'hoan thanh' ngoài miền ['hoan_thanh', 'huy'] |
+| 12 | Duy nhất | LOI | tai_xe_id | 'TX0041-B' không đúng mã chuẩn TX + 4 số |
+| 23 | Chính xác | GHI_CHU | gia_cuoc_vnd | giá 0 có mã FREE100 hợp lệ |
+| 31 | Duy nhất | LOI | tai_xe_id | 'TX0041-B' không đúng mã chuẩn TX + 4 số |
+| 39 | Nhất quán | LOI | ket_thuc_luc | kết thúc 2026-11-23 20:47 trước đặt 2026-11-23 20:59 |
+| 72 | Duy nhất | LOI | tai_xe_id | 'TX0023-B' không đúng mã chuẩn TX + 4 số |
+| 78 | Đầy đủ | LOI | gia_cuoc_vnd | chuyến hoàn thành thiếu gia_cuoc_vnd |
+| 94 | Duy nhất | LOI | tai_xe_id | 'TX0023-B' không đúng mã chuẩn TX + 4 số |
+| 98 | Đầy đủ | LOI | tai_xe_id | chuyến hoàn thành thiếu tai_xe_id |
+| 104 | Hợp lệ | LOI | gia_cuoc_vnd | giá '-103000' không là số nguyên không âm |
+| 106 | Kịp thời | LOI | ghi_nhan_luc | trễ 38.0 giờ (ngưỡng 2 giờ) |
+| 107 | Kịp thời | LOI | ghi_nhan_luc | trễ 44.0 giờ (ngưỡng 2 giờ) |
+| 108 | Kịp thời | LOI | ghi_nhan_luc | trễ 29.0 giờ (ngưỡng 2 giờ) |
+| 109 | Đầy đủ | LOI | tai_xe_id | chuyến hoàn thành thiếu tai_xe_id |
+| 110 | Kịp thời | LOI | ghi_nhan_luc | trễ 39.0 giờ (ngưỡng 2 giờ) |
+| 114 | Kịp thời | LOI | ghi_nhan_luc | trễ 39.0 giờ (ngưỡng 2 giờ) |
+| 115 | Kịp thời | LOI | ghi_nhan_luc | trễ 48.0 giờ (ngưỡng 2 giờ) |
+| 116 | Kịp thời | LOI | ghi_nhan_luc | trễ 41.0 giờ (ngưỡng 2 giờ) |
+| 119 | Đầy đủ | LOI | tai_xe_id | chuyến hoàn thành thiếu tai_xe_id |
+| 120 | Kịp thời | LOI | ghi_nhan_luc | trễ 29.0 giờ (ngưỡng 2 giờ) |
+| 125 | Đầy đủ | LOI | gia_cuoc_vnd | chuyến hoàn thành thiếu gia_cuoc_vnd |
+| 127 | Kịp thời | LOI | ghi_nhan_luc | trễ 30.0 giờ (ngưỡng 2 giờ) |
+| 129 | Nhất quán | LOI | ket_thuc_luc | kết thúc 2026-11-25 09:45 trước đặt 2026-11-25 10:14 |
+| 130 | Kịp thời | LOI | ghi_nhan_luc | trễ 45.0 giờ (ngưỡng 2 giờ) |
+| 132 | Kịp thời | LOI | ghi_nhan_luc | trễ 44.0 giờ (ngưỡng 2 giờ) |
+| 133 | Kịp thời | LOI | ghi_nhan_luc | trễ 40.0 giờ (ngưỡng 2 giờ) |
+| 136 | Hợp lệ | LOI | kenh | 'Doi tac' ngoài miền ['doanh_nghiep', 'doi_tac', 'ung_dung'] |
+| 139 | Hợp lệ | LOI | trang_thai | 'hoan thanh' ngoài miền ['hoan_thanh', 'huy'] |
+| 140 | Kịp thời | LOI | ghi_nhan_luc | trễ 47.0 giờ (ngưỡng 2 giờ) |
+| 146 | Kịp thời | LOI | ghi_nhan_luc | trễ 41.0 giờ (ngưỡng 2 giờ) |
+| 149 | Kịp thời | LOI | ghi_nhan_luc | trễ 29.0 giờ (ngưỡng 2 giờ) |
+| 150 | Chính xác | NGHI_VAN | gia_cuoc_vnd | giá 105 VND, cần đối chiếu nguồn tính cước |
+| 152 | Kịp thời | LOI | ghi_nhan_luc | trễ 26.0 giờ (ngưỡng 2 giờ) |
+| 153 | Kịp thời | LOI | ghi_nhan_luc | trễ 26.0 giờ (ngưỡng 2 giờ) |
+| 154 | Kịp thời | LOI | ghi_nhan_luc | trễ 37.0 giờ (ngưỡng 2 giờ) |
+| 155 | Hợp lệ | LOI | kenh | 'app' ngoài miền ['doanh_nghiep', 'doi_tac', 'ung_dung'] |
+| 184 | Đầy đủ | LOI | gia_cuoc_vnd | chuyến hoàn thành thiếu gia_cuoc_vnd |
+| 193 | Chính xác | NGHI_VAN | gia_cuoc_vnd | giá 26 VND, cần đối chiếu nguồn tính cước |
+| 197 | Duy nhất | LOI | tai_xe_id | 'TX0023-B' không đúng mã chuẩn TX + 4 số |
+| 207 | Đầy đủ | LOI | gia_cuoc_vnd | chuyến hoàn thành thiếu gia_cuoc_vnd |
+| 218 | Chính xác | GHI_CHU | gia_cuoc_vnd | giá 0 có mã FREE100 hợp lệ |
+| 229 | Đầy đủ | LOI | gia_cuoc_vnd | chuyến hoàn thành thiếu gia_cuoc_vnd |
+| 232 | Chính xác | NGHI_VAN | gia_cuoc_vnd | giá 90 VND, cần đối chiếu nguồn tính cước |
+| 243 | Hợp lệ | LOI | gia_cuoc_vnd | giá '-145000' không là số nguyên không âm |
+| 248 | Hợp lệ | LOI | kenh | 'Doi tac' ngoài miền ['doanh_nghiep', 'doi_tac', 'ung_dung'] |
+| 261 | Hợp lệ | LOI | trang_thai | 'hoan thanh' ngoài miền ['hoan_thanh', 'huy'] |
+| 265 | Hợp lệ | LOI | kenh | 'app' ngoài miền ['doanh_nghiep', 'doi_tac', 'ung_dung'] |
+| 287 | Nhất quán | LOI | ket_thuc_luc | kết thúc 2026-11-28 09:19 trước đặt 2026-11-28 09:57 |
+| 290 | Đầy đủ | LOI | gia_cuoc_vnd | chuyến hoàn thành thiếu gia_cuoc_vnd |
+| 308 | Chính xác | NGHI_VAN | gia_cuoc_vnd | giá 107 VND, cần đối chiếu nguồn tính cước |
+| 321 | Đầy đủ | LOI | tai_xe_id | chuyến hoàn thành thiếu tai_xe_id |
+| 324 | Hợp lệ | LOI | ket_thuc_luc | 2026-12-29 17:21 sau mốc trích |
+| 336 | Nhất quán | LOI | ket_thuc_luc | kết thúc 2026-11-29 22:02 trước đặt 2026-11-29 22:24 |
+| 341 | Chính xác | GHI_CHU | gia_cuoc_vnd | giá 0 có mã FREE100 hợp lệ |
+| 354 | Hợp lệ | LOI | kenh | 'app' ngoài miền ['doanh_nghiep', 'doi_tac', 'ung_dung'] |
+| 357 | Hợp lệ | LOI | ket_thuc_luc | 2026-12-29 19:43 sau mốc trích |
+| TT:10 | Hợp lệ | LOI | don_vi | đơn vị 'nghin_VND' khác VND |
+| TT:34 | Nhất quán | LOI | so_tien | CX48038: thanh toán 103000 lệch giá cước 84000 VND |
+| TT:36 | Hợp lệ | LOI | don_vi | đơn vị 'nghin_VND' khác VND |
+| TT:56 | Hợp lệ | LOI | don_vi | đơn vị 'nghin_VND' khác VND |
+| TT:64 | Hợp lệ | LOI | don_vi | đơn vị 'nghin_VND' khác VND |
+| TT:76 | Hợp lệ | LOI | don_vi | đơn vị 'nghin_VND' khác VND |
+| TT:78 | Hợp lệ | LOI | don_vi | đơn vị 'nghin_VND' khác VND |
+| TT:84 | Nhất quán | LOI | so_tien | CX48096: thanh toán 98000 lệch giá cước 115000 VND |
+| TT:133 | Hợp lệ | LOI | don_vi | đơn vị 'nghin_VND' khác VND |
+| TT:173 | Hợp lệ | LOI | don_vi | đơn vị 'nghin_VND' khác VND |
+| TT:192 | Hợp lệ | LOI | don_vi | đơn vị 'nghin_VND' khác VND |
+| TT:194 | Hợp lệ | LOI | don_vi | đơn vị 'nghin_VND' khác VND |
+| TT:205 | Hợp lệ | LOI | don_vi | đơn vị 'nghin_VND' khác VND |
+| TT:210 | Hợp lệ | LOI | don_vi | đơn vị 'nghin_VND' khác VND |
+| TT:244 | Hợp lệ | LOI | don_vi | đơn vị 'nghin_VND' khác VND |
+| TT:245 | Hợp lệ | LOI | don_vi | đơn vị 'nghin_VND' khác VND |
+| TT:271 | Hợp lệ | LOI | don_vi | đơn vị 'nghin_VND' khác VND |
+| TT:277 | Nhất quán | LOI | so_tien | CX48312: thanh toán 132000 lệch giá cước 142000 VND |

@@ -1,0 +1,13 @@
+SELECT c.doi_tac_id, c.kenh, COUNT(*) AS so_dong,
+       SUM(t.so_tien) AS tong_tho, SUM(1000*t.so_tien) AS tong_vnd,
+       SUM(999*t.so_tien) AS chenh_vnd
+FROM thanh_toan t JOIN chuyen_di c USING (chuyen_id)
+WHERE t.don_vi = 'nghin_VND' AND t.trang_thai = 'thanh_cong'
+  AND c.trang_thai = 'hoan_thanh'
+GROUP BY c.doi_tac_id, c.kenh;
+[('HK02', 'doi_tac', 15, 1512, 1512000, 1510488)]
+
+SELECT SUM(doanh_thu_vnd) FROM doanh_thu_theo_kenh WHERE kenh = 'doi_tac';
+6436512
+
+Tổng tính lại nếu chỉ bù chênh do đơn vị: 7947000 VND

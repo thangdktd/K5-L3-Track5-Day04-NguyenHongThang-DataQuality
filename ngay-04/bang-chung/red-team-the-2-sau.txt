@@ -1,0 +1,32 @@
+# Hồ sơ: red-team-the-2.csv
+Số dòng: 1
+
+| cột | rỗng | số giá trị khác nhau | min | max |
+|---|---|---|---|---|
+| chuyen_id | 0 | 1 | CX48001 | CX48001 |
+| dat_luc | 0 | 1 | 2026-11-23 16:08 | 2026-11-23 16:08 |
+| doi_tac_id | 1 | 0 |  |  |
+| gia_cuoc_vnd | 0 | 1 | 74000 | 74000 |
+| hanh_khach_id | 0 | 1 | HK00732 | HK00732 |
+| kenh | 0 | 1 | ung_dung | ung_dung |
+| ket_thuc_luc | 0 | 1 | 2026-11-23 16:52 | 2026-11-23 16:52 |
+| ma_khuyen_mai | 1 | 0 |  |  |
+| tai_xe_id | 0 | 1 | TX0049 | TX0049 |
+| trang_thai | 0 | 1 | hoan_thanh | hoan_thanh |
+
+## Phạm vi đo
+- Mốc trích cung cấp: 2026-11-30 06:00.
+- Kịp thời: không đo được đầy đủ do thiếu cột ghi_nhan_luc.
+- Đối chiếu cước với khoản thu: không đo được do thiếu CSV thanh toán.
+
+## Phát hiện theo chiều
+- Chính xác: 0 lỗi, 0 nghi vấn
+- Đầy đủ: 0 lỗi, 0 nghi vấn
+- Nhất quán: 0 lỗi, 0 nghi vấn
+- Kịp thời: 0 lỗi, 0 nghi vấn
+- Duy nhất: 0 lỗi, 0 nghi vấn
+- Hợp lệ: 0 lỗi, 0 nghi vấn
+
+## Chi tiết (số dòng dữ liệu, không tính dòng tiêu đề; TT: là file thanh toán)
+| dòng | chiều | mức | cột | mô tả |
+|---|---|---|---|---|

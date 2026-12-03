@@ -1,0 +1,4 @@
+SHA-256 trùng nhau trước và sau các lượt kiểm cục bộ
+abdf88af38f14704753c82c2fcc9603f73cd92ed028892a35260400dc6730fb1  du-lieu/chuyen_di_10_dong.csv
+d871f52ecf1564c210d94414d0860974646588a5e609c03616910b517dcc1f85  du-lieu/chuyen_di_tuan48.csv
+a1a39917fab3968e4a83c92e86d8a9d4adeb5383f18f72cec3badc769640351a  du-lieu/thanh_toan_tuan48.csv

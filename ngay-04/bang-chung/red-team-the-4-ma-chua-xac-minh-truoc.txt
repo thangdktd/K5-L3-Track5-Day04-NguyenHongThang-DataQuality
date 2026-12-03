@@ -1,0 +1,30 @@
+# Hồ sơ: red-team-the-4-ma-chua-xac-minh.csv
+Số dòng: 1 · Thời điểm trích dùng để so: 2026-11-30 06:00
+
+## Hồ sơ cột
+| cột | rỗng | số giá trị khác nhau | min | max |
+|---|---|---|---|---|
+| chuyen_id | 0 | 1 | CX48023 | CX48023 |
+| hanh_khach_id | 0 | 1 | HK00368 | HK00368 |
+| tai_xe_id | 0 | 1 | TX0035 | TX0035 |
+| kenh | 0 | 1 | doanh_nghiep | doanh_nghiep |
+| doi_tac_id | 1 | 0 |  |  |
+| trang_thai | 0 | 1 | hoan_thanh | hoan_thanh |
+| ma_khuyen_mai | 0 | 1 | CHUA_XAC_MINH | CHUA_XAC_MINH |
+| dat_luc | 0 | 1 | 2026-11-23 11:25 | 2026-11-23 11:25 |
+| ket_thuc_luc | 0 | 1 | 2026-11-23 12:02 | 2026-11-23 12:02 |
+| gia_cuoc_vnd | 0 | 1 | 0 | 0 |
+| ghi_nhan_luc | 0 | 1 | 2026-11-23 12:22 | 2026-11-23 12:22 |
+
+## Phát hiện theo chiều
+- Chính xác: 0 lỗi, 0 nghi vấn
+- Đầy đủ: 0 lỗi, 0 nghi vấn
+- Nhất quán: 0 lỗi, 0 nghi vấn
+- Kịp thời: 0 lỗi, 0 nghi vấn
+- Duy nhất: 0 lỗi, 0 nghi vấn
+- Hợp lệ: 0 lỗi, 0 nghi vấn
+
+## Chi tiết (số dòng dữ liệu, không tính dòng tiêu đề; TT: là file thanh toán)
+| dòng | chiều | mức | cột | mô tả |
+|---|---|---|---|---|
+| 1 | Chính xác | GHI_CHU | gia_cuoc_vnd | giá 0 có mã CHUA_XAC_MINH: có vẻ hợp lệ, không tính là lỗi |

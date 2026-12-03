@@ -1,0 +1,33 @@
+# Hồ sơ: du-lieu/thanh_toan_tuan48.csv
+Số dòng: 322
+
+## Hồ sơ cột
+| cột | rỗng | số giá trị khác nhau | min | max |
+|---|---|---|---|---|
+| thanh_toan_id | 0 | 322 | TT480001 | TT480322 |
+| chuyen_id | 0 | 322 | CX48001 | CX48360 |
+| so_tien | 0 | 137 | 26 | 160000 |
+| don_vi | 0 | 2 | VND | nghin_VND |
+| trang_thai | 0 | 1 | thanh_cong | thanh_cong |
+| thoi_diem | 0 | 319 | 2026-11-23 06:18 | 2026-12-29 19:43 |
+
+## Phát hiện theo chiều
+- Chính xác: 0 lỗi, 0 nghi vấn
+- Đầy đủ: 0 lỗi, 0 nghi vấn
+- Nhất quán: 0 lỗi, 0 nghi vấn
+- Kịp thời: 0 lỗi, 0 nghi vấn
+- Duy nhất: 0 lỗi, 0 nghi vấn
+- Hợp lệ: 322 lỗi, 0 nghi vấn
+
+## Chi tiết (số dòng dữ liệu, không tính dòng tiêu đề; TT: là file thanh toán)
+| dòng | chiều | mức | cột | mô tả |
+|---|---|---|---|---|
+| 1 | Hợp lệ | LOI | trang_thai | 'thanh_cong' ngoài danh sách ['hoan_thanh', 'huy'] |
+| 2 | Hợp lệ | LOI | trang_thai | 'thanh_cong' ngoài danh sách ['hoan_thanh', 'huy'] |
+| 3 | Hợp lệ | LOI | trang_thai | 'thanh_cong' ngoài danh sách ['hoan_thanh', 'huy'] |
+| 4 | Hợp lệ | LOI | trang_thai | 'thanh_cong' ngoài danh sách ['hoan_thanh', 'huy'] |
+| 5 | Hợp lệ | LOI | trang_thai | 'thanh_cong' ngoài danh sách ['hoan_thanh', 'huy'] |
+| 6 | Hợp lệ | LOI | trang_thai | 'thanh_cong' ngoài danh sách ['hoan_thanh', 'huy'] |
+| 7 | Hợp lệ | LOI | trang_thai | 'thanh_cong' ngoài danh sách ['hoan_thanh', 'huy'] |
+
+[Trích đầu ra, các dòng áp sai miền trạng thái còn tiếp]

@@ -1,0 +1,16 @@
+ma_quy_tac,cde,chieu,nguong,hanh_dong,muc_do,owner,sla_khoanh_vung_gio,bao_cho
+DQ-R01,chuyen_di.gia_cuoc_vnd,Chính xác,"0 dòng cước dương dưới 5.000 VND mỗi lô, ngưỡng rà soát đề xuất",canh_bao,3,Trưởng khối Vận hành,24,Steward dữ liệu chuyến đi
+DQ-R02,chuyen_di.gia_cuoc_vnd,Đầy đủ,"0 chuyến thiếu giá mỗi lô",cach_ly,2,Trưởng khối Vận hành,8,Tài chính và nhóm Khoa học dữ liệu
+DQ-R03,chuyen_di.trang_thai,Hợp lệ,"0 chuyến ngoài hai giá trị hoan_thanh và huy mỗi lô",chan,1,Trưởng khối Vận hành,2,Marketing và nhóm Khoa học dữ liệu
+DQ-R04,chuyen_di.trang_thai,Nhất quán,"0 chuyến kết thúc trước lúc đặt mỗi lô",cach_ly,2,Trưởng khối Vận hành,8,Steward dữ liệu chuyến đi và Marketing
+DQ-R05,chuyen_di.tai_xe_id,Đầy đủ,"0 chuyến thiếu mã tài xế mỗi lô",cach_ly,2,Trưởng khối Vận hành,8,Steward dữ liệu tài xế và nhóm Khoa học dữ liệu
+DQ-R06,chuyen_di.tai_xe_id,Duy nhất,"0 mã tham chiếu ngoài dạng TX + 4 chữ số mỗi lô",cach_ly,2,Trưởng khối Vận hành,8,Steward dữ liệu tài xế và nhóm Khoa học dữ liệu
+DQ-R07,chuyen_di.gia_cuoc_vnd,Hợp lệ,"0 giá âm hoặc sai kiểu mỗi lô, giá 0 nằm trong miền số",cach_ly,2,Trưởng khối Vận hành,8,Tài chính và nhóm Khoa học dữ liệu
+DQ-R08,chuyen_di.kenh,Hợp lệ,"0 chuyến ngoài ba kênh ung_dung, doi_tac, doanh_nghiep mỗi lô",cach_ly,2,Trưởng khối Vận hành,8,Marketing và Steward dữ liệu chuyến đi
+DQ-R09,thanh_toan.don_vi,Hợp lệ,"0 giao dịch có đơn vị thiếu hoặc khác VND mỗi lô",chan,1,Trưởng khối Tài chính,2,Steward dữ liệu doanh thu và Marketing
+DQ-R10,thanh_toan.so_tien,Nhất quán,"0 giao dịch lệch trên 1.000 VND mỗi lô, dung sai đề xuất",cach_ly,2,Trưởng khối Tài chính,8,Steward dữ liệu doanh thu và Kế toán
+DQ-R11,chuyen_di.ghi_nhan_luc,Kịp thời,"0 chuyến vào kho trễ hơn 2 giờ mỗi lô, SLA độ trễ đề xuất",canh_bao,3,Trưởng khối Vận hành,24,Trưởng Data Engineering và Marketing
+DQ-R12,chuyen_di.chuyen_id,Duy nhất,"0 bản ghi thừa theo mã mỗi lô. Mã có n dòng tính n − 1 vi phạm",chan,1,Trưởng khối Vận hành,2,Marketing và nhóm Khoa học dữ liệu
+DQ-R13,chuyen_di.ket_thuc_luc,Hợp lệ,"0 chuyến có thời điểm kết thúc sau lúc trích mỗi lô",cach_ly,2,Trưởng khối Vận hành,8,Marketing và nhóm Khoa học dữ liệu
+DQ-R14,chuyen_di.ket_thuc_luc,Đầy đủ,"0 chuyến thiếu lúc kết thúc mỗi lô",cach_ly,2,Trưởng khối Vận hành,8,Steward dữ liệu chuyến đi và Marketing
+DQ-R15,thanh_toan.so_tien,Hợp lệ,"0 khoản thu trống, âm hoặc sai kiểu mỗi lô",cach_ly,2,Trưởng khối Tài chính,8,Kế toán và Steward dữ liệu doanh thu

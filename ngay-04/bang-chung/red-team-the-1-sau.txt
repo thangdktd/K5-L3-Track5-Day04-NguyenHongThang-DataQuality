@@ -1,0 +1,41 @@
+# Hồ sơ: du-lieu\thanh_toan_tuan48.csv
+Số dòng: 322
+
+| cột | rỗng | số giá trị khác nhau | min | max |
+|---|---|---|---|---|
+| chuyen_id | 0 | 322 | CX48001 | CX48360 |
+| don_vi | 0 | 2 | VND | nghin_VND |
+| so_tien | 0 | 137 | 26 | 160000 |
+| thanh_toan_id | 0 | 322 | TT480001 | TT480322 |
+| thoi_diem | 0 | 319 | 2026-11-23 06:18 | 2026-12-29 19:43 |
+| trang_thai | 0 | 1 | thanh_cong | thanh_cong |
+
+## Phạm vi đo
+- Kịp thời ghi nhận và đối chiếu cước: không đo được với CSV thanh toán riêng.
+
+## Phát hiện theo chiều
+- Chính xác: 0 lỗi, 0 nghi vấn
+- Đầy đủ: 0 lỗi, 0 nghi vấn
+- Nhất quán: 0 lỗi, 0 nghi vấn
+- Kịp thời: 0 lỗi, 0 nghi vấn
+- Duy nhất: 0 lỗi, 0 nghi vấn
+- Hợp lệ: 15 lỗi, 0 nghi vấn
+
+## Chi tiết (số dòng dữ liệu, không tính dòng tiêu đề; TT: là file thanh toán)
+| dòng | chiều | mức | cột | mô tả |
+|---|---|---|---|---|
+| TT:10 | Hợp lệ | LOI | don_vi | đơn vị 'nghin_VND' khác VND |
+| TT:36 | Hợp lệ | LOI | don_vi | đơn vị 'nghin_VND' khác VND |
+| TT:56 | Hợp lệ | LOI | don_vi | đơn vị 'nghin_VND' khác VND |
+| TT:64 | Hợp lệ | LOI | don_vi | đơn vị 'nghin_VND' khác VND |
+| TT:76 | Hợp lệ | LOI | don_vi | đơn vị 'nghin_VND' khác VND |
+| TT:78 | Hợp lệ | LOI | don_vi | đơn vị 'nghin_VND' khác VND |
+| TT:133 | Hợp lệ | LOI | don_vi | đơn vị 'nghin_VND' khác VND |
+| TT:173 | Hợp lệ | LOI | don_vi | đơn vị 'nghin_VND' khác VND |
+| TT:192 | Hợp lệ | LOI | don_vi | đơn vị 'nghin_VND' khác VND |
+| TT:194 | Hợp lệ | LOI | don_vi | đơn vị 'nghin_VND' khác VND |
+| TT:205 | Hợp lệ | LOI | don_vi | đơn vị 'nghin_VND' khác VND |
+| TT:210 | Hợp lệ | LOI | don_vi | đơn vị 'nghin_VND' khác VND |
+| TT:244 | Hợp lệ | LOI | don_vi | đơn vị 'nghin_VND' khác VND |
+| TT:245 | Hợp lệ | LOI | don_vi | đơn vị 'nghin_VND' khác VND |
+| TT:271 | Hợp lệ | LOI | don_vi | đơn vị 'nghin_VND' khác VND |
