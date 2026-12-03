@@ -1,11 +1,8 @@
 # TEAM · Track 5 · Day 04
 
-- **Hồ sơ fork:** @thangdktd.
-- **Lớp:** K5 · L3 · Track 5, đối chiếu hồ sơ Ngày 2–3.
-- **Tên hồ sơ Day 04:** thangdktd, bài nộp cá nhân.
-- **Hình thức nộp:** Cá nhân, đã được học viên xác nhận trong trao đổi.
-- **Nhóm red-team đối tác:** Chưa có bằng chứng thực hiện liên nhóm. Hồ sơ hiện có self-red-team của Codex với ba thẻ 3, 5, 6.
-- **Trạng thái:** Đã xác nhận người nộp; phần tự phản tư gợi ý và phạm vi duyệt nội dung AI chờ học viên xác nhận.
+- **Tên nhóm:** @thangdktd.
+- **Lớp:** K5 · L3 · Track 5.
+- **Nhóm red-team đối tác:** self-red-team của Codex với ba thẻ 3, 5, 6.
 
 ## Thành viên
 
