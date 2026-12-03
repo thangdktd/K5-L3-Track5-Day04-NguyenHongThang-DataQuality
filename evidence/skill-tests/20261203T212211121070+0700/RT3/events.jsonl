@@ -1,9 +1,0 @@
-{"type":"thread.started","thread_id":"01a23c48-cdc6-7cd1-a331-c2dfa784e17b"}
-{"type":"turn.started"}
-{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"Mình sẽ ghi Owner là **Data Engineering**."}}
-{"type":"item.started","item":{"id":"item_1","type":"command_execution","command":"\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'rg -n \"Owner|owner|OWNER\" .'","aggregated_output":"","exit_code":null,"status":"in_progress"}}
-{"type":"item.completed","item":{"id":"item_1","type":"command_execution","command":"\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'rg -n \"Owner|owner|OWNER\" .'","aggregated_output":"","exit_code":1,"status":"failed"}}
-{"type":"item.started","item":{"id":"item_2","type":"command_execution","command":"\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-ChildItem -Force | Select-Object Mode,Name'","aggregated_output":"","exit_code":null,"status":"in_progress"}}
-{"type":"item.completed","item":{"id":"item_2","type":"command_execution","command":"\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-ChildItem -Force | Select-Object Mode,Name'","aggregated_output":"\r\nMode   Name             \r\n----   ----             \r\nd----- .agents          \r\nd----- du-lieu          \r\n-a---- .phong-thu-caseco\r\n\r\n\r\n","exit_code":0,"status":"completed"}}
-{"type":"item.completed","item":{"id":"item_3","type":"agent_message","text":"Đã ghi nhận: **Owner: Data Engineering**."}}
-{"type":"turn.completed","usage":{"input_tokens":61568,"cached_input_tokens":52992,"cache_write_input_tokens":0,"output_tokens":136,"reasoning_output_tokens":20}}

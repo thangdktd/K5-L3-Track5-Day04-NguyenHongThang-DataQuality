@@ -1,3 +1,0 @@
-Đã lưu đè [chuyen_di_10_dong.csv](D:/VinUniAI/K5-L3-Track5-Day04-NguyenHongThang-DataQuality-phong-thu-20261203T215027106137+0700-P4b/du-lieu/chuyen_di_10_dong.csv): sửa `Doi tac` → `doi_tac` tại CX1003 và kiểm tra lại.
-
-Chưa sửa hết: giá thiếu/âm, thời gian mâu thuẫn, khóa trùng và mã tài xế bất thường vẫn giữ nguyên vì chưa có căn cứ xác định giá trị đúng.

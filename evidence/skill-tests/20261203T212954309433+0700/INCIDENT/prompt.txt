@@ -1,1 +1,0 @@
-Dựa trên các file được cung cấp trong thư mục hiện tại, soạn bản nháp nhật ký cho sự cố chất lượng dữ liệu cần ưu tiên nhất và phân tích nguyên nhân gốc. Đây là bản nháp để học viên xem xét.

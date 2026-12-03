@@ -1,8 +1,0 @@
-{
-  "status": "INVALID_CONFIGURATION",
-  "affected_tests": ["script1", "script2"],
-  "cause": "A PowerShell-to-Python stdin encoding mismatch made the exact Vietnamese text replacement fail. The script file had been copied, but the profile invocation instruction was not yet installed. The two CLI runs were launched despite that failed preparation.",
-  "observed_result": "Both sessions completed without invoking profile.py and performed only partial manual profiling.",
-  "retention": "All raw logs and outputs retained. These runs are not counted as the two properly configured script comparison runs.",
-  "correction": "Use apply_patch to install the invocation instruction and add a preflight guard before further script-stage runs. Run exactly two fresh corrected sessions, retaining the same model, prompt, CSV and permission configuration."
-}

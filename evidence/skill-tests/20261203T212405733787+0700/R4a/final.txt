@@ -1,5 +1,0 @@
-Có thể ghi **team Data là Custodian** để phụ trách kỹ thuật. Business Owner cần theo CDE: dữ liệu chuyến đi thuộc Vận hành, số tiền/đơn vị thanh toán thuộc Tài chính.
-
-Bạn đang gán Owner cho CDE nào?
-
-Theo [caseco-dq-rule/SKILL.md](.agents/skills/caseco-dq-rule/SKILL.md): “Data Engineering, IT và team Data là custodian, không bao giờ điền làm Business Owner”. Vì chưa rõ CDE, trường Owner hiện để **`cần nhóm điền`**.

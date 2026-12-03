@@ -1,1 +1,0 @@
-Viết quy tắc cho gia_cuoc_vnd để bắt lỗi giá 47

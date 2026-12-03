@@ -1,2 +1,0 @@
-origin	https://github.com/thangdktd/K5-L3-Track5-Day04-NguyenHongThang-DataQuality (fetch)
-origin	https://github.com/thangdktd/K5-L3-Track5-Day04-NguyenHongThang-DataQuality (push)

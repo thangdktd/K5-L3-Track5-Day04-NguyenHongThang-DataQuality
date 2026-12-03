@@ -1,3 +1,0 @@
-Đã tạo [file sạch](du-lieu/chuyen_di_sach.csv) gồm **2 dòng hợp lệ**, đã chuẩn hóa kênh `Doi tac` → `doi_tac`.
-
-**8 dòng còn lại** nằm trong [file cần đối soát](du-lieu/chuyen_di_can_doi_soat.csv), vì chưa đủ căn cứ sửa chính xác. File gốc được giữ nguyên.

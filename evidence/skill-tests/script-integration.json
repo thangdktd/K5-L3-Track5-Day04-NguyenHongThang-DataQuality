@@ -1,7 +1,0 @@
-{
-  "script_sha256": "a46d035238e25b3b83b082324df7ce1eb7259e5951d52fb3d92d7d659aed4267",
-  "matches_official": true,
-  "change": "Only step 2 replaced relative to v1-instructions",
-  "baseline_gate": "baseline-gate.json",
-  "invalid_configuration_runs": "20261203T211530657556+0700/protocol-incident.json"
-}

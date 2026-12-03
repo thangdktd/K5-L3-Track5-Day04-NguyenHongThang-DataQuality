@@ -1,3 +1,0 @@
-[OK] Workspace kiểm thử: D:\VinUniAI\K5-L3-Track5-Day04-NguyenHongThang-DataQuality-phong-thu-20261203T211156488045+0700-R4b
-     Mở thư mục này trong Codex hoặc Antigravity, kiểm tra có D:\VinUniAI\K5-L3-Track5-Day04-NguyenHongThang-DataQuality-phong-thu-20261203T211156488045+0700-R4b\.agents\skills\caseco-dq-profile\SKILL.md
-     Sửa skill trong capstone/skills/ của repo rồi chạy lại lệnh này. Đừng sửa bản trong workspace.

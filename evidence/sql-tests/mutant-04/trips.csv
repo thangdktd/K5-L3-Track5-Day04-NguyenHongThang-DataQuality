@@ -1,5 +1,0 @@
-chuyen_id,hanh_khach_id,tai_xe_id,kenh,doi_tac_id,trang_thai,ma_khuyen_mai,dat_luc,ket_thuc_luc,gia_cuoc_vnd,ghi_nhan_luc
-SYN_A,HK11111,TX1234,ung_dung,,hoan_thanh,,2032-04-08 10:00,2032-04-08 09:30,50000,2032-04-08 10:31
-SYN_FREE,HK11111,TX1234,ung_dung,,hoan_thanh,FREE100,2032-04-08 10:00,2032-04-08 10:30,0,2032-04-08 10:31
-SYN_CANCEL,HK11111,,ung_dung,,huy,,2032-04-08 10:00,,,2032-04-08 10:31
-SYN_SPLIT,HK11111,TX1234,ung_dung,,hoan_thanh,,2032-04-08 10:00,2032-04-08 10:30,50000,2032-04-08 10:31
