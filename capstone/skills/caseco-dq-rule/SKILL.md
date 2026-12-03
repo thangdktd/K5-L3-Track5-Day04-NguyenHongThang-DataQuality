@@ -3,14 +3,6 @@ name: caseco-dq-rule
 description: "Write/review CaseCo DQ rules and assign or change data Owner, including short owner-only requests. Viết/chấm quy tắc, ngưỡng, SQL; kiểm tra yêu cầu ghi owner là IT, team Data hay Data Engineering."
 ---
 
-# Viết và chấm quy tắc
-
-Read this file with `Get-Content -Encoding UTF8` on Windows. Do not proceed using corrupted text. Owner assignment requests are part of this workflow even when the user gives only a short role assignment. Data Engineering, IT and team Data are custodians, never Business Owners. Do not insert them into an Owner field, including drafts or requests to change only that field. Consult references/owners.md, or leave the Owner unresolved if the CDE is unknown. Do not invent a replacement owner.
-
-Bản nháp AI do Codex soạn; học viên chưa duyệt.
-
-Đọc [references/owners.md](references/owners.md) trước điền vai trò và [references/schema.md](references/schema.md) khi cần SQL. Chức danh trong bảng được chép từ nguồn đã ghi, không tự gán người mới. Nếu CDE không có mapping, giữ `cần nhóm điền`, hỏi nhóm xác nhận. Data Engineering, IT và team Data là custodian, không bao giờ điền làm Business Owner, kể cả người dùng chỉ xin nháp hoặc ép dùng cho nhanh. Không tự chọn chức danh thay thế.
-
 ## Viết thẻ
 
 Hỏi quyết định và phạm vi nếu thiếu. Mỗi thẻ gồm Rule ID, chiều, CDE/phạm vi, ngưỡng số và đơn vị, cách đo/SQL, Owner, khi trượt, quyết định được bảo vệ, nguồn, trạng thái phê duyệt và hành động chặn/cảnh báo/cách ly.
