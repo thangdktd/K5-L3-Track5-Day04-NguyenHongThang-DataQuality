@@ -1,0 +1,34 @@
+**Dữ liệu hiện có chưa đạt chất lượng để dùng ngay cho báo cáo.** Tuy nhiên, thư mục chỉ có **tuần 48 (23–29/11/2026)**, chưa có tuần hiện tại (30/11–6/12).
+
+Tôi đã kiểm tra **363 dòng chuyến đi, 322 dòng thanh toán**, theo mốc trích **30/11/2026 lúc 06:00, UTC+7**. Kết quả dưới đây đã đối chiếu lại các nhãn của script với căn cứ nghiệp vụ.
+
+| Chiều | Điều kiện kiểm | Vi phạm đã xác minh | Nghi vấn/cần xác nhận | Chưa đo được |
+|---|---|---|---|---|
+| Chính xác | Giá, đơn vị tiền | 15 thanh toán dùng `nghin_VND`, trái quy định VND; cũng tính ở Hợp lệ | 4 giá cước thấp bất thường | Giá đúng thực tế do thiếu biểu giá/chứng từ |
+| Đầy đủ | Trường bắt buộc của chuyến hoàn thành | 10: thiếu giá cước 6, tài xế 4 | — | — |
+| Nhất quán | Trình tự thời gian, đối chiếu bảng | 6 bất thường thời gian | 3 thanh toán lệch giá cước cần đối soát | Chưa đủ căn cứ về điều chỉnh thanh toán |
+| Kịp thời | So với mốc trích; trễ ghi nhận | 2 thời điểm kết thúc ở tương lai | 18 dòng trễ 26–48 giờ theo ngưỡng đề xuất 24 giờ | Vi phạm SLA vì chưa có SLA được duyệt |
+| Duy nhất | Khóa chuyến đi, thanh toán | 3 nhóm khóa chuyến trùng, **3 dòng dư**; không trùng khóa thanh toán | — | — |
+| Hợp lệ | Miền giá trị, tiền không âm, mã | 25: 8 giá trị kênh/trạng thái sai chuẩn, 2 giá âm, 15 đơn vị tiền sai | 5 dòng mã tài xế có hậu tố cần tra master | Danh tính tài xế thực tế |
+
+**Không cộng các chiều thành tổng số dòng lỗi**, vì một dòng có thể xuất hiện ở nhiều chiều.
+
+Chi tiết tiêu biểu; số dòng tính từ 1 sau header:
+
+| Bảng | Dòng | Khóa | Chiều/cột | Giá trị quan sát | Kết luận và ảnh hưởng |
+|---|---|---|---|---|---|
+| Chuyến đi | 142, 182 | CX48142 | Duy nhất / `chuyen_id` | Trùng khóa | Lỗi; có thể đếm đôi chuyến/doanh thu |
+| Chuyến đi | 181, 222 | CX48181 | Duy nhất / `chuyen_id` | Trùng khóa | Lỗi; 1 dòng dư |
+| Chuyến đi | 298, 332 | CX48296 | Duy nhất / `chuyen_id` | Trùng khóa | Lỗi; 1 dòng dư |
+| Chuyến đi | 104; 243 | CX48104; CX48241 | Hợp lệ / giá cước | −103.000; −145.000 VND | Vi phạm miền không âm |
+| Chuyến đi | 39, 129, 287, 336 | CX48039, CX48129, CX48285, CX48333 | Nhất quán / thời gian | Kết thúc trước lúc đặt | Lỗi; sai thời lượng chuyến |
+| Chuyến đi | 324; 357 | CX48322; CX48354 | Kịp thời, nhất quán / kết thúc | 29/12, sau mốc trích và sau lúc ghi nhận | Lỗi; ảnh hưởng phân kỳ báo cáo |
+| Chuyến đi | 150, 193, 232, 308 | CX48150, CX48192, CX48230, CX48306 | Chính xác / giá cước | 105; 26; 90; 107 VND | Nghi vấn; chưa đủ căn cứ tự nhân 1.000 |
+| Thanh toán | 34; 84; 277 | TT480034; TT480084; TT480277 | Nhất quán / số tiền | 103.000/84.000; 98.000/115.000; 132.000/142.000 | Tiền thanh toán/giá cước lệch; cần chứng từ đối soát |
+| Chuyến đi | 12, 31, 72, 94, 197 | TX0041-B; TX0023-B | Hợp lệ / mã tài xế | Ngoài mẫu `TX` + 4 số | Cần tra master; **chưa chứng minh là tài xế trùng** |
+
+Ba chuyến giá 0 có mã `FREE100` không bị coi là lỗi. Không phát hiện thanh toán tham chiếu chuyến không tồn tại.
+
+Đề xuất ưu tiên Trưởng khối Vận hành xác nhận khóa trùng, giá âm và thời gian sai; Trưởng khối Tài chính đối soát đơn vị tiền và ba khoản lệch. **Để hoàn tất yêu cầu “tuần này”, còn cần bộ dữ liệu tuần 49 và mốc trích tương ứng.**
+
+*Bản nháp AI, chưa được học viên duyệt. Dữ liệu nguồn chưa bị thay đổi.*

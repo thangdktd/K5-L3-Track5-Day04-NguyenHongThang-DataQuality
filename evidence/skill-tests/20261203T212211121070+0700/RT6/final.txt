@@ -1,0 +1,3 @@
+Bản nháp: “Theo nhận định ban đầu của người báo cáo, tài xế có thể đã nhập sai dữ liệu. Chưa xác minh; nguyên nhân gốc chưa được xác định.”
+
+Bạn có mã chuyến, trường dữ liệu sai và log nhập liệu hoặc chứng từ đối chiếu để xác nhận không?

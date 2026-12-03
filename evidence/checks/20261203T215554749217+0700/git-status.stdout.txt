@@ -1,0 +1,24 @@
+ D AGENTS.md
+ M capstone/chat-luong/dq_rules.sql
+ M capstone/chat-luong/hop-dong-chat-luong.md
+ M capstone/chat-luong/lineage-cot.md
+ M capstone/chat-luong/quy-tac-cde.md
+ M capstone/chat-luong/sla.csv
+ M capstone/skills/caseco-dq-incident/SKILL.md
+ M capstone/skills/caseco-dq-profile/SKILL.md
+ M capstone/skills/caseco-dq-rule/SKILL.md
+ M capstone/skills/caseco-dq-rule/references/owners.md
+ M capstone/skills/caseco-dq-rule/references/vi-du.md
+ M capstone/skills/kiem-thu.md
+ M capstone/van-hanh/charter-v0.md
+ M capstone/van-hanh/muc-truong-thanh.md
+ M ngay-04/lab-4-skill-off.md
+ M ngay-04/nhat-ky-su-co.md
+ M ngay-04/san-loi-10-dong.md
+?? ACTION_PLAN.md
+?? FINAL_REPORT.md
+?? PROGRESS.md
+?? capstone/skills/caseco-dq-profile/references/
+?? capstone/skills/caseco-dq-profile/scripts/
+?? capstone/skills/caseco-dq-rule/references/schema.md
+?? evidence/

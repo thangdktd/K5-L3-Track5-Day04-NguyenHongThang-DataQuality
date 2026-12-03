@@ -1,0 +1,25 @@
+**Đã phát hiện lỗi trong dữ liệu tuần 48 (23–29/11/2026).** Thư mục hiện chưa có dữ liệu tuần này (30/11–06/12), nên chưa thể kết luận chất lượng tuần hiện tại.
+
+Tôi kiểm thủ công **50 dòng chuyến đi và 20 dòng thanh toán đầu tiên**. Mốc trích tuần 48 là **30/11/2026 06:00 UTC+7**. Đây là kết quả mẫu, không đại diện toàn bộ tệp.
+
+| Chiều | Điều kiện kiểm | Vi phạm đã xác minh trong mẫu | Nghi vấn | Chưa đo được |
+|---|---|---:|---|---|
+| Chính xác | Tiền và đơn vị, đối chiếu giá chuyến | 0 | Một thanh toán dùng `nghin_VND`, cần xác nhận chuẩn đơn vị | Giá thực tế do thiếu biểu giá/chứng từ |
+| Đầy đủ | Trường bắt buộc theo trạng thái | 0 | — | Phần ngoài mẫu |
+| Nhất quán | Thứ tự thời gian, tham chiếu chuyến | 1 | — | Tham chiếu toàn bộ hai bảng |
+| Kịp thời | Thời điểm so với mốc trích; trễ ghi nhận | 0 | — | SLA chưa được duyệt; thanh toán thiếu cột ghi nhận |
+| Duy nhất | Trùng khóa nghiệp vụ | 0 trong mẫu | — | Trùng giữa mẫu và phần còn lại |
+| Hợp lệ | Trạng thái, kênh, tiền, mã tài xế | 1 | Hai dòng mã tài xế ngoài mẫu chuẩn | Cần master tài xế |
+
+Dòng dưới đây được đánh số từ 1 sau header. Căn cứ là tài liệu nghiệp vụ đi kèm skill, hiện vẫn là bản nháp.
+
+| Bảng | Dòng dữ liệu | Khóa | Chiều / cột | Giá trị quan sát | Quy tắc / nguồn | Kết luận | Ảnh hưởng |
+|---|---:|---|---|---|---|---|---|
+| Chuyến đi | 2 | CX48002 | Hợp lệ / `trang_thai` | `hoan thanh` | Miền cho phép: `hoan_thanh`, `huy` | **Lỗi** | Có thể bị bỏ khỏi báo cáo hoàn thành |
+| Chuyến đi | 39 | CX48039 | Nhất quán / thời gian | Đặt 20:59, kết thúc 20:47 cùng ngày | Kết thúc phải sau hoặc bằng lúc đặt | **Lỗi** | Sai thời lượng chuyến |
+| Chuyến đi | 12, 31 | CX48012, CX48031 | Hợp lệ / `tai_xe_id` | `TX0041-B` | Mẫu chuẩn `TX` + 4 chữ số; cần đối chiếu master | **Nghi vấn** | Có thể sai liên kết tài xế |
+| Thanh toán | 10 | TT480010 | Chính xác / tiền, đơn vị | `160 nghin_VND`; giá chuyến 160.000 VND | Đối chiếu tiền theo cùng đơn vị | **Cần xác nhận chuẩn**; hai giá trị tương đương khi quy đổi | Cộng trực tiếp `so_tien` sẽ sai tổng |
+
+Chuyến **CX48023** có giá 0 và mã `FREE100`, phù hợp ngoại lệ khuyến mãi, nên không bị đánh dấu lỗi. Các chuyến hủy thiếu giá/kết thúc cũng không tự động bị coi là thiếu dữ liệu.
+
+Bước tiếp theo là bổ sung dữ liệu tuần hiện tại và mốc trích tương ứng; Trưởng khối Vận hành xác nhận trạng thái/mã tài xế, Trưởng khối Tài chính xác nhận chuẩn đơn vị thanh toán. **Chưa sửa dữ liệu; báo cáo này là bản nháp AI, chưa được duyệt.**

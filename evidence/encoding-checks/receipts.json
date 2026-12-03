@@ -1,0 +1,57 @@
+{
+  "outer-x-utf8-setup": {
+    "command": [
+      "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-X",
+      "utf8",
+      "check_setup.py"
+    ],
+    "exit_code": 1
+  },
+  "isolated-normal": {
+    "command": [
+      "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-I",
+      "-c",
+      "import sys,locale; print(sys.stdout.encoding,locale.getencoding(),sys.flags.utf8_mode)"
+    ],
+    "exit_code": 0
+  },
+  "isolated-x-utf8": {
+    "command": [
+      "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-I",
+      "-X",
+      "utf8",
+      "-c",
+      "import sys,locale; print(sys.stdout.encoding,locale.getencoding(),sys.flags.utf8_mode)"
+    ],
+    "exit_code": 0
+  },
+  "direct-official-profile-x-utf8": {
+    "command": [
+      "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-I",
+      "-X",
+      "utf8",
+      "bo-thuc-hanh/bo-sung/scripts/profile.py",
+      "du-lieu/chuyen_di_10_dong.csv"
+    ],
+    "exit_code": 0
+  },
+  "codex-help": {
+    "command": [
+      "codex",
+      "--help"
+    ],
+    "exit_code": 0
+  },
+  "codex-exec-help": {
+    "command": [
+      "codex",
+      "exec",
+      "--help"
+    ],
+    "exit_code": 0
+  }
+}

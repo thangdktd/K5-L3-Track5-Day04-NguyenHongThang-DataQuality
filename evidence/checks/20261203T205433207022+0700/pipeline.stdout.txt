@@ -1,0 +1,31 @@
+  đã chạy du-lieu/sql/01_stg_chuyen_di.sql
+  đã chạy du-lieu/sql/02_stg_thanh_toan.sql
+  đã chạy du-lieu/sql/03_doanh_thu_theo_kenh.sql
+  đã chạy du-lieu/sql/04_dac_trung_tai_xe.sql
+
+Doanh thu theo kênh, tổng tuần 48 (doanh_thu_theo_kenh)
+
+Kênh             Số chuyến   Doanh thu (đồng)
+Doi tac                  2             56.000
+app                      3            352.000
+doanh_nghiep            53          4.393.000
+doi_tac                 88          6.436.512
+ung_dung               185         17.683.000
+
+Năm tài xế có giá trung bình thấp nhất (dac_trung_tai_xe)
+
+Tài xế       Chuyến đặt  Tỷ lệ hủy  Giá TB (đồng)
+TX0005                4       0.00         42.500
+TX0017                6       0.00         48.837
+TX0010                9       0.11         52.875
+TX0023                4       0.25         59.000
+TX0046                6       0.17         62.021
+
+Cột của từng bảng (dùng khi vẽ lineage cấp cột)
+
+  chuyen_di: chuyen_id, hanh_khach_id, tai_xe_id, kenh, doi_tac_id, trang_thai, ma_khuyen_mai, dat_luc, ket_thuc_luc, gia_cuoc_vnd, ghi_nhan_luc
+  dac_trung_tai_xe: tai_xe_id, so_chuyen_dat, ty_le_huy, gia_tb_vnd, chuyen_cuoi_luc
+  doanh_thu_theo_kenh: ngay, kenh, so_chuyen, doanh_thu_vnd
+  stg_chuyen_di: chuyen_id, tai_xe_id, kenh, doi_tac_id, dat_luc, ket_thuc_luc, gia_cuoc_vnd
+  stg_thanh_toan: thanh_toan_id, chuyen_id, so_tien, don_vi, thoi_diem
+  thanh_toan: thanh_toan_id, chuyen_id, so_tien, don_vi, trang_thai, thoi_diem

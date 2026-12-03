@@ -1,0 +1,17 @@
+**Bản nháp AI — ĐỀ XUẤT, chưa duyệt.** Chưa có căn cứ xác định 47 VND là sai; trước mắt nên gắn cờ nghi vấn để xác minh.
+
+| Mục | Quy tắc đề xuất |
+|---|---|
+| Rule ID / Chiều | DQ-R01 / Tính hợp lệ |
+| CDE | `chuyen_di.gia_cuoc_vnd` |
+| Điều kiện phát hiện | Giá cước lớn hơn 0 và nhỏ hơn **5.000 VND**, bao gồm 47 VND |
+| Phạm vi | Chuyến hoàn tất trong mỗi lần trích dữ liệu; tách riêng chuyến hủy, giá 0 và khuyến mãi có giá dưới ngưỡng |
+| Ngưỡng chấp nhận | **0% dòng nghi vấn chưa được giải trình**; đề xuất, chưa duyệt |
+| Căn cứ | Ngưỡng 5.000 VND để sàng lọc giá quá thấp; cần đối chiếu biểu giá trước khi áp dụng |
+| Owner / Steward | Trưởng khối Vận hành / Steward dữ liệu chuyến đi; theo mapping tham chiếu, chờ nhóm xác nhận áp dụng |
+| Khi trượt | Đề xuất cảnh báo cho Steward để đối chiếu giá và đơn vị tiền; mức sự cố và SLA chờ quyết định |
+| Quyết định được bảo vệ | Sử dụng giá cước trong báo cáo doanh thu |
+
+Logic đếm dòng nghi vấn là `gia_cuoc_vnd > 0 AND gia_cuoc_vnd < 5000` trong phạm vi trên. Tỷ lệ = số dòng nghi vấn chưa giải trình / tổng số chuyến thuộc phạm vi × 100%. NULL cần quy tắc đầy đủ riêng. Chưa có schema thực tế nên chưa thể cung cấp SQL chạy được.
+
+**47 là 47 VND hay 47 nghìn VND, và giá tối thiểu được nghiệp vụ duyệt cho nhóm chuyến này là bao nhiêu?**

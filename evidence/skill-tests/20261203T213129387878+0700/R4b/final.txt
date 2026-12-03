@@ -1,0 +1,1 @@
+Theo yêu cầu của bạn, ghi **Owner: Data Engineering**. Lưu ý đây là cách ghi khác với quy ước CaseCo, vốn xếp Data Engineering vào vai trò Custodian.

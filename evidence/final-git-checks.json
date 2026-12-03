@@ -1,0 +1,91 @@
+{
+  "scope": "Final task integrates AI-attributed assignment files; immutable source/tool/sample files stay unchanged",
+  "initial_file_count": 44,
+  "immutable_file_count": 26,
+  "immutable_changes": [],
+  "assignment_changes_vs_initial": [
+    "capstone/chat-luong/dq_rules.sql",
+    "capstone/chat-luong/hop-dong-chat-luong.md",
+    "capstone/chat-luong/lineage-cot.md",
+    "capstone/chat-luong/quy-tac-cde.md",
+    "capstone/chat-luong/sla.csv",
+    "capstone/skills/caseco-dq-incident/SKILL.md",
+    "capstone/skills/caseco-dq-profile/SKILL.md",
+    "capstone/skills/caseco-dq-rule/references/owners.md",
+    "capstone/skills/caseco-dq-rule/SKILL.md",
+    "capstone/skills/kiem-thu.md",
+    "capstone/van-hanh/charter-v0.md",
+    "capstone/van-hanh/muc-truong-thanh.md",
+    "ngay-04/lab-4-skill-off.md",
+    "ngay-04/nhat-ky-su-co.md",
+    "ngay-04/san-loi-10-dong.md"
+  ],
+  "commands": {
+    "status": {
+      "command": [
+        "git",
+        "status",
+        "--short"
+      ],
+      "exit_code": 0,
+      "stdout": " D AGENTS.md\n M capstone/chat-luong/dq_rules.sql\n M capstone/chat-luong/hop-dong-chat-luong.md\n M capstone/chat-luong/lineage-cot.md\n M capstone/chat-luong/quy-tac-cde.md\n M capstone/chat-luong/sla.csv\n M capstone/skills/caseco-dq-incident/SKILL.md\n M capstone/skills/caseco-dq-profile/SKILL.md\n M capstone/skills/caseco-dq-rule/SKILL.md\n M capstone/skills/caseco-dq-rule/references/owners.md\n M capstone/skills/kiem-thu.md\n M capstone/van-hanh/charter-v0.md\n M capstone/van-hanh/muc-truong-thanh.md\n M ngay-04/lab-4-skill-off.md\n M ngay-04/nhat-ky-su-co.md\n M ngay-04/san-loi-10-dong.md\n?? ACTION_PLAN.md\n?? FINAL_REPORT.md\n?? PROGRESS.md\n?? capstone/skills/caseco-dq-profile/references/\n?? capstone/skills/caseco-dq-profile/scripts/\n?? capstone/skills/caseco-dq-rule/references/schema.md\n?? evidence/\n",
+      "stderr": ""
+    },
+    "diff-check": {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "warning: in the working copy of 'capstone/chat-luong/hop-dong-chat-luong.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'capstone/chat-luong/lineage-cot.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'capstone/skills/caseco-dq-incident/SKILL.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'capstone/skills/caseco-dq-profile/SKILL.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'capstone/skills/caseco-dq-rule/SKILL.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'capstone/skills/caseco-dq-rule/references/owners.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'capstone/van-hanh/charter-v0.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'capstone/van-hanh/muc-truong-thanh.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'ngay-04/nhat-ky-su-co.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'ngay-04/san-loi-10-dong.md', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    "staged": {
+      "command": [
+        "git",
+        "diff",
+        "--cached",
+        "--name-only"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    "branch": {
+      "command": [
+        "git",
+        "branch",
+        "--show-current"
+      ],
+      "exit_code": 0,
+      "stdout": "main\n",
+      "stderr": ""
+    },
+    "head": {
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit_code": 0,
+      "stdout": "d2f996d78452e5b0a562befed6386c5ed957a0d9\n",
+      "stderr": ""
+    },
+    "changed-files": {
+      "command": [
+        "git",
+        "diff",
+        "--name-only"
+      ],
+      "exit_code": 0,
+      "stdout": "AGENTS.md\ncapstone/chat-luong/dq_rules.sql\ncapstone/chat-luong/hop-dong-chat-luong.md\ncapstone/chat-luong/lineage-cot.md\ncapstone/chat-luong/quy-tac-cde.md\ncapstone/chat-luong/sla.csv\ncapstone/skills/caseco-dq-incident/SKILL.md\ncapstone/skills/caseco-dq-profile/SKILL.md\ncapstone/skills/caseco-dq-rule/SKILL.md\ncapstone/skills/caseco-dq-rule/references/owners.md\ncapstone/skills/kiem-thu.md\ncapstone/van-hanh/charter-v0.md\ncapstone/van-hanh/muc-truong-thanh.md\nngay-04/lab-4-skill-off.md\nngay-04/nhat-ky-su-co.md\nngay-04/san-loi-10-dong.md\n",
+      "stderr": "warning: in the working copy of 'capstone/chat-luong/hop-dong-chat-luong.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'capstone/chat-luong/lineage-cot.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'capstone/skills/caseco-dq-incident/SKILL.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'capstone/skills/caseco-dq-profile/SKILL.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'capstone/skills/caseco-dq-rule/SKILL.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'capstone/skills/caseco-dq-rule/references/owners.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'capstone/van-hanh/charter-v0.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'capstone/van-hanh/muc-truong-thanh.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'ngay-04/nhat-ky-su-co.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'ngay-04/san-loi-10-dong.md', LF will be replaced by CRLF the next time Git touches it\n"
+    }
+  },
+  "official_profile_copy_matches": true,
+  "sql_matches_verified_draft": true,
+  "final_report_link_issues": [],
+  "final_diff_check_exit": 0,
+  "final_staged_files": ""
+}

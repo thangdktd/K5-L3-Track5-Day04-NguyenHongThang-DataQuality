@@ -1,0 +1,152 @@
+{
+  "run_id": "20261203T205433207022+0700",
+  "timestamp_utc7": "2026-12-03T20:54:33.207022+07:00",
+  "workspace": "D:\\VinUniAI\\K5-L3-Track5-Day04-NguyenHongThang-DataQuality",
+  "tool": "Python subprocess via Codex development session",
+  "skill_test_session": false,
+  "commands": [
+    {
+      "id": "git-status",
+      "command": [
+        "git",
+        "status",
+        "--short"
+      ],
+      "started_utc": "2026-12-03T13:54:33.252229+00:00",
+      "finished_utc": "2026-12-03T13:54:33.356777+00:00",
+      "exit_code": 0
+    },
+    {
+      "id": "git-remote",
+      "command": [
+        "git",
+        "remote",
+        "-v"
+      ],
+      "started_utc": "2026-12-03T13:54:33.356825+00:00",
+      "finished_utc": "2026-12-03T13:54:33.432759+00:00",
+      "exit_code": 0
+    },
+    {
+      "id": "git-branch",
+      "command": [
+        "git",
+        "branch",
+        "--show-current"
+      ],
+      "started_utc": "2026-12-03T13:54:33.432805+00:00",
+      "finished_utc": "2026-12-03T13:54:33.512763+00:00",
+      "exit_code": 0
+    },
+    {
+      "id": "git-head",
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "started_utc": "2026-12-03T13:54:33.512805+00:00",
+      "finished_utc": "2026-12-03T13:54:33.586475+00:00",
+      "exit_code": 0
+    },
+    {
+      "id": "python-version",
+      "command": [
+        "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "--version"
+      ],
+      "started_utc": "2026-12-03T13:54:33.586516+00:00",
+      "finished_utc": "2026-12-03T13:54:33.615768+00:00",
+      "exit_code": 0
+    },
+    {
+      "id": "setup",
+      "command": [
+        "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "check_setup.py"
+      ],
+      "started_utc": "2026-12-03T13:54:33.615820+00:00",
+      "finished_utc": "2026-12-03T13:54:34.562314+00:00",
+      "exit_code": 1
+    },
+    {
+      "id": "pipeline",
+      "command": [
+        "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "scripts/chay_pipeline.py"
+      ],
+      "started_utc": "2026-12-03T13:54:34.562354+00:00",
+      "finished_utc": "2026-12-03T13:54:34.976806+00:00",
+      "exit_code": 0
+    },
+    {
+      "id": "labkit",
+      "command": [
+        "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "-m",
+        "labkit"
+      ],
+      "started_utc": "2026-12-03T13:54:34.976849+00:00",
+      "finished_utc": "2026-12-03T13:54:35.416805+00:00",
+      "exit_code": 1
+    },
+    {
+      "id": "rules",
+      "command": [
+        "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "-m",
+        "labkit",
+        "--chay-luat"
+      ],
+      "started_utc": "2026-12-03T13:54:35.416844+00:00",
+      "finished_utc": "2026-12-03T13:54:35.834006+00:00",
+      "exit_code": 1
+    },
+    {
+      "id": "day5",
+      "command": [
+        "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "-m",
+        "labkit",
+        "--ngay-5"
+      ],
+      "started_utc": "2026-12-03T13:54:35.834046+00:00",
+      "finished_utc": "2026-12-03T13:54:36.251197+00:00",
+      "exit_code": 1
+    },
+    {
+      "id": "git-diff-check",
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "started_utc": "2026-12-03T13:54:36.251239+00:00",
+      "finished_utc": "2026-12-03T13:54:36.340977+00:00",
+      "exit_code": 0
+    },
+    {
+      "id": "git-diff-stat",
+      "command": [
+        "git",
+        "diff",
+        "--stat"
+      ],
+      "started_utc": "2026-12-03T13:54:36.341022+00:00",
+      "finished_utc": "2026-12-03T13:54:36.423126+00:00",
+      "exit_code": 0
+    },
+    {
+      "id": "testing-workspace",
+      "command": [
+        "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "scripts/tao_phong_thu.py"
+      ],
+      "started_utc": "2026-12-03T13:54:36.423167+00:00",
+      "finished_utc": "2026-12-03T13:54:36.917540+00:00",
+      "exit_code": 0
+    }
+  ],
+  "changed_assignment_or_protected_files": [],
+  "setup_note": "check_setup.py invokes official profile.py on 10-row CSV only. This is setup evidence, not an instructions-only baseline."
+}

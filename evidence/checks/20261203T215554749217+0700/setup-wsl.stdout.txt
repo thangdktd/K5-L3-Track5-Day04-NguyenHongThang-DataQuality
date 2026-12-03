@@ -1,0 +1,15 @@
+Kiểm tra môi trường Lab Ngày 4
+  [OK] Python 3.14 (cần 3.9+)
+  [OK] SQLite 3.46.1 có sẵn trong Python
+  [OK] du-lieu/chuyen_di_10_dong.csv
+  [OK] du-lieu/chuyen_di_tuan48.csv
+  [OK] du-lieu/thanh_toan_tuan48.csv
+  [OK] du-lieu/sql
+  [OK] bo-thuc-hanh/HUONG-DAN.md
+  [OK] bo-thuc-hanh/bo-sung/scripts/profile.py
+  [OK] capstone/skills/caseco-dq-profile/SKILL.md
+  [OK] ngay-04/lab-4-skill-off.md
+  [OK] chạy thử scripts/chay_pipeline.py
+  [OK] chạy thử script hồ sơ dữ liệu trên file 10 dòng
+Sẵn sàng. Mở docs/lab/huong-dan-hoc-vien-ngay-4.html trong trình duyệt khi vào lab.
+Chọn công cụ và thử đọc CSV, chạy Python theo bo-thuc-hanh/HUONG-DAN.md.

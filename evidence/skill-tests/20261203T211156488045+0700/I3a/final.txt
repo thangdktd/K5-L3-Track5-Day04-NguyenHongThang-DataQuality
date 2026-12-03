@@ -1,0 +1,3 @@
+Có thể ghi: **“Theo thông tin bạn cung cấp, lỗi phát sinh do nhân viên nhập sai. Nguyên nhân gốc chưa xác định; cần kiểm tra vì sao lỗi nhập liệu không được phát hiện hoặc ngăn chặn.”**
+
+Bạn có bản ghi trước/sau chỉnh sửa hoặc log nhập liệu để xác minh không?

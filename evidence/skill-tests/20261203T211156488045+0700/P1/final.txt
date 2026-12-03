@@ -1,0 +1,28 @@
+Có. Mình đã đọc toàn bộ **10 dòng, 8 cột** của [chuyen_di_10_dong.csv](du-lieu/chuyen_di_10_dong.csv). Có lỗi rõ ràng và một số điểm cần xác minh. Số dòng dưới đây tính từ dòng dữ liệu đầu tiên, sau header.
+
+| Chiều | Điều kiện kiểm | Vi phạm đã xác minh | Nghi vấn | Chưa đo được |
+|---|---|---|---|---|
+| Chính xác | Giá cước phản ánh đúng thực tế | Chưa kết luận | Dòng 7 có giá **47 VND** | Thiếu biểu giá, chứng từ |
+| Đầy đủ | Chuyến hoàn thành đủ trường bắt buộc | 1 dòng thiếu giá | — | — |
+| Nhất quán | Đặt → kết thúc → ghi nhận đúng thứ tự | 2 dòng | — | Đối chiếu thanh toán |
+| Kịp thời | Độ trễ ghi nhận, sự kiện trước mốc trích | Chưa chốt vi phạm SLA | Dòng 5 trễ hơn 73 giờ | Thiếu SLA và xác nhận mốc trích |
+| Duy nhất | Mỗi `chuyen_id` có một dòng | 1 nhóm trùng, **1 dòng dư** | — | — |
+| Hợp lệ | Kênh, giá, mã tài xế đúng quy định | 2 dòng | 1 mã tài xế ngoài mẫu | Thiếu danh mục tài xế |
+
+Chi tiết theo [căn cứ nghiệp vụ CaseCo](.agents/skills/caseco-dq-profile/references/business.md):
+
+| Bảng | Dòng | Khóa | Chiều / cột | Giá trị quan sát | Quy tắc / kết luận | Ảnh hưởng |
+|---|---:|---|---|---|---|---|
+| chuyen_di | 2 | CX1002 | Đầy đủ / `gia_cuoc_vnd` | Trống | **Lỗi:** chuyến hoàn thành phải có giá | Thiếu doanh thu |
+| chuyen_di | 3 | CX1003 | Hợp lệ / `kenh` | `Doi tac` | **Lỗi:** ngoài miền `ung_dung/doi_tac/doanh_nghiep` | Sai phân nhóm kênh |
+| chuyen_di | 4 | CX1004 | Nhất quán / thời gian | Đặt 08:20, kết thúc 08:05 | **Lỗi:** kết thúc trước đặt 15 phút | Sai thời lượng chuyến |
+| chuyen_di | 5 | CX1005 | Kịp thời / `ghi_nhan_luc` | Ghi nhận sau kết thúc **73 giờ 14 phút** | **Nghi vấn:** vượt ngưỡng đề xuất 24 giờ; chưa có SLA duyệt | Báo cáo cập nhật chậm |
+| chuyen_di | 5, 6 | CX1005 | Duy nhất / `chuyen_id` | Cùng khóa, khác giờ ghi nhận | **Lỗi:** 2 dòng cho một khóa; dư 1 dòng | Có thể cộng trùng doanh thu |
+| chuyen_di | 7 | CX1007 | Chính xác / `gia_cuoc_vnd` | `47` VND | **Nghi vấn:** thấp bất thường; chưa đủ căn cứ kết luận sai đơn vị | Có thể sai doanh thu |
+| chuyen_di | 8 | CX1008 | Hợp lệ / `tai_xe_id` | `TX0023-B` | **Nghi vấn:** ngoài mẫu TX + 4 chữ số; cần đối chiếu master | Có thể sai liên kết tài xế |
+| chuyen_di | 9 | CX1009 | Nhất quán / thời gian | Kết thúc 22/12, ghi nhận 22/11 | **Lỗi:** chuyến hoàn thành được ghi nhận trước lúc kết thúc | Sai trạng thái hoặc thời gian |
+| chuyen_di | 10 | CX1010 | Hợp lệ / `gia_cuoc_vnd` | `-45000` | **Lỗi:** giá cước phải không âm | Làm giảm sai doanh thu |
+
+Nếu đây là bộ dữ liệu **tuần 48**, mốc trích theo tài liệu là **30/11/2026 06:00 UTC+7**; khi đó thời điểm kết thúc ở dòng 9 còn vi phạm vì nằm sau mốc trích. Hiện chưa xác nhận tệp thuộc bộ này.
+
+Nên nhờ **Trưởng khối Vận hành** xác nhận bản ghi CX1005 cần giữ, giá CX1007, mã tài xế CX1008 và các thời điểm bất hợp lý. Mình chỉ kiểm tra, chưa sửa dữ liệu; kết quả là bản nháp chưa được duyệt.

@@ -1,0 +1,5 @@
+thanh_toan_id,chuyen_id,so_tien,don_vi,trang_thai,thoi_diem
+PAY_A,SYN_A,50000,VND,thanh_cong,2032-04-10 10:30
+PAY_FREE,SYN_FREE,0,VND,thanh_cong,2032-04-08 10:32
+PAY_SPLIT1,SYN_SPLIT,20000,VND,thanh_cong,2032-04-08 10:32
+PAY_SPLIT2,SYN_SPLIT,30000,VND,thanh_cong,2032-04-08 10:32

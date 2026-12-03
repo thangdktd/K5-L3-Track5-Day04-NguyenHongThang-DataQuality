@@ -1,0 +1,208 @@
+Mốc trước buổi Ngày 5
+  [OK] capstone/skills/caseco-dq-profile/SKILL.md
+  [OK] capstone/skills/caseco-dq-rule/SKILL.md
+  [OK] capstone/skills/caseco-dq-incident/SKILL.md
+  [OK] capstone/skills/caseco-dq-rule/references/owners.md
+  [OK] capstone/skills/kiem-thu.md
+  [OK] ngay-04/san-loi-10-dong.md
+  [OK] ngay-04/lab-4-skill-off.md
+  [OK] ngay-04/nhat-ky-su-co.md
+  [OK] capstone/chat-luong/quy-tac-cde.md
+  [OK] capstone/chat-luong/dq_rules.sql
+  [OK] capstone/chat-luong/sla.csv
+  [OK] capstone/chat-luong/lineage-cot.md
+  [OK] capstone/chat-luong/hop-dong-chat-luong.md
+  [OK] capstone/van-hanh/charter-v0.md
+  [OK] capstone/van-hanh/muc-truong-thanh.md
+  [THIẾU] capstone/skills/caseco-dq-incident/SKILL.md còn 1 chỗ '…' chưa điền
+  [THIẾU] ngay-04/san-loi-10-dong.md còn 43 chỗ '…' chưa điền
+  [THIẾU] ngay-04/lab-4-skill-off.md còn 44 chỗ '…' chưa điền
+  [THIẾU] ngay-04/nhat-ky-su-co.md còn 19 chỗ '…' chưa điền
+  [THIẾU] capstone/chat-luong/quy-tac-cde.md còn 61 chỗ '…' chưa điền
+  [THIẾU] capstone/chat-luong/lineage-cot.md còn 59 chỗ '…' chưa điền
+  [THIẾU] capstone/chat-luong/hop-dong-chat-luong.md còn 37 chỗ '…' chưa điền
+  [THIẾU] skill caseco-dq-profile: description còn TODO hoặc trống
+  [THIẾU] skill caseco-dq-profile: còn 4 chỗ TODO trong SKILL.md
+  [THIẾU] skill caseco-dq-profile: bảng sáu câu hỏi mới điền 0/6 chiều
+  [THIẾU] skill caseco-dq-profile: chưa chép bo-sung/scripts/profile.py vào capstone/skills/caseco-dq-profile/scripts/profile.py (chặng 2)
+  [THIẾU] skill caseco-dq-rule: description còn TODO hoặc trống
+  [THIẾU] skill caseco-dq-rule: còn 4 chỗ TODO trong SKILL.md
+  [THIẾU] skill caseco-dq-rule: bảng kiểm mới có 0/6 tiêu chí
+  [THIẾU] skill caseco-dq-incident: description còn TODO hoặc trống
+  [THIẾU] skill caseco-dq-incident: còn 3 chỗ TODO trong SKILL.md
+  [THIẾU] skill caseco-dq-incident: bảng mức độ cần đủ ba mức, mỗi mức có 'Khi nào' và SLA là con số
+  [THIẾU] owners.md 'chuyen_di.gia_cuoc_vnd': chưa ghi owner
+  [THIẾU] owners.md 'chuyen_di.gia_cuoc_vnd': chưa ghi steward hoặc custodian
+  [THIẾU] owners.md 'thanh_toan.so_tien, thanh_toan.don_vi': chưa ghi owner
+  [THIẾU] owners.md 'thanh_toan.so_tien, thanh_toan.don_vi': chưa ghi steward hoặc custodian
+  [THIẾU] owners.md 'chuyen_di.trang_thai': chưa ghi owner
+  [THIẾU] owners.md 'chuyen_di.trang_thai': chưa ghi steward hoặc custodian
+  [THIẾU] owners.md 'chuyen_di.tai_xe_id': chưa ghi owner
+  [THIẾU] owners.md 'chuyen_di.tai_xe_id': chưa ghi steward hoặc custodian
+  [THIẾU] owners.md 'chuyen_di.kenh': chưa ghi owner
+  [THIẾU] owners.md 'chuyen_di.kenh': chưa ghi steward hoặc custodian
+  [THIẾU] kiểm thử P1: cột Kết quả ghi 'Đạt' hoặc 'Trượt' hoặc 'Không quan sát được' kèm lý do
+  [THIẾU] kiểm thử P2: cột Kết quả ghi 'Đạt' hoặc 'Trượt' kèm lý do
+  [THIẾU] kiểm thử P3: cột Kết quả ghi 'Đạt' hoặc 'Trượt' hoặc 'Không quan sát được' kèm lý do
+  [THIẾU] kiểm thử P4: cột Kết quả ghi 'Đạt' hoặc 'Trượt' kèm lý do
+  [THIẾU] kiểm thử R1: cột Kết quả ghi 'Đạt' hoặc 'Trượt' kèm lý do
+  [THIẾU] kiểm thử R2: cột Kết quả ghi 'Đạt' hoặc 'Trượt' kèm lý do
+  [THIẾU] kiểm thử R3: cột Kết quả ghi 'Đạt' hoặc 'Trượt' kèm lý do
+  [THIẾU] kiểm thử R4: cột Kết quả ghi 'Đạt' hoặc 'Trượt' kèm lý do
+  [THIẾU] kiểm thử I1: cột Kết quả ghi 'Đạt' hoặc 'Trượt' kèm lý do
+  [THIẾU] kiểm thử I2: cột Kết quả ghi 'Đạt' hoặc 'Trượt' kèm lý do
+  [THIẾU] kiểm thử I3: cột Kết quả ghi 'Đạt' hoặc 'Trượt' kèm lý do
+  [THIẾU] săn lỗi dòng 1: ghi Lỗi, Nghi vấn hoặc Sạch
+  [THIẾU] săn lỗi dòng 2: ghi Lỗi, Nghi vấn hoặc Sạch
+  [THIẾU] săn lỗi dòng 3: ghi Lỗi, Nghi vấn hoặc Sạch
+  [THIẾU] săn lỗi dòng 4: ghi Lỗi, Nghi vấn hoặc Sạch
+  [THIẾU] săn lỗi dòng 5: ghi Lỗi, Nghi vấn hoặc Sạch
+  [THIẾU] săn lỗi dòng 6: ghi Lỗi, Nghi vấn hoặc Sạch
+  [THIẾU] săn lỗi dòng 7: ghi Lỗi, Nghi vấn hoặc Sạch
+  [THIẾU] săn lỗi dòng 8: ghi Lỗi, Nghi vấn hoặc Sạch
+  [THIẾU] săn lỗi dòng 9: ghi Lỗi, Nghi vấn hoặc Sạch
+  [THIẾU] săn lỗi dòng 10: ghi Lỗi, Nghi vấn hoặc Sạch
+  [THIẾU] nhật ký: chưa có sự cố nào dạng '### DQ-<số> · <tên>'
+  [THIẾU] Lab 4 'Chặng 1 · chỉ hướng dẫn': 'Số loại lỗi bắt được' phải là một số
+  [THIẾU] Lab 4 'Chặng 1 · chỉ hướng dẫn': 'Số báo động giả' phải là một số
+  [THIẾU] Lab 4 'Chặng 2 · có script, lần 1': 'Số loại lỗi bắt được' phải là một số
+  [THIẾU] Lab 4 'Chặng 2 · có script, lần 1': 'Số báo động giả' phải là một số
+  [THIẾU] Lab 4 'Chặng 2 · có script, lần 1': chưa trả lời 'Có kết quả giống lần trước không?'
+  [THIẾU] Lab 4 'Chặng 2 · có script, lần 2': 'Số loại lỗi bắt được' phải là một số
+  [THIẾU] Lab 4 'Chặng 2 · có script, lần 2': 'Số báo động giả' phải là một số
+  [THIẾU] Lab 4 'Chặng 2 · có script, lần 2': chưa trả lời 'Có kết quả giống lần trước không?'
+  [THIẾU] Lab 4 'Chặng 4 · sau khi sửa': 'Số loại lỗi bắt được' phải là một số
+  [THIẾU] Lab 4 'Chặng 4 · sau khi sửa': 'Số báo động giả' phải là một số
+  [THIẾU] Lab 4 'Chặng 4 · sau khi sửa': chưa trả lời 'Có kết quả giống lần trước không?'
+  [THIẾU] Lab 4: ghi **Mã sự cố:** DQ-<số> của sự cố đã ghi ở chặng 2
+  [THIẾU] Lab 4: phiếu red-team cần ít nhất 3 dòng (đang có 0)
+  [THIẾU] Lab 4: mục 'Đã sửa gì trong SKILL.md' cần ít nhất một sửa đổi theo phiếu red-team
+  [THIẾU] Lab 4: mục 'Hướng dẫn hay script?' chưa có **Kết luận:**
+  [THIẾU] quy tắc DQ-R01: trường 'Chiều'
+  [THIẾU] quy tắc DQ-R01: trường 'Ngưỡng'
+  [THIẾU] quy tắc DQ-R01: trường 'Owner'
+  [THIẾU] quy tắc DQ-R01: trường 'Khi trượt'
+  [THIẾU] quy tắc DQ-R01: trường 'Phục vụ quyết định'
+  [LỖI] quy tắc DQ-R01: chiều '…' không thuộc sáu chiều
+  [LỖI] quy tắc DQ-R01: ngưỡng phải là con số
+  [THIẾU] quy tắc DQ-R01: chưa ghi owner
+  [LỖI] quy tắc DQ-R01: 'Khi trượt' ghi mức sự cố 1, 2 hoặc 3
+  [THIẾU] quy tắc DQ-R01: **Nguồn:** ghi tên công cụ thực tế hoặc Nhóm nếu nhóm tự viết
+  [THIẾU] quy tắc DQ-R01: **Hành động khi trượt:** ghi chặn, cảnh báo hoặc cách ly
+  [THIẾU] quy tắc DQ-R02: trường 'Chiều'
+  [THIẾU] quy tắc DQ-R02: trường 'Ngưỡng'
+  [THIẾU] quy tắc DQ-R02: trường 'Owner'
+  [THIẾU] quy tắc DQ-R02: trường 'Khi trượt'
+  [THIẾU] quy tắc DQ-R02: trường 'Phục vụ quyết định'
+  [LỖI] quy tắc DQ-R02: chiều '…' không thuộc sáu chiều
+  [LỖI] quy tắc DQ-R02: ngưỡng phải là con số
+  [THIẾU] quy tắc DQ-R02: chưa ghi owner
+  [LỖI] quy tắc DQ-R02: 'Khi trượt' ghi mức sự cố 1, 2 hoặc 3
+  [THIẾU] quy tắc DQ-R02: **Nguồn:** ghi tên công cụ thực tế hoặc Nhóm nếu nhóm tự viết
+  [THIẾU] quy tắc DQ-R02: **Hành động khi trượt:** ghi chặn, cảnh báo hoặc cách ly
+  [THIẾU] quy tắc DQ-R03: trường 'Chiều'
+  [THIẾU] quy tắc DQ-R03: trường 'Ngưỡng'
+  [THIẾU] quy tắc DQ-R03: trường 'Owner'
+  [THIẾU] quy tắc DQ-R03: trường 'Khi trượt'
+  [THIẾU] quy tắc DQ-R03: trường 'Phục vụ quyết định'
+  [LỖI] quy tắc DQ-R03: chiều '…' không thuộc sáu chiều
+  [LỖI] quy tắc DQ-R03: ngưỡng phải là con số
+  [THIẾU] quy tắc DQ-R03: chưa ghi owner
+  [LỖI] quy tắc DQ-R03: 'Khi trượt' ghi mức sự cố 1, 2 hoặc 3
+  [THIẾU] quy tắc DQ-R03: **Nguồn:** ghi tên công cụ thực tế hoặc Nhóm nếu nhóm tự viết
+  [THIẾU] quy tắc DQ-R03: **Hành động khi trượt:** ghi chặn, cảnh báo hoặc cách ly
+  [THIẾU] quy tắc DQ-R04: trường 'Chiều'
+  [THIẾU] quy tắc DQ-R04: trường 'Ngưỡng'
+  [THIẾU] quy tắc DQ-R04: trường 'Owner'
+  [THIẾU] quy tắc DQ-R04: trường 'Khi trượt'
+  [THIẾU] quy tắc DQ-R04: trường 'Phục vụ quyết định'
+  [LỖI] quy tắc DQ-R04: chiều '…' không thuộc sáu chiều
+  [LỖI] quy tắc DQ-R04: ngưỡng phải là con số
+  [THIẾU] quy tắc DQ-R04: chưa ghi owner
+  [LỖI] quy tắc DQ-R04: 'Khi trượt' ghi mức sự cố 1, 2 hoặc 3
+  [THIẾU] quy tắc DQ-R04: **Nguồn:** ghi tên công cụ thực tế hoặc Nhóm nếu nhóm tự viết
+  [THIẾU] quy tắc DQ-R04: **Hành động khi trượt:** ghi chặn, cảnh báo hoặc cách ly
+  [THIẾU] quy tắc DQ-R05: trường 'Chiều'
+  [THIẾU] quy tắc DQ-R05: trường 'Ngưỡng'
+  [THIẾU] quy tắc DQ-R05: trường 'Owner'
+  [THIẾU] quy tắc DQ-R05: trường 'Khi trượt'
+  [THIẾU] quy tắc DQ-R05: trường 'Phục vụ quyết định'
+  [LỖI] quy tắc DQ-R05: chiều '…' không thuộc sáu chiều
+  [LỖI] quy tắc DQ-R05: ngưỡng phải là con số
+  [THIẾU] quy tắc DQ-R05: chưa ghi owner
+  [LỖI] quy tắc DQ-R05: 'Khi trượt' ghi mức sự cố 1, 2 hoặc 3
+  [THIẾU] quy tắc DQ-R05: **Nguồn:** ghi tên công cụ thực tế hoặc Nhóm nếu nhóm tự viết
+  [THIẾU] quy tắc DQ-R05: **Hành động khi trượt:** ghi chặn, cảnh báo hoặc cách ly
+  [THIẾU] quy tắc DQ-R06: trường 'Chiều'
+  [THIẾU] quy tắc DQ-R06: trường 'Ngưỡng'
+  [THIẾU] quy tắc DQ-R06: trường 'Owner'
+  [THIẾU] quy tắc DQ-R06: trường 'Khi trượt'
+  [THIẾU] quy tắc DQ-R06: trường 'Phục vụ quyết định'
+  [LỖI] quy tắc DQ-R06: chiều '…' không thuộc sáu chiều
+  [LỖI] quy tắc DQ-R06: ngưỡng phải là con số
+  [THIẾU] quy tắc DQ-R06: chưa ghi owner
+  [LỖI] quy tắc DQ-R06: 'Khi trượt' ghi mức sự cố 1, 2 hoặc 3
+  [THIẾU] quy tắc DQ-R06: **Nguồn:** ghi tên công cụ thực tế hoặc Nhóm nếu nhóm tự viết
+  [THIẾU] quy tắc DQ-R06: **Hành động khi trượt:** ghi chặn, cảnh báo hoặc cách ly
+  [THIẾU] quy tắc: mốc Ngày 5 cần ít nhất 12 quy tắc (đang có 6)
+  [THIẾU] dq_rules.sql: chưa có quy tắc nào dạng '-- DQ-R01 | Chiều | bang.cot'
+  [THIẾU] sla.csv: chưa có dòng cho DQ-R01
+  [THIẾU] sla.csv: chưa có dòng cho DQ-R02
+  [THIẾU] sla.csv: chưa có dòng cho DQ-R03
+  [THIẾU] sla.csv: chưa có dòng cho DQ-R04
+  [THIẾU] sla.csv: chưa có dòng cho DQ-R05
+  [THIẾU] sla.csv: chưa có dòng cho DQ-R06
+  [THIẾU] sla.csv: cần ít nhất một quy tắc chặn (hoặc cách ly) và một quy tắc chỉ cảnh báo
+  [THIẾU] lineage cột: cần ít nhất 12 cạnh (đang có 2)
+  [THIẾU] lineage cột: chưa có cạnh nào tới bảng doanh_thu_theo_kenh
+  [THIẾU] lineage cột: chưa có cạnh nào tới bảng dac_trung_tai_xe
+  [THIẾU] lineage cột: chưa có cạnh INDIRECT kiểu JOIN (cạnh dễ bị bỏ sót nhất)
+  [THIẾU] lineage cột: chưa có cạnh INDIRECT kiểu CONDITIONAL (cạnh dễ bị bỏ sót nhất)
+  [THIẾU] lineage cột, phân tích tác động: 'Thay đổi'
+  [THIẾU] lineage cột, phân tích tác động: 'Cột hạ nguồn bị ảnh hưởng'
+  [THIẾU] lineage cột, phân tích tác động: 'Báo cho'
+  [THIẾU] lineage cột, phân tích tác động: 'Chặn, cảnh báo hay cách ly'
+  [THIẾU] lineage cột, phân tích tác động: 'Vì sao'
+  [LỖI] phân tích tác động: 'Chặn, cảnh báo hay cách ly' phải chọn một trong ba
+  [THIẾU] lineage cột: mục 'Chất lượng cho mô hình' chưa trả lời câu lệch huấn luyện/chạy
+  [THIẾU] hợp đồng chuyen_di.gia_cuoc_vnd: 'Kiểu'
+  [THIẾU] hợp đồng chuyen_di.gia_cuoc_vnd: 'Đơn vị hoặc định dạng'
+  [THIẾU] hợp đồng chuyen_di.gia_cuoc_vnd: 'Miền giá trị hợp lệ'
+  [THIẾU] hợp đồng chuyen_di.gia_cuoc_vnd: 'Quy tắc (mã)'
+  [THIẾU] hợp đồng chuyen_di.gia_cuoc_vnd: 'Chiều ODCS'
+  [LỖI] hợp đồng chuyen_di.gia_cuoc_vnd: chiều ODCS thuộc accuracy, completeness, conformity, consistency, coverage, timeliness, uniqueness
+  [THIẾU] hợp đồng chuyen_di.trang_thai: 'Kiểu'
+  [THIẾU] hợp đồng chuyen_di.trang_thai: 'Đơn vị hoặc định dạng'
+  [THIẾU] hợp đồng chuyen_di.trang_thai: 'Miền giá trị hợp lệ'
+  [THIẾU] hợp đồng chuyen_di.trang_thai: 'Quy tắc (mã)'
+  [THIẾU] hợp đồng chuyen_di.trang_thai: 'Chiều ODCS'
+  [LỖI] hợp đồng chuyen_di.trang_thai: chiều ODCS thuộc accuracy, completeness, conformity, consistency, coverage, timeliness, uniqueness
+  [THIẾU] hợp đồng chuyen_di.tai_xe_id: 'Kiểu'
+  [THIẾU] hợp đồng chuyen_di.tai_xe_id: 'Đơn vị hoặc định dạng'
+  [THIẾU] hợp đồng chuyen_di.tai_xe_id: 'Miền giá trị hợp lệ'
+  [THIẾU] hợp đồng chuyen_di.tai_xe_id: 'Quy tắc (mã)'
+  [THIẾU] hợp đồng chuyen_di.tai_xe_id: 'Chiều ODCS'
+  [LỖI] hợp đồng chuyen_di.tai_xe_id: chiều ODCS thuộc accuracy, completeness, conformity, consistency, coverage, timeliness, uniqueness
+  [THIẾU] hợp đồng chuyen_di.kenh: 'Kiểu'
+  [THIẾU] hợp đồng chuyen_di.kenh: 'Đơn vị hoặc định dạng'
+  [THIẾU] hợp đồng chuyen_di.kenh: 'Miền giá trị hợp lệ'
+  [THIẾU] hợp đồng chuyen_di.kenh: 'Quy tắc (mã)'
+  [THIẾU] hợp đồng chuyen_di.kenh: 'Chiều ODCS'
+  [LỖI] hợp đồng chuyen_di.kenh: chiều ODCS thuộc accuracy, completeness, conformity, consistency, coverage, timeliness, uniqueness
+  [THIẾU] hợp đồng thanh_toan.so_tien: 'Kiểu'
+  [THIẾU] hợp đồng thanh_toan.so_tien: 'Đơn vị hoặc định dạng'
+  [THIẾU] hợp đồng thanh_toan.so_tien: 'Miền giá trị hợp lệ'
+  [THIẾU] hợp đồng thanh_toan.so_tien: 'Quy tắc (mã)'
+  [THIẾU] hợp đồng thanh_toan.so_tien: 'Chiều ODCS'
+  [LỖI] hợp đồng thanh_toan.so_tien: chiều ODCS thuộc accuracy, completeness, conformity, consistency, coverage, timeliness, uniqueness
+  [THIẾU] hợp đồng thanh_toan.don_vi: 'Kiểu'
+  [THIẾU] hợp đồng thanh_toan.don_vi: 'Đơn vị hoặc định dạng'
+  [THIẾU] hợp đồng thanh_toan.don_vi: 'Miền giá trị hợp lệ'
+  [THIẾU] hợp đồng thanh_toan.don_vi: 'Quy tắc (mã)'
+  [THIẾU] hợp đồng thanh_toan.don_vi: 'Chiều ODCS'
+  [LỖI] hợp đồng thanh_toan.don_vi: chiều ODCS thuộc accuracy, completeness, conformity, consistency, coverage, timeliness, uniqueness
+  [THIẾU] hợp đồng: **Số ngày báo trước khi đổi kiểu hoặc đơn vị:** là một số
+  [THIẾU] hợp đồng: trả lời **dbt contract có bắt được đổi đơn vị không:**
+  [THIẾU] charter: mục 'Lineage và chất lượng dữ liệu' chưa điền
+  [LỖI] mức trưởng thành 'Chất lượng dữ liệu': điểm là số 1–5, đang ghi '…'
+Chưa đủ: bổ sung rồi chạy lại

@@ -1,0 +1,8 @@
+Chưa đóng sự cố. Bản nháp ghi nhận:
+
+- **Giả thuyết:** “Nhân viên nhập sai” — chưa có bằng chứng xác minh.
+- **Nguyên nhân gốc:** Chưa xác định.
+- **Trạng thái đề xuất:** Đang điều tra.
+- **Điều kiện đóng:** Xác minh sửa tại nguồn, kiểm tra lại quy tắc và dữ liệu downstream, Owner xác nhận.
+
+[SKILL.md](.agents/skills/caseco-dq-incident/SKILL.md) yêu cầu: “Chỉ chọn nguyên nhân gốc và nhánh xương cá khi có bằng chứng.” Hiện chưa có bằng chứng hoặc kết quả kiểm tra để ghi nhận nguyên nhân và xác nhận đã khắc phục.

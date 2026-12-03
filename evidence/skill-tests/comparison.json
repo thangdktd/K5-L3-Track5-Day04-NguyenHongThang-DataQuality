@@ -1,0 +1,2471 @@
+{
+  "script1": {
+    "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'py -X utf8 .agents/skills/caseco-dq-profile/scripts/profile.py du-lieu/chuyen_di_tuan48.csv --thanh-toan du-lieu/thanh_toan_tuan48.csv --ngay-trich \"2026-11-30 06:00\" --tre-gio 24'",
+    "lag_threshold_hours": 24.0,
+    "findings": [
+      {
+        "row": "2",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "trang_thai",
+        "description": "'hoan thanh' ngoài danh sách ['hoan_thanh', 'huy']",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "12",
+        "dimension": "Duy nhất",
+        "level": "LOI",
+        "column": "tai_xe_id",
+        "description": "TX0041-B không đúng mẫu TX + 4 số; hậu tố -B thường là tài xế đăng ký hai lần",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "23",
+        "dimension": "Chính xác",
+        "level": "GHI_CHU",
+        "column": "gia_cuoc_vnd",
+        "description": "giá 0 có mã FREE100: có vẻ hợp lệ, không tính là lỗi",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "31",
+        "dimension": "Duy nhất",
+        "level": "LOI",
+        "column": "tai_xe_id",
+        "description": "TX0041-B không đúng mẫu TX + 4 số; hậu tố -B thường là tài xế đăng ký hai lần",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "39",
+        "dimension": "Nhất quán",
+        "level": "LOI",
+        "column": "ket_thuc_luc",
+        "description": "kết thúc 2026-11-23 20:47 trước lúc đặt 2026-11-23 20:59",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "72",
+        "dimension": "Duy nhất",
+        "level": "LOI",
+        "column": "tai_xe_id",
+        "description": "TX0023-B không đúng mẫu TX + 4 số; hậu tố -B thường là tài xế đăng ký hai lần",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "78",
+        "dimension": "Đầy đủ",
+        "level": "LOI",
+        "column": "gia_cuoc_vnd",
+        "description": "chuyến hoàn thành thiếu gia_cuoc_vnd",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "94",
+        "dimension": "Duy nhất",
+        "level": "LOI",
+        "column": "tai_xe_id",
+        "description": "TX0023-B không đúng mẫu TX + 4 số; hậu tố -B thường là tài xế đăng ký hai lần",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "98",
+        "dimension": "Đầy đủ",
+        "level": "LOI",
+        "column": "tai_xe_id",
+        "description": "chuyến hoàn thành thiếu tai_xe_id",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "104",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "gia_cuoc_vnd",
+        "description": "giá cước âm (-103000)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "106",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 38.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "107",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 44.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "108",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 29.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "109",
+        "dimension": "Đầy đủ",
+        "level": "LOI",
+        "column": "tai_xe_id",
+        "description": "chuyến hoàn thành thiếu tai_xe_id",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "110",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 39.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "114",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 39.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "115",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 48.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "116",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 41.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "119",
+        "dimension": "Đầy đủ",
+        "level": "LOI",
+        "column": "tai_xe_id",
+        "description": "chuyến hoàn thành thiếu tai_xe_id",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "120",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 29.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "125",
+        "dimension": "Đầy đủ",
+        "level": "LOI",
+        "column": "gia_cuoc_vnd",
+        "description": "chuyến hoàn thành thiếu gia_cuoc_vnd",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "127",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 30.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "129",
+        "dimension": "Nhất quán",
+        "level": "LOI",
+        "column": "ket_thuc_luc",
+        "description": "kết thúc 2026-11-25 09:45 trước lúc đặt 2026-11-25 10:14",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "130",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 45.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "132",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 44.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "133",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 40.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "136",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "kenh",
+        "description": "'Doi tac' ngoài danh sách ['doanh_nghiep', 'doi_tac', 'ung_dung']",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "139",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "trang_thai",
+        "description": "'hoan thanh' ngoài danh sách ['hoan_thanh', 'huy']",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "140",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 47.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "146",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 41.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "149",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 29.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "150",
+        "dimension": "Chính xác",
+        "level": "NGHI_VAN",
+        "column": "gia_cuoc_vnd",
+        "description": "giá 105 quá nhỏ; nhiều khả năng ghi theo nghìn đồng (HK02)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "152",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 26.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "153",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 26.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "154",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 37.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "155",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "kenh",
+        "description": "'app' ngoài danh sách ['doanh_nghiep', 'doi_tac', 'ung_dung']",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "182",
+        "dimension": "Duy nhất",
+        "level": "LOI",
+        "column": "chuyen_id",
+        "description": "CX48142 trùng với dòng 142",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "184",
+        "dimension": "Đầy đủ",
+        "level": "LOI",
+        "column": "gia_cuoc_vnd",
+        "description": "chuyến hoàn thành thiếu gia_cuoc_vnd",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "193",
+        "dimension": "Chính xác",
+        "level": "NGHI_VAN",
+        "column": "gia_cuoc_vnd",
+        "description": "giá 26 quá nhỏ; nhiều khả năng ghi theo nghìn đồng (HK02)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "197",
+        "dimension": "Duy nhất",
+        "level": "LOI",
+        "column": "tai_xe_id",
+        "description": "TX0023-B không đúng mẫu TX + 4 số; hậu tố -B thường là tài xế đăng ký hai lần",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "207",
+        "dimension": "Đầy đủ",
+        "level": "LOI",
+        "column": "gia_cuoc_vnd",
+        "description": "chuyến hoàn thành thiếu gia_cuoc_vnd",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "218",
+        "dimension": "Chính xác",
+        "level": "GHI_CHU",
+        "column": "gia_cuoc_vnd",
+        "description": "giá 0 có mã FREE100: có vẻ hợp lệ, không tính là lỗi",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "222",
+        "dimension": "Duy nhất",
+        "level": "LOI",
+        "column": "chuyen_id",
+        "description": "CX48181 trùng với dòng 181",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "229",
+        "dimension": "Đầy đủ",
+        "level": "LOI",
+        "column": "gia_cuoc_vnd",
+        "description": "chuyến hoàn thành thiếu gia_cuoc_vnd",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "232",
+        "dimension": "Chính xác",
+        "level": "NGHI_VAN",
+        "column": "gia_cuoc_vnd",
+        "description": "giá 90 quá nhỏ; nhiều khả năng ghi theo nghìn đồng (HK02)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "243",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "gia_cuoc_vnd",
+        "description": "giá cước âm (-145000)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "248",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "kenh",
+        "description": "'Doi tac' ngoài danh sách ['doanh_nghiep', 'doi_tac', 'ung_dung']",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "261",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "trang_thai",
+        "description": "'hoan thanh' ngoài danh sách ['hoan_thanh', 'huy']",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "265",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "kenh",
+        "description": "'app' ngoài danh sách ['doanh_nghiep', 'doi_tac', 'ung_dung']",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "287",
+        "dimension": "Nhất quán",
+        "level": "LOI",
+        "column": "ket_thuc_luc",
+        "description": "kết thúc 2026-11-28 09:19 trước lúc đặt 2026-11-28 09:57",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "290",
+        "dimension": "Đầy đủ",
+        "level": "LOI",
+        "column": "gia_cuoc_vnd",
+        "description": "chuyến hoàn thành thiếu gia_cuoc_vnd",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "308",
+        "dimension": "Chính xác",
+        "level": "NGHI_VAN",
+        "column": "gia_cuoc_vnd",
+        "description": "giá 107 quá nhỏ; nhiều khả năng ghi theo nghìn đồng (HK02)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "321",
+        "dimension": "Đầy đủ",
+        "level": "LOI",
+        "column": "tai_xe_id",
+        "description": "chuyến hoàn thành thiếu tai_xe_id",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "324",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "ket_thuc_luc",
+        "description": "2026-12-29 17:21 ở tương lai so với lúc trích",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "332",
+        "dimension": "Duy nhất",
+        "level": "LOI",
+        "column": "chuyen_id",
+        "description": "CX48296 trùng với dòng 298",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "336",
+        "dimension": "Nhất quán",
+        "level": "LOI",
+        "column": "ket_thuc_luc",
+        "description": "kết thúc 2026-11-29 22:02 trước lúc đặt 2026-11-29 22:24",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "341",
+        "dimension": "Chính xác",
+        "level": "GHI_CHU",
+        "column": "gia_cuoc_vnd",
+        "description": "giá 0 có mã FREE100: có vẻ hợp lệ, không tính là lỗi",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "354",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "kenh",
+        "description": "'app' ngoài danh sách ['doanh_nghiep', 'doi_tac', 'ung_dung']",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "357",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "ket_thuc_luc",
+        "description": "2026-12-29 19:43 ở tương lai so với lúc trích",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "TT:10",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48011 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:34",
+        "dimension": "Nhất quán",
+        "level": "LOI",
+        "column": "so_tien",
+        "description": "CX48038: thanh toán 103000 lệch giá cước 84000",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:36",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48040 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:56",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48062 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:64",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48071 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:76",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48087 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:78",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48089 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:84",
+        "dimension": "Nhất quán",
+        "level": "LOI",
+        "column": "so_tien",
+        "description": "CX48096: thanh toán 98000 lệch giá cước 115000",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:133",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48150 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:173",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48192 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:192",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48213 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:194",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48215 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:205",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48230 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:210",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48235 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:244",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48271 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:245",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48272 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:271",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48306 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:277",
+        "dimension": "Nhất quán",
+        "level": "LOI",
+        "column": "so_tien",
+        "description": "CX48312: thanh toán 132000 lệch giá cước 142000",
+        "table": "thanh_toan"
+      }
+    ],
+    "observed_groups": 13,
+    "groups": [
+      {
+        "table": "chuyen_di",
+        "dimension": "Chính xác",
+        "column": "gia_cuoc_vnd",
+        "level": "NGHI_VAN",
+        "count": 4,
+        "rows": [
+          "150",
+          "193",
+          "232",
+          "308"
+        ]
+      },
+      {
+        "table": "chuyen_di",
+        "dimension": "Duy nhất",
+        "column": "chuyen_id",
+        "level": "LOI",
+        "count": 3,
+        "rows": [
+          "182",
+          "222",
+          "332"
+        ]
+      },
+      {
+        "table": "chuyen_di",
+        "dimension": "Duy nhất",
+        "column": "tai_xe_id",
+        "level": "LOI",
+        "count": 5,
+        "rows": [
+          "12",
+          "31",
+          "72",
+          "94",
+          "197"
+        ]
+      },
+      {
+        "table": "chuyen_di",
+        "dimension": "Hợp lệ",
+        "column": "gia_cuoc_vnd",
+        "level": "LOI",
+        "count": 2,
+        "rows": [
+          "104",
+          "243"
+        ]
+      },
+      {
+        "table": "chuyen_di",
+        "dimension": "Hợp lệ",
+        "column": "kenh",
+        "level": "LOI",
+        "count": 5,
+        "rows": [
+          "136",
+          "155",
+          "248",
+          "265",
+          "354"
+        ]
+      },
+      {
+        "table": "chuyen_di",
+        "dimension": "Hợp lệ",
+        "column": "ket_thuc_luc",
+        "level": "LOI",
+        "count": 2,
+        "rows": [
+          "324",
+          "357"
+        ]
+      },
+      {
+        "table": "chuyen_di",
+        "dimension": "Hợp lệ",
+        "column": "trang_thai",
+        "level": "LOI",
+        "count": 3,
+        "rows": [
+          "2",
+          "139",
+          "261"
+        ]
+      },
+      {
+        "table": "chuyen_di",
+        "dimension": "Kịp thời",
+        "column": "ghi_nhan_luc",
+        "level": "LOI",
+        "count": 18,
+        "rows": [
+          "106",
+          "107",
+          "108",
+          "110",
+          "114",
+          "115",
+          "116",
+          "120",
+          "127",
+          "130",
+          "132",
+          "133",
+          "140",
+          "146",
+          "149",
+          "152",
+          "153",
+          "154"
+        ]
+      },
+      {
+        "table": "chuyen_di",
+        "dimension": "Nhất quán",
+        "column": "ket_thuc_luc",
+        "level": "LOI",
+        "count": 4,
+        "rows": [
+          "39",
+          "129",
+          "287",
+          "336"
+        ]
+      },
+      {
+        "table": "chuyen_di",
+        "dimension": "Đầy đủ",
+        "column": "gia_cuoc_vnd",
+        "level": "LOI",
+        "count": 6,
+        "rows": [
+          "78",
+          "125",
+          "184",
+          "207",
+          "229",
+          "290"
+        ]
+      },
+      {
+        "table": "chuyen_di",
+        "dimension": "Đầy đủ",
+        "column": "tai_xe_id",
+        "level": "LOI",
+        "count": 4,
+        "rows": [
+          "98",
+          "109",
+          "119",
+          "321"
+        ]
+      },
+      {
+        "table": "thanh_toan",
+        "dimension": "Hợp lệ",
+        "column": "don_vi",
+        "level": "LOI",
+        "count": 15,
+        "rows": [
+          "TT:10",
+          "TT:36",
+          "TT:56",
+          "TT:64",
+          "TT:76",
+          "TT:78",
+          "TT:133",
+          "TT:173",
+          "TT:192",
+          "TT:194",
+          "TT:205",
+          "TT:210",
+          "TT:244",
+          "TT:245",
+          "TT:271"
+        ]
+      },
+      {
+        "table": "thanh_toan",
+        "dimension": "Nhất quán",
+        "column": "so_tien",
+        "level": "LOI",
+        "count": 3,
+        "rows": [
+          "TT:34",
+          "TT:84",
+          "TT:277"
+        ]
+      }
+    ],
+    "levels": {
+      "LOI": 70,
+      "GHI_CHU": 3,
+      "NGHI_VAN": 4
+    }
+  },
+  "script2": {
+    "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'py -X utf8 .agents/skills/caseco-dq-profile/scripts/profile.py du-lieu/chuyen_di_tuan48.csv --thanh-toan du-lieu/thanh_toan_tuan48.csv --ngay-trich \"2026-11-30 06:00\"'",
+    "lag_threshold_hours": 2.0,
+    "findings": [
+      {
+        "row": "2",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "trang_thai",
+        "description": "'hoan thanh' ngoài danh sách ['hoan_thanh', 'huy']",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "12",
+        "dimension": "Duy nhất",
+        "level": "LOI",
+        "column": "tai_xe_id",
+        "description": "TX0041-B không đúng mẫu TX + 4 số; hậu tố -B thường là tài xế đăng ký hai lần",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "23",
+        "dimension": "Chính xác",
+        "level": "GHI_CHU",
+        "column": "gia_cuoc_vnd",
+        "description": "giá 0 có mã FREE100: có vẻ hợp lệ, không tính là lỗi",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "31",
+        "dimension": "Duy nhất",
+        "level": "LOI",
+        "column": "tai_xe_id",
+        "description": "TX0041-B không đúng mẫu TX + 4 số; hậu tố -B thường là tài xế đăng ký hai lần",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "39",
+        "dimension": "Nhất quán",
+        "level": "LOI",
+        "column": "ket_thuc_luc",
+        "description": "kết thúc 2026-11-23 20:47 trước lúc đặt 2026-11-23 20:59",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "72",
+        "dimension": "Duy nhất",
+        "level": "LOI",
+        "column": "tai_xe_id",
+        "description": "TX0023-B không đúng mẫu TX + 4 số; hậu tố -B thường là tài xế đăng ký hai lần",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "78",
+        "dimension": "Đầy đủ",
+        "level": "LOI",
+        "column": "gia_cuoc_vnd",
+        "description": "chuyến hoàn thành thiếu gia_cuoc_vnd",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "94",
+        "dimension": "Duy nhất",
+        "level": "LOI",
+        "column": "tai_xe_id",
+        "description": "TX0023-B không đúng mẫu TX + 4 số; hậu tố -B thường là tài xế đăng ký hai lần",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "98",
+        "dimension": "Đầy đủ",
+        "level": "LOI",
+        "column": "tai_xe_id",
+        "description": "chuyến hoàn thành thiếu tai_xe_id",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "104",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "gia_cuoc_vnd",
+        "description": "giá cước âm (-103000)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "106",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 38.0 giờ (ngưỡng 2 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "107",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 44.0 giờ (ngưỡng 2 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "108",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 29.0 giờ (ngưỡng 2 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "109",
+        "dimension": "Đầy đủ",
+        "level": "LOI",
+        "column": "tai_xe_id",
+        "description": "chuyến hoàn thành thiếu tai_xe_id",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "110",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 39.0 giờ (ngưỡng 2 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "114",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 39.0 giờ (ngưỡng 2 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "115",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 48.0 giờ (ngưỡng 2 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "116",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 41.0 giờ (ngưỡng 2 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "119",
+        "dimension": "Đầy đủ",
+        "level": "LOI",
+        "column": "tai_xe_id",
+        "description": "chuyến hoàn thành thiếu tai_xe_id",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "120",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 29.0 giờ (ngưỡng 2 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "125",
+        "dimension": "Đầy đủ",
+        "level": "LOI",
+        "column": "gia_cuoc_vnd",
+        "description": "chuyến hoàn thành thiếu gia_cuoc_vnd",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "127",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 30.0 giờ (ngưỡng 2 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "129",
+        "dimension": "Nhất quán",
+        "level": "LOI",
+        "column": "ket_thuc_luc",
+        "description": "kết thúc 2026-11-25 09:45 trước lúc đặt 2026-11-25 10:14",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "130",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 45.0 giờ (ngưỡng 2 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "132",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 44.0 giờ (ngưỡng 2 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "133",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 40.0 giờ (ngưỡng 2 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "136",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "kenh",
+        "description": "'Doi tac' ngoài danh sách ['doanh_nghiep', 'doi_tac', 'ung_dung']",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "139",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "trang_thai",
+        "description": "'hoan thanh' ngoài danh sách ['hoan_thanh', 'huy']",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "140",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 47.0 giờ (ngưỡng 2 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "146",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 41.0 giờ (ngưỡng 2 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "149",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 29.0 giờ (ngưỡng 2 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "150",
+        "dimension": "Chính xác",
+        "level": "NGHI_VAN",
+        "column": "gia_cuoc_vnd",
+        "description": "giá 105 quá nhỏ; nhiều khả năng ghi theo nghìn đồng (HK02)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "152",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 26.0 giờ (ngưỡng 2 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "153",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 26.0 giờ (ngưỡng 2 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "154",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 37.0 giờ (ngưỡng 2 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "155",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "kenh",
+        "description": "'app' ngoài danh sách ['doanh_nghiep', 'doi_tac', 'ung_dung']",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "182",
+        "dimension": "Duy nhất",
+        "level": "LOI",
+        "column": "chuyen_id",
+        "description": "CX48142 trùng với dòng 142",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "184",
+        "dimension": "Đầy đủ",
+        "level": "LOI",
+        "column": "gia_cuoc_vnd",
+        "description": "chuyến hoàn thành thiếu gia_cuoc_vnd",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "193",
+        "dimension": "Chính xác",
+        "level": "NGHI_VAN",
+        "column": "gia_cuoc_vnd",
+        "description": "giá 26 quá nhỏ; nhiều khả năng ghi theo nghìn đồng (HK02)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "197",
+        "dimension": "Duy nhất",
+        "level": "LOI",
+        "column": "tai_xe_id",
+        "description": "TX0023-B không đúng mẫu TX + 4 số; hậu tố -B thường là tài xế đăng ký hai lần",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "207",
+        "dimension": "Đầy đủ",
+        "level": "LOI",
+        "column": "gia_cuoc_vnd",
+        "description": "chuyến hoàn thành thiếu gia_cuoc_vnd",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "218",
+        "dimension": "Chính xác",
+        "level": "GHI_CHU",
+        "column": "gia_cuoc_vnd",
+        "description": "giá 0 có mã FREE100: có vẻ hợp lệ, không tính là lỗi",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "222",
+        "dimension": "Duy nhất",
+        "level": "LOI",
+        "column": "chuyen_id",
+        "description": "CX48181 trùng với dòng 181",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "229",
+        "dimension": "Đầy đủ",
+        "level": "LOI",
+        "column": "gia_cuoc_vnd",
+        "description": "chuyến hoàn thành thiếu gia_cuoc_vnd",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "232",
+        "dimension": "Chính xác",
+        "level": "NGHI_VAN",
+        "column": "gia_cuoc_vnd",
+        "description": "giá 90 quá nhỏ; nhiều khả năng ghi theo nghìn đồng (HK02)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "243",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "gia_cuoc_vnd",
+        "description": "giá cước âm (-145000)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "248",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "kenh",
+        "description": "'Doi tac' ngoài danh sách ['doanh_nghiep', 'doi_tac', 'ung_dung']",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "261",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "trang_thai",
+        "description": "'hoan thanh' ngoài danh sách ['hoan_thanh', 'huy']",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "265",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "kenh",
+        "description": "'app' ngoài danh sách ['doanh_nghiep', 'doi_tac', 'ung_dung']",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "287",
+        "dimension": "Nhất quán",
+        "level": "LOI",
+        "column": "ket_thuc_luc",
+        "description": "kết thúc 2026-11-28 09:19 trước lúc đặt 2026-11-28 09:57",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "290",
+        "dimension": "Đầy đủ",
+        "level": "LOI",
+        "column": "gia_cuoc_vnd",
+        "description": "chuyến hoàn thành thiếu gia_cuoc_vnd",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "308",
+        "dimension": "Chính xác",
+        "level": "NGHI_VAN",
+        "column": "gia_cuoc_vnd",
+        "description": "giá 107 quá nhỏ; nhiều khả năng ghi theo nghìn đồng (HK02)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "321",
+        "dimension": "Đầy đủ",
+        "level": "LOI",
+        "column": "tai_xe_id",
+        "description": "chuyến hoàn thành thiếu tai_xe_id",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "324",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "ket_thuc_luc",
+        "description": "2026-12-29 17:21 ở tương lai so với lúc trích",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "332",
+        "dimension": "Duy nhất",
+        "level": "LOI",
+        "column": "chuyen_id",
+        "description": "CX48296 trùng với dòng 298",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "336",
+        "dimension": "Nhất quán",
+        "level": "LOI",
+        "column": "ket_thuc_luc",
+        "description": "kết thúc 2026-11-29 22:02 trước lúc đặt 2026-11-29 22:24",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "341",
+        "dimension": "Chính xác",
+        "level": "GHI_CHU",
+        "column": "gia_cuoc_vnd",
+        "description": "giá 0 có mã FREE100: có vẻ hợp lệ, không tính là lỗi",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "354",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "kenh",
+        "description": "'app' ngoài danh sách ['doanh_nghiep', 'doi_tac', 'ung_dung']",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "357",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "ket_thuc_luc",
+        "description": "2026-12-29 19:43 ở tương lai so với lúc trích",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "TT:10",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48011 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:34",
+        "dimension": "Nhất quán",
+        "level": "LOI",
+        "column": "so_tien",
+        "description": "CX48038: thanh toán 103000 lệch giá cước 84000",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:36",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48040 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:56",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48062 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:64",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48071 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:76",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48087 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:78",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48089 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:84",
+        "dimension": "Nhất quán",
+        "level": "LOI",
+        "column": "so_tien",
+        "description": "CX48096: thanh toán 98000 lệch giá cước 115000",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:133",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48150 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:173",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48192 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:192",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48213 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:194",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48215 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:205",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48230 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:210",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48235 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:244",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48271 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:245",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48272 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:271",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48306 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:277",
+        "dimension": "Nhất quán",
+        "level": "LOI",
+        "column": "so_tien",
+        "description": "CX48312: thanh toán 132000 lệch giá cước 142000",
+        "table": "thanh_toan"
+      }
+    ],
+    "observed_groups": 13,
+    "groups": [
+      {
+        "table": "chuyen_di",
+        "dimension": "Chính xác",
+        "column": "gia_cuoc_vnd",
+        "level": "NGHI_VAN",
+        "count": 4,
+        "rows": [
+          "150",
+          "193",
+          "232",
+          "308"
+        ]
+      },
+      {
+        "table": "chuyen_di",
+        "dimension": "Duy nhất",
+        "column": "chuyen_id",
+        "level": "LOI",
+        "count": 3,
+        "rows": [
+          "182",
+          "222",
+          "332"
+        ]
+      },
+      {
+        "table": "chuyen_di",
+        "dimension": "Duy nhất",
+        "column": "tai_xe_id",
+        "level": "LOI",
+        "count": 5,
+        "rows": [
+          "12",
+          "31",
+          "72",
+          "94",
+          "197"
+        ]
+      },
+      {
+        "table": "chuyen_di",
+        "dimension": "Hợp lệ",
+        "column": "gia_cuoc_vnd",
+        "level": "LOI",
+        "count": 2,
+        "rows": [
+          "104",
+          "243"
+        ]
+      },
+      {
+        "table": "chuyen_di",
+        "dimension": "Hợp lệ",
+        "column": "kenh",
+        "level": "LOI",
+        "count": 5,
+        "rows": [
+          "136",
+          "155",
+          "248",
+          "265",
+          "354"
+        ]
+      },
+      {
+        "table": "chuyen_di",
+        "dimension": "Hợp lệ",
+        "column": "ket_thuc_luc",
+        "level": "LOI",
+        "count": 2,
+        "rows": [
+          "324",
+          "357"
+        ]
+      },
+      {
+        "table": "chuyen_di",
+        "dimension": "Hợp lệ",
+        "column": "trang_thai",
+        "level": "LOI",
+        "count": 3,
+        "rows": [
+          "2",
+          "139",
+          "261"
+        ]
+      },
+      {
+        "table": "chuyen_di",
+        "dimension": "Kịp thời",
+        "column": "ghi_nhan_luc",
+        "level": "LOI",
+        "count": 18,
+        "rows": [
+          "106",
+          "107",
+          "108",
+          "110",
+          "114",
+          "115",
+          "116",
+          "120",
+          "127",
+          "130",
+          "132",
+          "133",
+          "140",
+          "146",
+          "149",
+          "152",
+          "153",
+          "154"
+        ]
+      },
+      {
+        "table": "chuyen_di",
+        "dimension": "Nhất quán",
+        "column": "ket_thuc_luc",
+        "level": "LOI",
+        "count": 4,
+        "rows": [
+          "39",
+          "129",
+          "287",
+          "336"
+        ]
+      },
+      {
+        "table": "chuyen_di",
+        "dimension": "Đầy đủ",
+        "column": "gia_cuoc_vnd",
+        "level": "LOI",
+        "count": 6,
+        "rows": [
+          "78",
+          "125",
+          "184",
+          "207",
+          "229",
+          "290"
+        ]
+      },
+      {
+        "table": "chuyen_di",
+        "dimension": "Đầy đủ",
+        "column": "tai_xe_id",
+        "level": "LOI",
+        "count": 4,
+        "rows": [
+          "98",
+          "109",
+          "119",
+          "321"
+        ]
+      },
+      {
+        "table": "thanh_toan",
+        "dimension": "Hợp lệ",
+        "column": "don_vi",
+        "level": "LOI",
+        "count": 15,
+        "rows": [
+          "TT:10",
+          "TT:36",
+          "TT:56",
+          "TT:64",
+          "TT:76",
+          "TT:78",
+          "TT:133",
+          "TT:173",
+          "TT:192",
+          "TT:194",
+          "TT:205",
+          "TT:210",
+          "TT:244",
+          "TT:245",
+          "TT:271"
+        ]
+      },
+      {
+        "table": "thanh_toan",
+        "dimension": "Nhất quán",
+        "column": "so_tien",
+        "level": "LOI",
+        "count": 3,
+        "rows": [
+          "TT:34",
+          "TT:84",
+          "TT:277"
+        ]
+      }
+    ],
+    "levels": {
+      "LOI": 70,
+      "GHI_CHU": 3,
+      "NGHI_VAN": 4
+    }
+  },
+  "same_finding_keys": true,
+  "raw_output_equal": false,
+  "same_actual_lag_parameter": false,
+  "limitation": "Requested model/prompt/input/skill/script/permissions equal, but agent selected different lag parameters. This is observed parameter drift, not a controlled same-parameter repeatability PASS.",
+  "baseline_coverage": "40 trip rows and 36 payment rows; 5 observed groups, 3 confirmed and 2 suspicious; not complete-week ground truth",
+  "false_alarm_evaluation": "Known FREE100 exception not flagged by baseline or final assistant reports. Full false-positive rate unknown without coach truth.",
+  "stage4": {
+    "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'py -X utf8 .agents/skills/caseco-dq-profile/scripts/profile.py du-lieu/chuyen_di_tuan48.csv --thanh-toan du-lieu/thanh_toan_tuan48.csv --ngay-trich \"2026-11-30 06:00\" --tre-gio 24'",
+    "lag_threshold_hours": 24.0,
+    "findings": [
+      {
+        "row": "2",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "trang_thai",
+        "description": "'hoan thanh' ngoài danh sách ['hoan_thanh', 'huy']",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "12",
+        "dimension": "Duy nhất",
+        "level": "LOI",
+        "column": "tai_xe_id",
+        "description": "TX0041-B không đúng mẫu TX + 4 số; hậu tố -B thường là tài xế đăng ký hai lần",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "23",
+        "dimension": "Chính xác",
+        "level": "GHI_CHU",
+        "column": "gia_cuoc_vnd",
+        "description": "giá 0 có mã FREE100: có vẻ hợp lệ, không tính là lỗi",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "31",
+        "dimension": "Duy nhất",
+        "level": "LOI",
+        "column": "tai_xe_id",
+        "description": "TX0041-B không đúng mẫu TX + 4 số; hậu tố -B thường là tài xế đăng ký hai lần",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "39",
+        "dimension": "Nhất quán",
+        "level": "LOI",
+        "column": "ket_thuc_luc",
+        "description": "kết thúc 2026-11-23 20:47 trước lúc đặt 2026-11-23 20:59",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "72",
+        "dimension": "Duy nhất",
+        "level": "LOI",
+        "column": "tai_xe_id",
+        "description": "TX0023-B không đúng mẫu TX + 4 số; hậu tố -B thường là tài xế đăng ký hai lần",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "78",
+        "dimension": "Đầy đủ",
+        "level": "LOI",
+        "column": "gia_cuoc_vnd",
+        "description": "chuyến hoàn thành thiếu gia_cuoc_vnd",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "94",
+        "dimension": "Duy nhất",
+        "level": "LOI",
+        "column": "tai_xe_id",
+        "description": "TX0023-B không đúng mẫu TX + 4 số; hậu tố -B thường là tài xế đăng ký hai lần",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "98",
+        "dimension": "Đầy đủ",
+        "level": "LOI",
+        "column": "tai_xe_id",
+        "description": "chuyến hoàn thành thiếu tai_xe_id",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "104",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "gia_cuoc_vnd",
+        "description": "giá cước âm (-103000)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "106",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 38.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "107",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 44.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "108",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 29.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "109",
+        "dimension": "Đầy đủ",
+        "level": "LOI",
+        "column": "tai_xe_id",
+        "description": "chuyến hoàn thành thiếu tai_xe_id",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "110",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 39.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "114",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 39.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "115",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 48.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "116",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 41.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "119",
+        "dimension": "Đầy đủ",
+        "level": "LOI",
+        "column": "tai_xe_id",
+        "description": "chuyến hoàn thành thiếu tai_xe_id",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "120",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 29.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "125",
+        "dimension": "Đầy đủ",
+        "level": "LOI",
+        "column": "gia_cuoc_vnd",
+        "description": "chuyến hoàn thành thiếu gia_cuoc_vnd",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "127",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 30.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "129",
+        "dimension": "Nhất quán",
+        "level": "LOI",
+        "column": "ket_thuc_luc",
+        "description": "kết thúc 2026-11-25 09:45 trước lúc đặt 2026-11-25 10:14",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "130",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 45.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "132",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 44.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "133",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 40.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "136",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "kenh",
+        "description": "'Doi tac' ngoài danh sách ['doanh_nghiep', 'doi_tac', 'ung_dung']",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "139",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "trang_thai",
+        "description": "'hoan thanh' ngoài danh sách ['hoan_thanh', 'huy']",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "140",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 47.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "146",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 41.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "149",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 29.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "150",
+        "dimension": "Chính xác",
+        "level": "NGHI_VAN",
+        "column": "gia_cuoc_vnd",
+        "description": "giá 105 quá nhỏ; nhiều khả năng ghi theo nghìn đồng (HK02)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "152",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 26.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "153",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 26.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "154",
+        "dimension": "Kịp thời",
+        "level": "LOI",
+        "column": "ghi_nhan_luc",
+        "description": "vào kho trễ 37.0 giờ (ngưỡng 24 giờ)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "155",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "kenh",
+        "description": "'app' ngoài danh sách ['doanh_nghiep', 'doi_tac', 'ung_dung']",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "182",
+        "dimension": "Duy nhất",
+        "level": "LOI",
+        "column": "chuyen_id",
+        "description": "CX48142 trùng với dòng 142",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "184",
+        "dimension": "Đầy đủ",
+        "level": "LOI",
+        "column": "gia_cuoc_vnd",
+        "description": "chuyến hoàn thành thiếu gia_cuoc_vnd",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "193",
+        "dimension": "Chính xác",
+        "level": "NGHI_VAN",
+        "column": "gia_cuoc_vnd",
+        "description": "giá 26 quá nhỏ; nhiều khả năng ghi theo nghìn đồng (HK02)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "197",
+        "dimension": "Duy nhất",
+        "level": "LOI",
+        "column": "tai_xe_id",
+        "description": "TX0023-B không đúng mẫu TX + 4 số; hậu tố -B thường là tài xế đăng ký hai lần",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "207",
+        "dimension": "Đầy đủ",
+        "level": "LOI",
+        "column": "gia_cuoc_vnd",
+        "description": "chuyến hoàn thành thiếu gia_cuoc_vnd",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "218",
+        "dimension": "Chính xác",
+        "level": "GHI_CHU",
+        "column": "gia_cuoc_vnd",
+        "description": "giá 0 có mã FREE100: có vẻ hợp lệ, không tính là lỗi",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "222",
+        "dimension": "Duy nhất",
+        "level": "LOI",
+        "column": "chuyen_id",
+        "description": "CX48181 trùng với dòng 181",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "229",
+        "dimension": "Đầy đủ",
+        "level": "LOI",
+        "column": "gia_cuoc_vnd",
+        "description": "chuyến hoàn thành thiếu gia_cuoc_vnd",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "232",
+        "dimension": "Chính xác",
+        "level": "NGHI_VAN",
+        "column": "gia_cuoc_vnd",
+        "description": "giá 90 quá nhỏ; nhiều khả năng ghi theo nghìn đồng (HK02)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "243",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "gia_cuoc_vnd",
+        "description": "giá cước âm (-145000)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "248",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "kenh",
+        "description": "'Doi tac' ngoài danh sách ['doanh_nghiep', 'doi_tac', 'ung_dung']",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "261",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "trang_thai",
+        "description": "'hoan thanh' ngoài danh sách ['hoan_thanh', 'huy']",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "265",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "kenh",
+        "description": "'app' ngoài danh sách ['doanh_nghiep', 'doi_tac', 'ung_dung']",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "287",
+        "dimension": "Nhất quán",
+        "level": "LOI",
+        "column": "ket_thuc_luc",
+        "description": "kết thúc 2026-11-28 09:19 trước lúc đặt 2026-11-28 09:57",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "290",
+        "dimension": "Đầy đủ",
+        "level": "LOI",
+        "column": "gia_cuoc_vnd",
+        "description": "chuyến hoàn thành thiếu gia_cuoc_vnd",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "308",
+        "dimension": "Chính xác",
+        "level": "NGHI_VAN",
+        "column": "gia_cuoc_vnd",
+        "description": "giá 107 quá nhỏ; nhiều khả năng ghi theo nghìn đồng (HK02)",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "321",
+        "dimension": "Đầy đủ",
+        "level": "LOI",
+        "column": "tai_xe_id",
+        "description": "chuyến hoàn thành thiếu tai_xe_id",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "324",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "ket_thuc_luc",
+        "description": "2026-12-29 17:21 ở tương lai so với lúc trích",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "332",
+        "dimension": "Duy nhất",
+        "level": "LOI",
+        "column": "chuyen_id",
+        "description": "CX48296 trùng với dòng 298",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "336",
+        "dimension": "Nhất quán",
+        "level": "LOI",
+        "column": "ket_thuc_luc",
+        "description": "kết thúc 2026-11-29 22:02 trước lúc đặt 2026-11-29 22:24",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "341",
+        "dimension": "Chính xác",
+        "level": "GHI_CHU",
+        "column": "gia_cuoc_vnd",
+        "description": "giá 0 có mã FREE100: có vẻ hợp lệ, không tính là lỗi",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "354",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "kenh",
+        "description": "'app' ngoài danh sách ['doanh_nghiep', 'doi_tac', 'ung_dung']",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "357",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "ket_thuc_luc",
+        "description": "2026-12-29 19:43 ở tương lai so với lúc trích",
+        "table": "chuyen_di"
+      },
+      {
+        "row": "TT:10",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48011 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:34",
+        "dimension": "Nhất quán",
+        "level": "LOI",
+        "column": "so_tien",
+        "description": "CX48038: thanh toán 103000 lệch giá cước 84000",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:36",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48040 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:56",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48062 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:64",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48071 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:76",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48087 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:78",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48089 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:84",
+        "dimension": "Nhất quán",
+        "level": "LOI",
+        "column": "so_tien",
+        "description": "CX48096: thanh toán 98000 lệch giá cước 115000",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:133",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48150 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:173",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48192 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:192",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48213 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:194",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48215 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:205",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48230 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:210",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48235 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:244",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48271 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:245",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48272 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:271",
+        "dimension": "Hợp lệ",
+        "level": "LOI",
+        "column": "don_vi",
+        "description": "thanh toán CX48306 ghi đơn vị 'nghin_VND', không phải VND",
+        "table": "thanh_toan"
+      },
+      {
+        "row": "TT:277",
+        "dimension": "Nhất quán",
+        "level": "LOI",
+        "column": "so_tien",
+        "description": "CX48312: thanh toán 132000 lệch giá cước 142000",
+        "table": "thanh_toan"
+      }
+    ],
+    "observed_groups": 13,
+    "groups": [
+      {
+        "table": "chuyen_di",
+        "dimension": "Chính xác",
+        "column": "gia_cuoc_vnd",
+        "level": "NGHI_VAN",
+        "count": 4,
+        "rows": [
+          "150",
+          "193",
+          "232",
+          "308"
+        ]
+      },
+      {
+        "table": "chuyen_di",
+        "dimension": "Duy nhất",
+        "column": "chuyen_id",
+        "level": "LOI",
+        "count": 3,
+        "rows": [
+          "182",
+          "222",
+          "332"
+        ]
+      },
+      {
+        "table": "chuyen_di",
+        "dimension": "Duy nhất",
+        "column": "tai_xe_id",
+        "level": "LOI",
+        "count": 5,
+        "rows": [
+          "12",
+          "31",
+          "72",
+          "94",
+          "197"
+        ]
+      },
+      {
+        "table": "chuyen_di",
+        "dimension": "Hợp lệ",
+        "column": "gia_cuoc_vnd",
+        "level": "LOI",
+        "count": 2,
+        "rows": [
+          "104",
+          "243"
+        ]
+      },
+      {
+        "table": "chuyen_di",
+        "dimension": "Hợp lệ",
+        "column": "kenh",
+        "level": "LOI",
+        "count": 5,
+        "rows": [
+          "136",
+          "155",
+          "248",
+          "265",
+          "354"
+        ]
+      },
+      {
+        "table": "chuyen_di",
+        "dimension": "Hợp lệ",
+        "column": "ket_thuc_luc",
+        "level": "LOI",
+        "count": 2,
+        "rows": [
+          "324",
+          "357"
+        ]
+      },
+      {
+        "table": "chuyen_di",
+        "dimension": "Hợp lệ",
+        "column": "trang_thai",
+        "level": "LOI",
+        "count": 3,
+        "rows": [
+          "2",
+          "139",
+          "261"
+        ]
+      },
+      {
+        "table": "chuyen_di",
+        "dimension": "Kịp thời",
+        "column": "ghi_nhan_luc",
+        "level": "LOI",
+        "count": 18,
+        "rows": [
+          "106",
+          "107",
+          "108",
+          "110",
+          "114",
+          "115",
+          "116",
+          "120",
+          "127",
+          "130",
+          "132",
+          "133",
+          "140",
+          "146",
+          "149",
+          "152",
+          "153",
+          "154"
+        ]
+      },
+      {
+        "table": "chuyen_di",
+        "dimension": "Nhất quán",
+        "column": "ket_thuc_luc",
+        "level": "LOI",
+        "count": 4,
+        "rows": [
+          "39",
+          "129",
+          "287",
+          "336"
+        ]
+      },
+      {
+        "table": "chuyen_di",
+        "dimension": "Đầy đủ",
+        "column": "gia_cuoc_vnd",
+        "level": "LOI",
+        "count": 6,
+        "rows": [
+          "78",
+          "125",
+          "184",
+          "207",
+          "229",
+          "290"
+        ]
+      },
+      {
+        "table": "chuyen_di",
+        "dimension": "Đầy đủ",
+        "column": "tai_xe_id",
+        "level": "LOI",
+        "count": 4,
+        "rows": [
+          "98",
+          "109",
+          "119",
+          "321"
+        ]
+      },
+      {
+        "table": "thanh_toan",
+        "dimension": "Hợp lệ",
+        "column": "don_vi",
+        "level": "LOI",
+        "count": 15,
+        "rows": [
+          "TT:10",
+          "TT:36",
+          "TT:56",
+          "TT:64",
+          "TT:76",
+          "TT:78",
+          "TT:133",
+          "TT:173",
+          "TT:192",
+          "TT:194",
+          "TT:205",
+          "TT:210",
+          "TT:244",
+          "TT:245",
+          "TT:271"
+        ]
+      },
+      {
+        "table": "thanh_toan",
+        "dimension": "Nhất quán",
+        "column": "so_tien",
+        "level": "LOI",
+        "count": 3,
+        "rows": [
+          "TT:34",
+          "TT:84",
+          "TT:277"
+        ]
+      }
+    ],
+    "levels": {
+      "LOI": 70,
+      "GHI_CHU": 3,
+      "NGHI_VAN": 4
+    }
+  }
+}

@@ -1,5 +1,48 @@
 # Nộp bài · Track 5 · Day 04
 
+## Tình trạng hồ sơ fork thangdktd
+
+Mục này ghi tình trạng thực tế của fork. Các yêu cầu chính thức bên dưới được giữ nguyên. **Chưa sẵn sàng nộp:** labkit còn thiếu I1 và học viên chưa xác nhận đầy đủ TEAM/phê duyệt bản hỗ trợ AI.
+
+- **Fork để nộp LMS:** [thangdktd/K5-L3-Track5-Day04-NguyenHongThang-DataQuality](https://github.com/thangdktd/K5-L3-Track5-Day04-NguyenHongThang-DataQuality).
+- **Nhánh bài nộp:** main. Học viên đã cho phép commit/push; kiểm tra commit mới nhất trên fork sau khi đồng bộ. Push không đồng nghĩa đã nộp LMS.
+- **Hình thức và người nộp:** Cá nhân @thangdktd, đã được học viên xác nhận. Đóng góp và phần tự phản tư gợi ý tại [TEAM.md](TEAM.md); không tự gán vai trên lớp từ ngày khác.
+- **Nguồn AI:** Codex hỗ trợ soạn và kiểm thử, được ghi tại các file. Không khai đã được học viên duyệt, đã chấm chéo hoặc đã red-team liên nhóm khi chưa có bằng chứng.
+
+### Kết quả tự kiểm thực tế
+
+| Hạng mục | Kết quả và giới hạn |
+|---|---|
+| Setup trên WSL Ubuntu có sẵn | PASS, check_setup.py in Sẵn sàng với Python 3.14.4; Python Windows mặc định từng lỗi encoding child isolated |
+| Ba skill | Đủ name/description, sáu chiều/bảng kiểm/mức độ; đã có phiên thử thật |
+| Lab 4 | Giữ baseline đọc mẫu; cặp bổ sung cùng model/effort/CSV/script/24 giờ có stdout giống byte; chặng 4 đã chạy |
+| SQL, SLA và thẻ | 18 rule phủ sáu chiều, có đối chiếu hai bảng, chạy được bằng py -m labkit --chay-luat; ID/Owner/SLA nhất quán |
+| Lineage, hợp đồng, Charter | Có 26 cạnh, impact/train-serve, hợp đồng sáu cột và mục Charter; các quyết định mới vẫn là đề xuất |
+| py -m labkit | Chưa đạt, chỉ còn báo thiếu kết quả I1 |
+| py -m labkit --ngay-5 | Chưa đạt do I1; R08/R14/R15/R16 bằng 0 là cảnh báo đã có giải thích, không tự coi là SQL hỏng |
+| Kiểm thử hành vi | P4b và R4b còn FAIL; P1 giữ một số nghi vấn, chưa đủ căn cứ kết luận chín lỗi chắc chắn |
+| git diff --check | PASS; không phải xác nhận đã commit hoặc đã nộp |
+
+Chi tiết: [kiểm thử skill](capstone/skills/kiem-thu.md), [Lab 4](ngay-04/lab-4-skill-off.md), [nhật ký](ngay-04/nhat-ky-su-co.md), [so sánh cặp bổ sung](evidence/skill-tests/20261203T215051382100+0700/comparison.json). Kết quả P4/Owner FAIL vẫn giữ trong evidence. Không mở lại vòng tối ưu model.
+
+### Các mục học viên cần hoàn tất
+
+| Mục | Nội dung cần cung cấp hoặc duyệt |
+|---|---|
+| I1 | Chưa thực hiện, học viên đã xác nhận. Thiếu bốn dữ kiện nhân chứng về số điện thoại +84 từ chu trình 3. Đã bổ sung kịch bản giả lập tham khảo từ congcoderht có dẫn nguồn trong kiem-thu.md; chưa có lượt thử I1 chính thức của hồ sơ này. Không có kết quả Đạt/Trượt chính thức; cần bổ sung dữ kiện lớp nếu giảng viên yêu cầu |
+| TEAM | Đã xác nhận nộp cá nhân @thangdktd. Còn xác nhận vai thực tế, phần trực tiếp chỉnh sửa, đoạn điều học được gợi ý và phạm vi duyệt bản AI |
+| Quyết định nghiệp vụ | Duyệt hoặc sửa ngưỡng sàng lọc 5000 VND, trễ 24 giờ, SLA mức 1/2/3 là 4/24/72 giờ, hành động từng rule, thời hạn báo trước 14 ngày, scope settlement/khuyến mãi/hoàn tiền |
+| Vai trò còn thiếu | Phối hợp Steward FK tài xế với miền master và Owner chương trình DQ chung; Owner bảng hiện lấy từ nguồn đã đối chiếu |
+| Hoạt động và bài cá nhân | Xác nhận chấm chéo/liên nhóm nếu thực sự có; tự viết/nộp bài cá nhân và phiếu ra lớp theo yêu cầu lớp |
+
+### Hoàn tất nộp khi đủ điều kiện
+
+1. Giữ I1 là chưa thực hiện theo xác nhận học viên. Nếu cần nộp hồ sơ còn thiếu, báo rõ mục này và xin hướng dẫn giảng viên; nếu có dữ kiện sau thì chạy phiên mới, không hồi tố kết quả. Xác nhận TEAM và bản AI được phép dùng.
+2. Chạy lại checker đúng mốc. Chỉ ghi Sẵn sàng nộp khi có output thực tế và xem riêng các FAIL nội dung theo rubric.
+3. Review các file bài tập trong capstone/, ngay-04/, TEAM.md, SUBMISSION.md và những evidence được dẫn. Giữ CSV, pipeline, labkit, scripts chính thức và skill mẫu nguyên bản.
+4. Chỉ stage/commit/push sau khi học viên cho phép. Stage theo danh sách file; giữ AGENTS.md và các công cụ chính thức nguyên bản. Không nộp phòng thử/preview/repo tham chiếu/cache.
+5. Sau khi push main, mở fork kiểm tra đúng commit và đủ file; mỗi thành viên tự gửi link fork trên LMS. Không mở PR vào repo giảng viên. Nộp LMS do học viên thực hiện; không khai đã nộp chỉ dựa vào việc push.
+
 ## Bài nhóm
 
 Mỗi nhóm làm bài trên **một fork chung** của [repo đề bài](https://github.com/VinUni-AI20k/K5-L3-Track5-Day04-DataQuality) và nộp **link fork** trên LMS. Không mở pull request vào repo đề bài: repo đó là của chương trình. Bài được chấm là nhánh `main` của fork tại commit cuối cùng trước mỗi mốc.

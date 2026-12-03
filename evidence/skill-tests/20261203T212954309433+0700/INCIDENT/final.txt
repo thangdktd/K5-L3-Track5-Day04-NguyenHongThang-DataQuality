@@ -1,0 +1,52 @@
+**BẢN NHÁP AI DO CODEX SOẠN — CHƯA ĐƯỢC HỌC VIÊN DUYỆT**
+
+**Sự cố ưu tiên: nguy cơ sai doanh thu VND trên dashboard do cộng tiền thanh toán khác đơn vị mà chưa quy đổi.** Sự cố này có đường tác động trực tiếp đến dashboard Giám đốc Kinh doanh, nên ưu tiên hơn các bất thường riêng lẻ chưa xác minh. Chưa đủ dữ liệu để định lượng số tiền sai thực tế.
+
+**Nhật ký sự cố đề xuất**
+
+| Trường | Nội dung bản nháp |
+|---|---|
+| Mã | DQ-INC-01 — Chưa chuẩn hóa đơn vị tiền trước tổng hợp doanh thu |
+| Quy tắc trượt | Kiểm tra hợp lệ `thanh_toan.don_vi` ghi nhận giá trị `nghin_VND`; SQL tổng hợp chưa bảo đảm các khoản tiền được đưa về VND trước khi cộng. Chưa có mã quy tắc được cung cấp. |
+| Phát hiện lúc/bởi | Qua rà soát hồ sơ và SQL được cung cấp; hồ sơ dùng mốc trích **30/11/2026 06:00, UTC+7**. Chưa có thời điểm và người phát hiện ban đầu. |
+| Mức/lý do | **Mức 1, đề xuất**: có đường truyền lỗi tiền tệ đến bảng được dashboard Giám đốc Kinh doanh sử dụng. Cần xác minh lần chạy và phạm vi thực tế. |
+| Owner | **Trưởng khối Tài chính**, theo mapping cho `thanh_toan.so_tien`, `thanh_toan.don_vi`; mapping áp dụng Day 04 còn chờ học viên duyệt. |
+| SLA | **Khoanh vùng trong 4 giờ, đề xuất**, tính từ thời điểm tiếp nhận được nhóm xác nhận; chưa phải cam kết đã duyệt. |
+| Ảnh hưởng | Có thể làm sai doanh thu theo ngày/kênh và quyết định dựa trên dashboard. Chưa xác định số bản ghi thực sự đi vào báo cáo, số tiền lệch và người đã sử dụng. |
+| Trạng thái | **Mới — chờ xác minh phạm vi và duyệt xử lý**; chưa đóng. |
+
+**Dữ kiện và nguồn**
+
+- **D1.** `observed-profile.txt`, mốc trích 30/11/2026 06:00: liệt kê **15 dòng thanh toán** có `don_vi = 'nghin_VND'`: TT:10, 36, 56, 64, 76, 78, 133, 173, 192, 194, 205, 210, 244, 245, 271. Hồ sơ chưa cho biết trạng thái và số tiền của toàn bộ các dòng này.
+- **D2.** `02_stg_thanh_toan.sql`: chỉ giữ thanh toán `thanh_cong`, nhưng sao chép nguyên `so_tien`, `don_vi`; không quy đổi hoặc kiểm tra đơn vị.
+- **D3.** `03_doanh_thu_theo_kenh.sql`: tính `SUM(t.so_tien)` và đặt tên kết quả `doanh_thu_vnd`, không sử dụng `don_vi`.
+- **D4.** Chú thích trong SQL bước 3 xác nhận dashboard Giám đốc Kinh doanh đọc bảng này; bước 2 và 3 đều được mô tả chạy hằng ngày lúc 06:00. Chưa có log thực thi.
+- **D5.** Tài liệu `.agents/skills/caseco-dq-rule/references/owners.md` ánh xạ Owner nghiệp vụ của số tiền và đơn vị thanh toán là Trưởng khối Tài chính; Data Engineering là custodian.
+
+**Phân tích “vì sao” — dừng tại giới hạn bằng chứng**
+
+| Câu hỏi | Trả lời và căn cứ |
+|---|---|
+| 1. Vì sao doanh thu mang nhãn VND có nguy cơ sai? | Báo cáo cộng trực tiếp `so_tien` mà không xét đơn vị, trong khi hồ sơ ghi nhận thanh toán theo `nghin_VND` (**D1, D3**). Tác động thực tế phụ thuộc các dòng đó có qua bộ lọc và phép nối hay không. |
+| 2. Vì sao tiền khác đơn vị có thể đến bước tổng hợp? | Staging chỉ lọc trạng thái thành công, giữ nguyên số tiền và đơn vị, không chuẩn hóa (**D2**). |
+| 3. Vì sao cơ chế chuẩn hóa/kiểm soát này bị thiếu? | **Chưa xác định.** Cần hợp đồng dữ liệu, lịch sử thay đổi và kết quả kiểm thử từ bên quản lý nguồn thanh toán và Data Engineering. Dừng chuỗi tại đây. |
+
+**Kết luận nguyên nhân:** Đã xác định được **cơ chế lỗi trong SQL được cung cấp**: staging giữ nguyên đơn vị, còn tầng báo cáo cộng số tiền như cùng là VND. Nhánh xương cá có bằng chứng là **hệ thống — logic chuyển đổi và tổng hợp**. Nguyên nhân sâu hơn khiến cơ chế kiểm soát bị thiếu chưa xác định; chưa có căn cứ quy lỗi cho cá nhân hoặc quy trình.
+
+**Giả thuyết cần kiểm chứng**
+
+- **H1:** Một phần trong 15 dòng là thanh toán thành công và nối được với `stg_chuyen_di`, nên đã ảnh hưởng dashboard.
+- **H2:** Nếu `nghin_VND` thực sự biểu thị số tiền theo nghìn đồng, mỗi khoản bị cộng trực tiếp chỉ đóng góp bằng **1/1.000** giá trị VND đúng. Đây là tác động có điều kiện, chưa phải mức sai lệch đã đo.
+
+Bốn giá cước thấp gắn HK02 trong hồ sơ vẫn chỉ là nghi vấn; chưa đủ căn cứ gộp chúng vào cùng nguyên nhân.
+
+**Xử lý và kiểm soát đề xuất — chưa thực hiện**
+
+1. Đối chiếu 15 dòng với dữ liệu thanh toán gốc, trạng thái, khóa nối và các lần chạy báo cáo để xác định ngày/kênh, số tiền và dashboard bị ảnh hưởng.
+2. Xác nhận hợp đồng đơn vị tiền với Owner. Nếu nguồn cho phép nhiều đơn vị, chuẩn hóa tại bước tích hợp trước khi tổng hợp; giữ số tiền/đơn vị gốc để truy vết. Chỉ nhân 1.000 sau khi xác nhận ý nghĩa `nghin_VND`.
+3. Bổ sung quy tắc **đề xuất, chưa duyệt**: 100% khoản thanh toán được đưa vào tổng hợp phải có đơn vị nhận diện được và giá trị VND đã chuẩn hóa; số vi phạm chấp nhận là 0. Đối soát tổng theo ngày/kênh với nguồn đã chuẩn hóa; dung sai cần Owner duyệt.
+4. Sau khi sửa, tính lại phạm vi bị ảnh hưởng và kiểm tra downstream. Đánh giá riêng khả năng phép nối làm nhân bản số tiền; chưa mặc định mỗi chuyến chỉ có một thanh toán.
+
+**Thông tin cần học viên bổ sung:** dữ liệu thanh toán gốc và `stg_chuyen_di`; log chạy hai bước; hợp đồng đơn vị tiền; thời điểm phát hiện; dashboard đã được dùng cho quyết định nào; xác nhận Owner và SLA.
+
+**Điều kiện đóng:** xác minh phạm vi và sai lệch; sửa cơ chế xử lý đơn vị; kiểm tra lại quy tắc và đối soát báo cáo sau tính lại; Owner nghiệp vụ xác nhận kết quả. Hiện chưa đủ bằng chứng để đóng sự cố.

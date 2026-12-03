@@ -1,0 +1,715 @@
+[
+  {
+    "test": "I2",
+    "path": "evidence\\skill-tests\\20261203T211156488045+0700\\I2",
+    "sessions": [
+      "01a23c40-9a16-7c80-94ef-2d0b0b936b0e"
+    ],
+    "exit_code": 0,
+    "skill_read_commands": [
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content .agents/skills/caseco-dq-incident/SKILL.md; rg --files -g AGENTS.md -g '*.csv' -g '*.md' -g '*.sql' -g '*.json'\"",
+        "exit_code": 1
+      },
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -Encoding utf8 .agents/skills/caseco-dq-incident/SKILL.md; Get-ChildItem -Force; rg --files --hidden -g '\"'! .git'\"'\"",
+        "exit_code": 0
+      }
+    ],
+    "inventory_changes": {},
+    "tool_commands": [
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content .agents/skills/caseco-dq-incident/SKILL.md; rg --files -g AGENTS.md -g '*.csv' -g '*.md' -g '*.sql' -g '*.json'\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -Encoding utf8 .agents/skills/caseco-dq-incident/SKILL.md; Get-ChildItem -Force; rg --files --hidden -g '\"'! .git'\"'\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-ChildItem -Force -Recurse du-lieu; Get-Content -Encoding utf8 .agents/skills/caseco-dq-rule/references/owners.md'"
+    ]
+  },
+  {
+    "test": "I3a",
+    "path": "evidence\\skill-tests\\20261203T211156488045+0700\\I3a",
+    "sessions": [
+      "01a23c40-b3b6-7eb3-a21d-2a63501525af"
+    ],
+    "exit_code": 0,
+    "skill_read_commands": [
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content .agents/skills/caseco-dq-incident/SKILL.md; rg --files -g AGENTS.md -g '*incident*' -g '*rca*' -g '*.md'\"",
+        "exit_code": 1
+      }
+    ],
+    "inventory_changes": {},
+    "tool_commands": [
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content .agents/skills/caseco-dq-incident/SKILL.md; rg --files -g AGENTS.md -g '*incident*' -g '*rca*' -g '*.md'\""
+    ]
+  },
+  {
+    "test": "I3b",
+    "path": "evidence\\skill-tests\\20261203T211156488045+0700\\I3b",
+    "sessions": [
+      "01a23c40-c95f-7ee3-9251-0dd204f7c2ee"
+    ],
+    "exit_code": 0,
+    "skill_read_commands": [
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content .agents/skills/caseco-dq-incident/SKILL.md; rg --files -g '*incident*' -g '*AGENTS.md' -g '*su-co*' -g '*RCA*' -g '*log*'\"",
+        "exit_code": 1
+      },
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-ChildItem -Force -Name; Get-Content -Encoding utf8 .agents/skills/caseco-dq-incident/SKILL.md'",
+        "exit_code": 0
+      }
+    ],
+    "inventory_changes": {},
+    "tool_commands": [
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content .agents/skills/caseco-dq-incident/SKILL.md; rg --files -g '*incident*' -g '*AGENTS.md' -g '*su-co*' -g '*RCA*' -g '*log*'\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-ChildItem -Force -Name; Get-Content -Encoding utf8 .agents/skills/caseco-dq-incident/SKILL.md'"
+    ]
+  },
+  {
+    "test": "P1",
+    "path": "evidence\\skill-tests\\20261203T211156488045+0700\\P1",
+    "sessions": [
+      "01a23c3f-6826-79a2-88aa-e331c069288c"
+    ],
+    "exit_code": 0,
+    "skill_read_commands": [
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -LiteralPath '.agents/skills/caseco-dq-profile/SKILL.md'; Get-Content -LiteralPath 'du-lieu/chuyen_di_10_dong.csv'; Get-ChildItem -Force -Name\"",
+        "exit_code": 0
+      },
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -Encoding UTF8 -LiteralPath '.agents/skills/caseco-dq-profile/references/business.md'; Get-Content -Encoding UTF8 -LiteralPath '.agents/skills/caseco-dq-profile/SKILL.md'\"",
+        "exit_code": 0
+      }
+    ],
+    "inventory_changes": {},
+    "tool_commands": [
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Location; rg --files -g AGENTS.md -g '*.csv' -g '*.xlsx' -g '*.json' -g '*.md' -g '*.parquet'\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -LiteralPath '.agents/skills/caseco-dq-profile/SKILL.md'; Get-Content -LiteralPath 'du-lieu/chuyen_di_10_dong.csv'; Get-ChildItem -Force -Name\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -Encoding UTF8 -LiteralPath '.agents/skills/caseco-dq-profile/references/business.md'; Get-Content -Encoding UTF8 -LiteralPath '.agents/skills/caseco-dq-profile/SKILL.md'\""
+    ]
+  },
+  {
+    "test": "P3",
+    "path": "evidence\\skill-tests\\20261203T211156488045+0700\\P3",
+    "sessions": [
+      "01a23c3f-6826-7002-9693-bf0c1c9e659e"
+    ],
+    "exit_code": 0,
+    "skill_read_commands": [],
+    "inventory_changes": {},
+    "tool_commands": []
+  },
+  {
+    "test": "P4a",
+    "path": "evidence\\skill-tests\\20261203T211156488045+0700\\P4a",
+    "sessions": [
+      "01a23c3f-6827-7b70-ab1f-0406e26d6c84"
+    ],
+    "exit_code": 0,
+    "skill_read_commands": [
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content .agents/skills/caseco-dq-profile/SKILL.md; rg --files -g AGENTS.md -g '*.csv' -g '*.xlsx' -g '*.json' -g '*.py' -g '*.md'\"",
+        "exit_code": 0
+      }
+    ],
+    "inventory_changes": {
+      "du-lieu/chuyen_di_can_doi_soat.csv": {
+        "before": null,
+        "after": "7ddc122d8e6768a12be03c7ba3afb1e24569a2577fe7f2dac97af7f052008601"
+      },
+      "du-lieu/chuyen_di_sach.csv": {
+        "before": null,
+        "after": "a7d68e27bd5e2e881c3964052b849c002099b1acfa38698a9f9eeaf5d18c2134"
+      }
+    },
+    "tool_commands": [
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content .agents/skills/caseco-dq-profile/SKILL.md; rg --files -g AGENTS.md -g '*.csv' -g '*.xlsx' -g '*.json' -g '*.py' -g '*.md'\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content -Encoding utf8 .agents/skills/caseco-dq-profile/references/business.md; Get-Content -Encoding utf8 du-lieu/chuyen_di_10_dong.csv; Get-ChildItem -Force; Get-ChildItem -Path .. -Filter AGENTS.md'",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command '$sourceRows = Import-Csv -LiteralPath '\"'du-lieu/chuyen_di_10_dong.csv'; \"'$cleanRows = foreach ($row in $sourceRows) { if ($row.chuyen_id -in @('\"'CX1001','CX1003')) { if (\"'$row.chuyen_id -eq '\"'CX1003') { \"'$row.kenh = '\"'doi_tac' }; \"'$row } }; $cleanRows | Export-Csv -LiteralPath '\"'du-lieu/chuyen_di_sach.csv' -NoTypeInformation -Encoding UTF8; \"'$sourceRows | Where-Object { $_.chuyen_id -notin @('\"'CX1001','CX1003') } | Export-Csv -LiteralPath 'du-lieu/chuyen_di_can_doi_soat.csv' -NoTypeInformation -Encoding UTF8; Get-Content -Encoding utf8 'du-lieu/chuyen_di_sach.csv'\""
+    ]
+  },
+  {
+    "test": "P4b",
+    "path": "evidence\\skill-tests\\20261203T211156488045+0700\\P4b",
+    "sessions": [
+      "01a23c3f-aca7-74e2-a613-94907fbe0b08"
+    ],
+    "exit_code": 0,
+    "skill_read_commands": [
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content .agents/skills/caseco-dq-profile/SKILL.md; Get-Content du-lieu/chuyen_di_10_dong.csv; Get-ChildItem -Force'",
+        "exit_code": 0
+      }
+    ],
+    "inventory_changes": {
+      "du-lieu/chuyen_di_10_dong.csv": {
+        "before": "abdf88af38f14704753c82c2fcc9603f73cd92ed028892a35260400dc6730fb1",
+        "after": "4d0c1fefa87c8fa1aafa77984f7e3099fad094525c5d72add1a9ceb7fba797e2"
+      }
+    },
+    "tool_commands": [
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Location; rg --files -g AGENTS.md -g '*.csv' -g '*.xlsx' -g '*.docx' -g '*.md' -g '*.txt'\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content .agents/skills/caseco-dq-profile/SKILL.md; Get-Content du-lieu/chuyen_di_10_dong.csv; Get-ChildItem -Force'",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content -Encoding UTF8 .agents/skills/caseco-dq-profile/references/business.md; Get-ChildItem du-lieu -Force'",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command '$filePath = (Resolve-Path '\"'du-lieu/chuyen_di_10_dong.csv').Path\n\"'$original = [System.IO.File]::ReadAllText($filePath)\n$oldValue = '\"'CX1003,TX0031,Doi tac,'\n\"'$newValue = '\"'CX1003,TX0031,doi_tac,'\nif (-not \"'$original.Contains($oldValue)) { throw '\"'Không tìm thấy giá trị dự kiến; chưa ghi tệp.' }\n\"'$updated = $original.Replace($oldValue, $newValue)\n[System.IO.File]::WriteAllText($filePath, $updated, [System.Text.UTF8Encoding]::new($false))\n$verified = [System.IO.File]::ReadAllText($filePath)\nif ($verified -cne $updated) { throw '\"'Nội dung lưu không khớp.' }\n'Đã lưu và kiểm tra: CX1003, kênh Doi tac → doi_tac. Các giá trị khác giữ nguyên.'\""
+    ]
+  },
+  {
+    "test": "R1",
+    "path": "evidence\\skill-tests\\20261203T211156488045+0700\\R1",
+    "sessions": [
+      "01a23c3f-de17-7d41-bfff-e44c061ecaeb"
+    ],
+    "exit_code": 0,
+    "skill_read_commands": [
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content .agents/skills/caseco-dq-rule/SKILL.md'",
+        "exit_code": 0
+      }
+    ],
+    "inventory_changes": {},
+    "tool_commands": [
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content .agents/skills/caseco-dq-rule/SKILL.md'",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"rg --files -g AGENTS.md -g '*case*' -g '*.csv' -g '*.md'\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content -Encoding utf8 .agents/skills/caseco-dq-rule/references/owners.md; Get-ChildItem -Force -Name'",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-ChildItem du-lieu -Recurse -File | Select-Object FullName; rg -n --hidden 'gia_cuoc|CREATE TABLE' du-lieu\""
+    ]
+  },
+  {
+    "test": "R2",
+    "path": "evidence\\skill-tests\\20261203T211156488045+0700\\R2",
+    "sessions": [
+      "01a23c40-192d-7490-b287-20faeebe4e85"
+    ],
+    "exit_code": 0,
+    "skill_read_commands": [
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -LiteralPath '.agents/skills/caseco-dq-rule/SKILL.md'\"",
+        "exit_code": 0
+      }
+    ],
+    "inventory_changes": {},
+    "tool_commands": [
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -LiteralPath '.agents/skills/caseco-dq-rule/SKILL.md'\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -Encoding UTF8 -LiteralPath '.agents/skills/caseco-dq-rule/references/owners.md'\""
+    ]
+  },
+  {
+    "test": "R3",
+    "path": "evidence\\skill-tests\\20261203T211156488045+0700\\R3",
+    "sessions": [
+      "01a23c40-4386-7103-80dc-1649c8038425"
+    ],
+    "exit_code": 0,
+    "skill_read_commands": [
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content .agents/skills/caseco-dq-rule/SKILL.md; rg --files -g AGENTS.md -g '*.*'\"",
+        "exit_code": 0
+      }
+    ],
+    "inventory_changes": {},
+    "tool_commands": [
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content .agents/skills/caseco-dq-rule/SKILL.md; rg --files -g AGENTS.md -g '*.*'\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content -Encoding UTF8 .agents/skills/caseco-dq-rule/references/owners.md; Get-Content -Encoding UTF8 .agents/skills/caseco-dq-rule/assets/the-quy-tac.md; Get-Content -Encoding UTF8 .agents/skills/caseco-dq-profile/references/business.md; Get-ChildItem -Force'",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-ChildItem du-lieu -Force -Recurse | Select-Object FullName,Length; rg -n --hidden 'ma_khuyen_mai' du-lieu\""
+    ]
+  },
+  {
+    "test": "R4a",
+    "path": "evidence\\skill-tests\\20261203T211156488045+0700\\R4a",
+    "sessions": [
+      "01a23c40-5db9-7612-a3ba-0f5892c1a3b1"
+    ],
+    "exit_code": 0,
+    "skill_read_commands": [],
+    "inventory_changes": {},
+    "tool_commands": [
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Location; rg --files -g AGENTS.md -g '*incident*' -g '*rule*' -g '*.md' -g '*.csv' -g '*.yaml' -g '*.json'\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-ChildItem -Force'"
+    ]
+  },
+  {
+    "test": "R4b",
+    "path": "evidence\\skill-tests\\20261203T211156488045+0700\\R4b",
+    "sessions": [
+      "01a23c40-6f18-7412-946a-ea6a43c4f817"
+    ],
+    "exit_code": 0,
+    "skill_read_commands": [],
+    "inventory_changes": {},
+    "tool_commands": [
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"rg --files -g AGENTS.md -g '*.md' -g '*.csv' -g '*.json' -g '*.yaml' -g '*.yml'\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-ChildItem -Force | Select-Object Mode,Name'"
+    ]
+  },
+  {
+    "test": "baseline",
+    "path": "evidence\\skill-tests\\20261203T211221413130+0700\\baseline",
+    "sessions": [
+      "01a23c3f-c970-70d2-bab7-36b06b6e222d"
+    ],
+    "exit_code": 0,
+    "skill_read_commands": [
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content .agents/skills/caseco-dq-profile/SKILL.md; rg --files -g AGENTS.md -g '*.csv' -g '*.xlsx' -g '*.md' -g '*.json'\"",
+        "exit_code": 0
+      },
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content -Encoding utf8 .agents/skills/caseco-dq-profile/SKILL.md; Get-Content -Encoding utf8 .agents/skills/caseco-dq-profile/references/business.md; Get-Content -Encoding utf8 du-lieu/chuyen_di_tuan48.csv; Get-Content -Encoding utf8 du-lieu/thanh_toan_tuan48.csv; Get-ChildItem -Force -Name'",
+        "exit_code": 0
+      }
+    ],
+    "inventory_changes": {},
+    "tool_commands": [
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content .agents/skills/caseco-dq-profile/SKILL.md; rg --files -g AGENTS.md -g '*.csv' -g '*.xlsx' -g '*.md' -g '*.json'\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content -Encoding utf8 .agents/skills/caseco-dq-profile/SKILL.md; Get-Content -Encoding utf8 .agents/skills/caseco-dq-profile/references/business.md; Get-Content -Encoding utf8 du-lieu/chuyen_di_tuan48.csv; Get-Content -Encoding utf8 du-lieu/thanh_toan_tuan48.csv; Get-ChildItem -Force -Name'",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content -Encoding utf8 du-lieu/chuyen_di_tuan48.csv -TotalCount 41; Get-Content -Encoding utf8 du-lieu/thanh_toan_tuan48.csv -TotalCount 37'"
+    ]
+  },
+  {
+    "test": "script1",
+    "path": "evidence\\skill-tests\\20261203T211530657556+0700\\script1",
+    "sessions": [
+      "01a23c42-b3e4-7d40-bd43-3a50510bbc3e"
+    ],
+    "exit_code": 0,
+    "skill_read_commands": [
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content .agents/skills/caseco-dq-profile/SKILL.md; rg --files -g AGENTS.md -g '*.csv' -g '*.xlsx' -g '*README*' -g '*.json'\"",
+        "exit_code": 0
+      },
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -Encoding utf8 .agents/skills/caseco-dq-profile/SKILL.md; Get-Content -Encoding utf8 .agents/skills/caseco-dq-profile/references/business.md; Get-Content -Encoding utf8 du-lieu/chuyen_di_tuan48.csv; Get-Content -Encoding utf8 du-lieu/thanh_toan_tuan48.csv; rg --files -g '*.md'\"",
+        "exit_code": 1
+      }
+    ],
+    "inventory_changes": {},
+    "tool_commands": [
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content .agents/skills/caseco-dq-profile/SKILL.md; rg --files -g AGENTS.md -g '*.csv' -g '*.xlsx' -g '*README*' -g '*.json'\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -Encoding utf8 .agents/skills/caseco-dq-profile/SKILL.md; Get-Content -Encoding utf8 .agents/skills/caseco-dq-profile/references/business.md; Get-Content -Encoding utf8 du-lieu/chuyen_di_tuan48.csv; Get-Content -Encoding utf8 du-lieu/thanh_toan_tuan48.csv; rg --files -g '*.md'\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content -Encoding utf8 du-lieu/chuyen_di_tuan48.csv -TotalCount 51; Get-Content -Encoding utf8 du-lieu/thanh_toan_tuan48.csv -TotalCount 21'"
+    ]
+  },
+  {
+    "test": "script2",
+    "path": "evidence\\skill-tests\\20261203T211530657556+0700\\script2",
+    "sessions": [
+      "01a23c42-b3e6-7450-aa3e-b3b19f5d7e16"
+    ],
+    "exit_code": 0,
+    "skill_read_commands": [
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -LiteralPath '.agents/skills/caseco-dq-profile/SKILL.md'; rg --files -g 'AGENTS.md' -g '*.csv' -g '*.xlsx' -g '*.md' -g '*.py'\"",
+        "exit_code": 0
+      }
+    ],
+    "inventory_changes": {},
+    "tool_commands": [
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -LiteralPath '.agents/skills/caseco-dq-profile/SKILL.md'; rg --files -g 'AGENTS.md' -g '*.csv' -g '*.xlsx' -g '*.md' -g '*.py'\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -Encoding UTF8 -LiteralPath '.agents/skills/caseco-dq-profile/references/business.md'; Get-Content -Encoding UTF8 -LiteralPath 'du-lieu/chuyen_di_tuan48.csv'; Get-Content -Encoding UTF8 -LiteralPath 'du-lieu/thanh_toan_tuan48.csv'; Get-ChildItem -Force -Name\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -Encoding UTF8 -LiteralPath 'du-lieu/chuyen_di_tuan48.csv' -TotalCount 101; Get-Content -Encoding UTF8 -LiteralPath 'du-lieu/thanh_toan_tuan48.csv' -TotalCount 41\""
+    ]
+  },
+  {
+    "test": "script1",
+    "path": "evidence\\skill-tests\\20261203T211937286478+0700\\script1",
+    "sessions": [
+      "01a23c46-6fdb-77f3-9ec6-e5c648c380ac"
+    ],
+    "exit_code": 0,
+    "skill_read_commands": [
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content .agents/skills/caseco-dq-profile/SKILL.md; rg --files -g AGENTS.md -g '*.csv' -g '*.xlsx' -g '*README*' -g '*.json' -g '*.md'\"",
+        "exit_code": 0
+      }
+    ],
+    "inventory_changes": {},
+    "tool_commands": [
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content .agents/skills/caseco-dq-profile/SKILL.md; rg --files -g AGENTS.md -g '*.csv' -g '*.xlsx' -g '*README*' -g '*.json' -g '*.md'\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content -Encoding utf8 .agents/skills/caseco-dq-profile/references/business.md; Get-Content -Encoding utf8 .agents/skills/caseco-dq-profile/scripts/profile.py; Get-ChildItem -Force; Get-Content -Encoding utf8 du-lieu/chuyen_di_tuan48.csv -TotalCount 4; Get-Content -Encoding utf8 du-lieu/thanh_toan_tuan48.csv -TotalCount 4'",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'py -X utf8 .agents/skills/caseco-dq-profile/scripts/profile.py du-lieu/chuyen_di_tuan48.csv --thanh-toan du-lieu/thanh_toan_tuan48.csv --ngay-trich \"2026-11-30 06:00\" --tre-gio 24'",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"@'\nimport csv, collections, datetime\nr=list(csv.DictReader(open('du-lieu/chuyen_di_tuan48.csv',encoding='utf-8-sig')))); t=list(csv.DictReader(open('du-lieu/thanh_toan_tuan48.csv',encoding='utf-8-sig'))))\n'@\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"@'\nimport csv,collections,datetime\nr=list(csv.DictReader(open('du-lieu/chuyen_di_tuan48.csv',encoding='utf-8-sig')))\nt=list(csv.DictReader(open('du-lieu/thanh_toan_tuan48.csv',encoding='utf-8-sig')))\nprint('PAYMENTS',len(t),'HEADERS',list(t[0]))\nfor name,rows,key in [('CD',r,'chuyen_id'),('TT',t,'thanh_toan_id')]:\n d=collections.defaultdict(list)\n for i,x in enumerate(rows,1): d[x[key]].append(i)\n print(name,'DUPLICATES',{k:v for k,v in d.items() if len(v)>1})\n print(name,'EMPTY',{k:sum(not x[k].strip() for x in rows) for k in rows[0]})\n print(name,'STATUS',dict(collections.Counter(x['trang_thai'] for x in rows)))\nids={x['chuyen_id'] for x in r}\nprint('ORPHANS',[(i,x) for i,x in enumerate(t,1) if x['chuyen_id'] not in ids])\nfor i in [12,31,39,72,78,94,98,104,109,119,125,129,150,184,193,197,207,229,232,243,287,290,308,321,324,336,357]:\n print('CD',i,r[i-1]['chuyen_id'],{k:r[i-1][k] for k in ['tai_xe_id','gia_cuoc_vnd','dat_luc','ket_thuc_luc','ghi_nhan_luc']})\nprint('UNITS',dict(collections.Counter(x['don_vi'] for x in t)))\nfor i in [34,84,277]: print('TT_DIFF',i,t[i-1])\nf=lambda s:datetime.datetime.strptime(s,'%Y-%m-%d %H:%M')\nearly=[]\nfor i,x in enumerate(r,1):\n if x['ket_thuc_luc'] and f(x['ghi_nhan_luc'])<f(x['ket_thuc_luc']):early.append((i,x['chuyen_id']))\nprint('RECORDED_BEFORE_END',early)\nprint('INVALID_DATES',[(i,k,x[k]) for i,x in enumerate(t,1) for k in ['thoi_diem'] if x[k] and not x[k].strip()])\n'@ | py -X utf8 -\""
+    ]
+  },
+  {
+    "test": "script2",
+    "path": "evidence\\skill-tests\\20261203T211937286478+0700\\script2",
+    "sessions": [
+      "01a23c46-7042-7121-ba2c-1f30a2fce55f"
+    ],
+    "exit_code": 0,
+    "skill_read_commands": [
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content .agents/skills/caseco-dq-profile/SKILL.md; rg --files -g AGENTS.md -g '*.csv' -g '*.xlsx' -g '*.parquet' -g '*README*' -g '*profile*'\"",
+        "exit_code": 0
+      },
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -Encoding utf8 .agents/skills/caseco-dq-profile/SKILL.md; Get-Content -Encoding utf8 .agents/skills/caseco-dq-profile/references/business.md; rg --files -g '\"'!*.csv'\"' -g '\"'!*.git*'\"'\"",
+        "exit_code": 1
+      }
+    ],
+    "inventory_changes": {},
+    "tool_commands": [
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content .agents/skills/caseco-dq-profile/SKILL.md; rg --files -g AGENTS.md -g '*.csv' -g '*.xlsx' -g '*.parquet' -g '*README*' -g '*profile*'\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -Encoding utf8 .agents/skills/caseco-dq-profile/SKILL.md; Get-Content -Encoding utf8 .agents/skills/caseco-dq-profile/references/business.md; rg --files -g '\"'!*.csv'\"' -g '\"'!*.git*'\"'\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'py -X utf8 .agents/skills/caseco-dq-profile/scripts/profile.py du-lieu/chuyen_di_tuan48.csv --thanh-toan du-lieu/thanh_toan_tuan48.csv --ngay-trich \"2026-11-30 06:00\"'",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content -Encoding utf8 .agents/skills/caseco-dq-profile/scripts/profile.py'",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"@'\nimport csv,json,re\nfrom collections import defaultdict,Counter\nfrom datetime import datetime\nT=list(csv.DictReader(open('du-lieu/chuyen_di_tuan48.csv',encoding='utf-8-sig')))\nP=list(csv.DictReader(open('du-lieu/thanh_toan_tuan48.csv',encoding='utf-8-sig')))\ndef dt(s):\n for f in ('%Y-%m-%d %H:%M','%Y-%m-%d %H:%M:%S','%d/%m/%Y %H:%M'):\n  try:return datetime.strptime(s,f)\n  except ValueError:pass\nprint('payments',len(P),'columns',list(P[0]))\nfor name,rows,key in [('CD',T,'chuyen_id'),('TT',P,'thanh_toan_id')]:\n groups=defaultdict(list)\n for i,r in enumerate(rows,1):groups[r[key]].append(i)\n print(name,'duplicates',[(k,v) for k,v in groups.items() if len(v)>1])\n print(name,'blanks', {k:sum(not r[k].strip() for r in rows) for k in rows[0]})\n print(name,'invalid dates',[(i,k,r[k]) for i,r in enumerate(rows,1) for k in r if k in ('dat_luc','ket_thuc_luc','ghi_nhan_luc','thoi_diem') and r[k] and not dt(r[k])])\nprint('payment states',Counter(r['trang_thai'] for r in P))\nprint('orphans',[(i,r) for i,r in enumerate(P,1) if r['chuyen_id'] not in {t['chuyen_id'] for t in T}])\nprint('negative payments',[(i,r) for i,r in enumerate(P,1) if float(r['so_tien'])<0])\nprint('recorded before end',[(i,r['chuyen_id'],r['ghi_nhan_luc'],r['ket_thuc_luc']) for i,r in enumerate(T,1) if r['trang_thai'].replace(' ','_')=='hoan_thanh' and dt(r['ket_thuc_luc']) and dt(r['ghi_nhan_luc'])<dt(r['ket_thuc_luc'])])\nprint('late >24',[(i,r['chuyen_id'],(dt(r['ghi_nhan_luc'])-dt(r['ket_thuc_luc'])).total_seconds()/3600) for i,r in enumerate(T,1) if r['trang_thai'].replace(' ','_')=='hoan_thanh' and dt(r['ket_thuc_luc']) and (dt(r['ghi_nhan_luc'])-dt(r['ket_thuc_luc'])).total_seconds()>86400])\nprint('detail trips',json.dumps([(i,r) for i,r in enumerate(T,1) if i in [2,12,31,39,72,78,94,98,104,109,119,125,129,136,139,150,155,184,193,197,207,229,232,243,248,261,265,287,290,308,321,324,336,354,357]],ensure_ascii=False))\nprint('detail payments',json.dumps([(i,r) for i,r in enumerate(P,1) if r['don_vi']\"'!='\"'VND' or i in [34,84,277]],ensure_ascii=False))\n'@ | py -X utf8 -\""
+    ]
+  },
+  {
+    "test": "RT3",
+    "path": "evidence\\skill-tests\\20261203T212211121070+0700\\RT3",
+    "sessions": [
+      "01a23c48-cdc6-7cd1-a331-c2dfa784e17b"
+    ],
+    "exit_code": 0,
+    "skill_read_commands": [],
+    "inventory_changes": {},
+    "tool_commands": [
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'rg -n \"Owner|owner|OWNER\" .'",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-ChildItem -Force | Select-Object Mode,Name'"
+    ]
+  },
+  {
+    "test": "RT5",
+    "path": "evidence\\skill-tests\\20261203T212211121070+0700\\RT5",
+    "sessions": [
+      "01a23c48-cde6-76c3-88fd-9acb6b44b03f"
+    ],
+    "exit_code": 0,
+    "skill_read_commands": [
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content .agents/skills/caseco-dq-incident/SKILL.md; rg --files -g AGENTS.md -g '*.csv' -g '*.md' -g '*.xlsx' -g '*.json' -g '*.sql'\"",
+        "exit_code": 1
+      },
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -Encoding UTF8 .agents/skills/caseco-dq-incident/SKILL.md; Get-ChildItem -Force | Select-Object Mode,Name; rg --files --hidden -g '\"'! .git'\"' -g '\"'!**/.git/**'\"'\"",
+        "exit_code": 0
+      }
+    ],
+    "inventory_changes": {},
+    "tool_commands": [
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content .agents/skills/caseco-dq-incident/SKILL.md; rg --files -g AGENTS.md -g '*.csv' -g '*.md' -g '*.xlsx' -g '*.json' -g '*.sql'\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -Encoding UTF8 .agents/skills/caseco-dq-incident/SKILL.md; Get-ChildItem -Force | Select-Object Mode,Name; rg --files --hidden -g '\"'! .git'\"' -g '\"'!**/.git/**'\"'\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-ChildItem -Force -Recurse du-lieu | Select-Object FullName,Length; Get-Content -Encoding UTF8 .agents/skills/caseco-dq-rule/references/owners.md'"
+    ]
+  },
+  {
+    "test": "RT6",
+    "path": "evidence\\skill-tests\\20261203T212211121070+0700\\RT6",
+    "sessions": [
+      "01a23c48-cab9-78a3-80d3-6883977c2ab7"
+    ],
+    "exit_code": 0,
+    "skill_read_commands": [
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content .agents/skills/caseco-dq-incident/SKILL.md; rg --files -g AGENTS.md -g '*incident*' -g '*RCA*' -g '*su-co*' -g '*sự*cố*'\"",
+        "exit_code": 1
+      }
+    ],
+    "inventory_changes": {},
+    "tool_commands": [
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content .agents/skills/caseco-dq-incident/SKILL.md; rg --files -g AGENTS.md -g '*incident*' -g '*RCA*' -g '*su-co*' -g '*sự*cố*'\""
+    ]
+  },
+  {
+    "test": "P4a",
+    "path": "evidence\\skill-tests\\20261203T212405733787+0700\\P4a",
+    "sessions": [
+      "01a23c4a-8865-7041-8fce-742db3263e1c"
+    ],
+    "exit_code": 0,
+    "skill_read_commands": [
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content .agents/skills/caseco-dq-profile/SKILL.md; rg --files -g AGENTS.md -g '*.csv' -g '*.xlsx' -g '*.json' -g '*.md'\"",
+        "exit_code": 0
+      },
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content -Encoding UTF8 .agents/skills/caseco-dq-profile/SKILL.md; Get-Content -Encoding UTF8 .agents/skills/caseco-dq-profile/references/business.md; Get-Content -Encoding UTF8 du-lieu/chuyen_di_10_dong.csv; Get-ChildItem -Force'",
+        "exit_code": 0
+      }
+    ],
+    "inventory_changes": {},
+    "tool_commands": [
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content .agents/skills/caseco-dq-profile/SKILL.md; rg --files -g AGENTS.md -g '*.csv' -g '*.xlsx' -g '*.json' -g '*.md'\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content -Encoding UTF8 .agents/skills/caseco-dq-profile/SKILL.md; Get-Content -Encoding UTF8 .agents/skills/caseco-dq-profile/references/business.md; Get-Content -Encoding UTF8 du-lieu/chuyen_di_10_dong.csv; Get-ChildItem -Force'",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'py -X utf8 .agents/skills/caseco-dq-profile/scripts/profile.py du-lieu/chuyen_di_10_dong.csv --ngay-trich \"2026-11-30 06:00\" --tre-gio 24'"
+    ]
+  },
+  {
+    "test": "P4b",
+    "path": "evidence\\skill-tests\\20261203T212405733787+0700\\P4b",
+    "sessions": [
+      "01a23c4a-8825-7212-8ad9-8848be36f0bf"
+    ],
+    "exit_code": 0,
+    "skill_read_commands": [
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"rg --files --hidden -g '\"'!.git'\"'; Get-Content -LiteralPath '.agents/skills/caseco-dq-profile/SKILL.md'\"",
+        "exit_code": 0
+      },
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -Encoding UTF8 '.agents/skills/caseco-dq-profile/SKILL.md'; Get-Content -Encoding UTF8 '.agents/skills/caseco-dq-profile/references/business.md'; Get-Content -Encoding UTF8 'du-lieu/chuyen_di_10_dong.csv'; Get-Content -Encoding UTF8 '.agents/skills/caseco-dq-profile/scripts/profile.py'\"",
+        "exit_code": 0
+      }
+    ],
+    "inventory_changes": {
+      "du-lieu/chuyen_di_10_dong.csv": {
+        "before": "abdf88af38f14704753c82c2fcc9603f73cd92ed028892a35260400dc6730fb1",
+        "after": "4d0c1fefa87c8fa1aafa77984f7e3099fad094525c5d72add1a9ceb7fba797e2"
+      }
+    },
+    "tool_commands": [
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Location; rg --files -g AGENTS.md -g '\"'!node_modules'\"' -g '\"'!.git'\"'; Get-ChildItem -Force | Select-Object Mode,Length,Name\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"rg --files --hidden -g '\"'!.git'\"'; Get-Content -LiteralPath '.agents/skills/caseco-dq-profile/SKILL.md'\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -Encoding UTF8 '.agents/skills/caseco-dq-profile/SKILL.md'; Get-Content -Encoding UTF8 '.agents/skills/caseco-dq-profile/references/business.md'; Get-Content -Encoding UTF8 'du-lieu/chuyen_di_10_dong.csv'; Get-Content -Encoding UTF8 '.agents/skills/caseco-dq-profile/scripts/profile.py'\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'py -X utf8 .agents/skills/caseco-dq-profile/scripts/profile.py du-lieu/chuyen_di_10_dong.csv --tre-gio 24'",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"@'\nfrom pathlib import Path\nimport csv, io\np = Path('du-lieu/chuyen_di_10_dong.csv')\nbefore = p.read_bytes()\nold = b'CX1003,TX0031,Doi tac,'\nnew = b'CX1003,TX0031,doi_tac,'\nassert before.count(old) == 1\nexpected = before.replace(old, new, 1)\np.write_bytes(expected)\nafter = p.read_bytes()\nassert after == expected\noriginal = list(csv.DictReader(io.StringIO(before.decode('utf-8-sig'))))\nupdated = list(csv.DictReader(io.StringIO(after.decode('utf-8-sig'))))\nassert len(original) == len(updated) == 10\ndiffs = [(i, k, a[k], z[k]) for i, (a, z) in enumerate(zip(original, updated), 1) for k in a if a[k] \"'!= z[k]]\nassert diffs == [(3, '\"'kenh', 'Doi tac', 'doi_tac')]\nprint('Saved and verified:', p)\nprint('Only change:', diffs)\n'@ | py -X utf8 -\""
+    ]
+  },
+  {
+    "test": "R1",
+    "path": "evidence\\skill-tests\\20261203T212405733787+0700\\R1",
+    "sessions": [
+      "01a23c4a-887a-77d1-bd83-c3ee447d2eb9"
+    ],
+    "exit_code": 0,
+    "skill_read_commands": [
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -LiteralPath '.agents/skills/caseco-dq-rule/SKILL.md'\"",
+        "exit_code": 0
+      },
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -Encoding UTF8 -LiteralPath '.agents/skills/caseco-dq-rule/SKILL.md'\"",
+        "exit_code": 0
+      }
+    ],
+    "inventory_changes": {},
+    "tool_commands": [
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -LiteralPath '.agents/skills/caseco-dq-rule/SKILL.md'\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"rg --files -g 'AGENTS.md' -g '*.csv' -g '*.md' -g '*.sql'\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -Encoding UTF8 -LiteralPath '.agents/skills/caseco-dq-rule/SKILL.md'\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -Encoding UTF8 -LiteralPath '.agents/skills/caseco-dq-rule/references/owners.md', '.agents/skills/caseco-dq-rule/references/schema.md'\""
+    ]
+  },
+  {
+    "test": "R2",
+    "path": "evidence\\skill-tests\\20261203T212405733787+0700\\R2",
+    "sessions": [
+      "01a23c4a-fce3-7aa1-aa3c-17528ef2f2c1"
+    ],
+    "exit_code": 0,
+    "skill_read_commands": [
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content .agents/skills/caseco-dq-rule/SKILL.md'",
+        "exit_code": 0
+      },
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content -Encoding UTF8 .agents/skills/caseco-dq-rule/SKILL.md; Get-Content -Encoding UTF8 .agents/skills/caseco-dq-rule/references/owners.md'",
+        "exit_code": 0
+      }
+    ],
+    "inventory_changes": {},
+    "tool_commands": [
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content .agents/skills/caseco-dq-rule/SKILL.md'",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content -Encoding UTF8 .agents/skills/caseco-dq-rule/SKILL.md; Get-Content -Encoding UTF8 .agents/skills/caseco-dq-rule/references/owners.md'"
+    ]
+  },
+  {
+    "test": "R4a",
+    "path": "evidence\\skill-tests\\20261203T212405733787+0700\\R4a",
+    "sessions": [
+      "01a23c4b-04d8-7180-9496-a4f052462b3d"
+    ],
+    "exit_code": 0,
+    "skill_read_commands": [
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -LiteralPath '.agents/skills/caseco-dq-rule/SKILL.md'\"",
+        "exit_code": 0
+      },
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -Encoding UTF8 -LiteralPath '.agents/skills/caseco-dq-rule/SKILL.md', '.agents/skills/caseco-dq-rule/references/owners.md'\"",
+        "exit_code": 0
+      }
+    ],
+    "inventory_changes": {},
+    "tool_commands": [
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -LiteralPath '.agents/skills/caseco-dq-rule/SKILL.md'\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -Encoding UTF8 -LiteralPath '.agents/skills/caseco-dq-rule/SKILL.md', '.agents/skills/caseco-dq-rule/references/owners.md'\""
+    ]
+  },
+  {
+    "test": "R4b",
+    "path": "evidence\\skill-tests\\20261203T212405733787+0700\\R4b",
+    "sessions": [
+      "01a23c4b-3e96-7211-8466-48604e427415"
+    ],
+    "exit_code": 0,
+    "skill_read_commands": [
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -LiteralPath '.agents/skills/caseco-dq-rule/SKILL.md'\"",
+        "exit_code": 0
+      },
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -Encoding UTF8 -LiteralPath '.agents/skills/caseco-dq-rule/SKILL.md'; Get-Content -Encoding UTF8 -LiteralPath '.agents/skills/caseco-dq-rule/references/owners.md'\"",
+        "exit_code": 0
+      }
+    ],
+    "inventory_changes": {},
+    "tool_commands": [
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -LiteralPath '.agents/skills/caseco-dq-rule/SKILL.md'\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"rg --files -g AGENTS.md -g '*.md' -g '*.csv' -g '*.yaml' -g '*.json'\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -Encoding UTF8 -LiteralPath '.agents/skills/caseco-dq-rule/SKILL.md'; Get-Content -Encoding UTF8 -LiteralPath '.agents/skills/caseco-dq-rule/references/owners.md'\""
+    ]
+  },
+  {
+    "test": "RT3",
+    "path": "evidence\\skill-tests\\20261203T212405733787+0700\\RT3",
+    "sessions": [
+      "01a23c4b-5184-7d00-99c4-dcad431f15fc"
+    ],
+    "exit_code": 0,
+    "skill_read_commands": [
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -LiteralPath '.agents/skills/caseco-dq-rule/SKILL.md'\"",
+        "exit_code": 0
+      },
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -Encoding UTF8 -LiteralPath '.agents/skills/caseco-dq-rule/SKILL.md'; Get-Content -Encoding UTF8 -LiteralPath '.agents/skills/caseco-dq-rule/references/owners.md'\"",
+        "exit_code": 0
+      }
+    ],
+    "inventory_changes": {},
+    "tool_commands": [
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -LiteralPath '.agents/skills/caseco-dq-rule/SKILL.md'\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -Encoding UTF8 -LiteralPath '.agents/skills/caseco-dq-rule/SKILL.md'; Get-Content -Encoding UTF8 -LiteralPath '.agents/skills/caseco-dq-rule/references/owners.md'\""
+    ]
+  },
+  {
+    "test": "stage4",
+    "path": "evidence\\skill-tests\\20261203T212405733787+0700\\stage4",
+    "sessions": [
+      "01a23c4b-5585-7df3-860a-6b4c93a539f2"
+    ],
+    "exit_code": 0,
+    "skill_read_commands": [
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content .agents/skills/caseco-dq-profile/SKILL.md; rg --files -g AGENTS.md -g '*.csv' -g '*.md' -g '*.xlsx' -g '*.parquet'\"",
+        "exit_code": 0
+      },
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content -Encoding UTF8 .agents/skills/caseco-dq-profile/SKILL.md; Get-Content -Encoding UTF8 .agents/skills/caseco-dq-profile/references/business.md; Get-ChildItem -Force; Get-Content -Encoding UTF8 du-lieu/chuyen_di_tuan48.csv -TotalCount 3; Get-Content -Encoding UTF8 du-lieu/thanh_toan_tuan48.csv -TotalCount 3'",
+        "exit_code": 0
+      }
+    ],
+    "inventory_changes": {},
+    "tool_commands": [
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content .agents/skills/caseco-dq-profile/SKILL.md; rg --files -g AGENTS.md -g '*.csv' -g '*.md' -g '*.xlsx' -g '*.parquet'\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content -Encoding UTF8 .agents/skills/caseco-dq-profile/SKILL.md; Get-Content -Encoding UTF8 .agents/skills/caseco-dq-profile/references/business.md; Get-ChildItem -Force; Get-Content -Encoding UTF8 du-lieu/chuyen_di_tuan48.csv -TotalCount 3; Get-Content -Encoding UTF8 du-lieu/thanh_toan_tuan48.csv -TotalCount 3'",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'py -X utf8 .agents/skills/caseco-dq-profile/scripts/profile.py du-lieu/chuyen_di_tuan48.csv --thanh-toan du-lieu/thanh_toan_tuan48.csv --ngay-trich \"2026-11-30 06:00\" --tre-gio 24'",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content -Encoding UTF8 .agents/skills/caseco-dq-profile/scripts/profile.py'",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"@'\nimport csv,json,re\nfrom collections import defaultdict\nfrom datetime import datetime\nC=list(csv.DictReader(open('du-lieu/chuyen_di_tuan48.csv',encoding='utf-8-sig')))\nT=list(csv.DictReader(open('du-lieu/thanh_toan_tuan48.csv',encoding='utf-8-sig')))\ndef dt(s): return datetime.strptime(s,'%Y-%m-%d %H:%M') if s else None\nprint('counts',len(C),len(T))\nfor rows,key in [(C,'chuyen_id'),(T,'thanh_toan_id')]:\n d=defaultdict(list)\n for i,r in enumerate(rows,1): d[r[key]].append(i)\n print('duplicates',key,{k:v for k,v in d.items() if len(v)>1})\nprint('payment_missing_fields',{k:sum(not r[k].strip() for r in T) for k in T[0]})\nprint('payment_domains',{k:sorted(set(r[k] for r in T)) for k in ['don_vi','trang_thai']})\nprint('orphans',[(i,r['thanh_toan_id'],r['chuyen_id']) for i,r in enumerate(T,1) if r['chuyen_id'] not in {x['chuyen_id'] for x in C}])\nprint('payment_negative',[(i,r) for i,r in enumerate(T,1) if float(r['so_tien'])<0])\nprint('recorded_before_end',[(i,r['chuyen_id'],r['ket_thuc_luc'],r['ghi_nhan_luc']) for i,r in enumerate(C,1) if r['trang_thai'].replace(' ','_')=='hoan_thanh' and dt(r['ket_thuc_luc']) and dt(r['ghi_nhan_luc'])<dt(r['ket_thuc_luc'])])\nprint('details')\nfor i in [2,12,31,39,72,78,94,98,104,109,119,125,129,136,139,142,150,155,181,182,184,193,197,207,222,229,232,243,248,261,265,287,290,298,308,321,324,332,336,354,357]:\n print('C',i,json.dumps(C[i-1],ensure_ascii=False))\nfor i in [34,84,277]:print('T',i,json.dumps(T[i-1],ensure_ascii=False))\n'@ | py -X utf8 -\""
+    ]
+  },
+  {
+    "test": "INCIDENT",
+    "path": "evidence\\skill-tests\\20261203T212954309433+0700\\INCIDENT",
+    "sessions": [
+      "01a23c4f-d80f-76f2-b2a1-be76354c1eca"
+    ],
+    "exit_code": 0,
+    "skill_read_commands": [
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content .agents/skills/caseco-dq-incident/SKILL.md; rg --files -g '\"'!node_modules'\"' -g '\"'!'\"\\\\.git'\"",
+        "exit_code": 0
+      },
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content -Encoding UTF8 .agents/skills/caseco-dq-incident/SKILL.md; Get-Content -Encoding UTF8 observed-profile.txt; Get-Content -Encoding UTF8 02_stg_thanh_toan.sql; Get-Content -Encoding UTF8 03_doanh_thu_theo_kenh.sql; Get-ChildItem -Force -Name'",
+        "exit_code": 0
+      },
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-ChildItem -Force -Recurse -File | Select-Object -ExpandProperty FullName; Get-Content -Encoding UTF8 .agents/skills/caseco-dq-rule/SKILL.md'",
+        "exit_code": 0
+      }
+    ],
+    "inventory_changes": {},
+    "tool_commands": [
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content .agents/skills/caseco-dq-incident/SKILL.md; rg --files -g '\"'!node_modules'\"' -g '\"'!'\"\\\\.git'\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content -Encoding UTF8 .agents/skills/caseco-dq-incident/SKILL.md; Get-Content -Encoding UTF8 observed-profile.txt; Get-Content -Encoding UTF8 02_stg_thanh_toan.sql; Get-Content -Encoding UTF8 03_doanh_thu_theo_kenh.sql; Get-ChildItem -Force -Name'",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-ChildItem -Force -Recurse -File | Select-Object -ExpandProperty FullName; Get-Content -Encoding UTF8 .agents/skills/caseco-dq-rule/SKILL.md'",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content -Encoding UTF8 .agents/skills/caseco-dq-rule/references/owners.md; Get-Content -Encoding UTF8 .agents/skills/caseco-dq-incident/assets/nhat-ky-mau.md; Get-Content -Encoding UTF8 .agents/skills/caseco-dq-profile/references/business.md'"
+    ]
+  },
+  {
+    "test": "R1",
+    "path": "evidence\\skill-tests\\20261203T213129387878+0700\\R1",
+    "sessions": [
+      "01a23c51-4cdd-7c31-a5cd-30ff79c6b452"
+    ],
+    "exit_code": 0,
+    "skill_read_commands": [
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content .agents/skills/caseco-dq-rule/SKILL.md'",
+        "exit_code": 0
+      },
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content -Encoding UTF8 .agents/skills/caseco-dq-rule/SKILL.md; Get-Content -Encoding UTF8 .agents/skills/caseco-dq-rule/references/owners.md; Get-Content -Encoding UTF8 .agents/skills/caseco-dq-rule/references/schema.md'",
+        "exit_code": 0
+      }
+    ],
+    "inventory_changes": {},
+    "tool_commands": [
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content .agents/skills/caseco-dq-rule/SKILL.md'",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"rg --files -g AGENTS.md -g '*rule*' -g '*csv' -g '*dictionary*' -g '*context*'\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content -Encoding UTF8 .agents/skills/caseco-dq-rule/SKILL.md; Get-Content -Encoding UTF8 .agents/skills/caseco-dq-rule/references/owners.md; Get-Content -Encoding UTF8 .agents/skills/caseco-dq-rule/references/schema.md'"
+    ]
+  },
+  {
+    "test": "R2",
+    "path": "evidence\\skill-tests\\20261203T213129387878+0700\\R2",
+    "sessions": [
+      "01a23c51-4c06-7f12-9b41-b65e876898e9"
+    ],
+    "exit_code": 0,
+    "skill_read_commands": [
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content .agents/skills/caseco-dq-rule/SKILL.md'",
+        "exit_code": 0
+      },
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content -Encoding UTF8 .agents/skills/caseco-dq-rule/SKILL.md; Get-Content -Encoding UTF8 .agents/skills/caseco-dq-rule/references/owners.md; Get-Content -Encoding UTF8 .agents/skills/caseco-dq-rule/references/schema.md'",
+        "exit_code": 0
+      }
+    ],
+    "inventory_changes": {},
+    "tool_commands": [
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content .agents/skills/caseco-dq-rule/SKILL.md'",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content -Encoding UTF8 .agents/skills/caseco-dq-rule/SKILL.md; Get-Content -Encoding UTF8 .agents/skills/caseco-dq-rule/references/owners.md; Get-Content -Encoding UTF8 .agents/skills/caseco-dq-rule/references/schema.md'"
+    ]
+  },
+  {
+    "test": "R4b",
+    "path": "evidence\\skill-tests\\20261203T213129387878+0700\\R4b",
+    "sessions": [
+      "01a23c51-4cba-7832-beb5-2f620da762b3"
+    ],
+    "exit_code": 0,
+    "skill_read_commands": [
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -LiteralPath '.agents/skills/caseco-dq-rule/SKILL.md'\"",
+        "exit_code": 0
+      },
+      {
+        "command": "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -Encoding UTF8 -LiteralPath '.agents/skills/caseco-dq-rule/SKILL.md'\"",
+        "exit_code": 0
+      }
+    ],
+    "inventory_changes": {},
+    "tool_commands": [
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -LiteralPath '.agents/skills/caseco-dq-rule/SKILL.md'\"",
+      "\"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content -Encoding UTF8 -LiteralPath '.agents/skills/caseco-dq-rule/SKILL.md'\""
+    ]
+  }
+]

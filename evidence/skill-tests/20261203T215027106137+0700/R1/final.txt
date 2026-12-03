@@ -1,0 +1,33 @@
+**Đề xuất bắt nhóm giá thấp bất thường:** `gia_cuoc_vnd < 5.000`, giúp phát hiện giá **47 VND**. Chưa có biểu giá đối chiếu nên đây là **nghi vấn cần xác minh**, chưa kết luận sai tiền.
+
+*Bản nháp AI do Codex soạn; học viên chưa duyệt.*
+
+| Trường | Quy tắc |
+|---|---|
+| Rule ID | DQ-R01 |
+| Chiều | Hợp lệ |
+| CDE | `chuyen_di.gia_cuoc_vnd` |
+| Phạm vi đề xuất | Chuyến `hoan_thanh` trong ngày trước mốc trích, không có mã khuyến mãi |
+| Điều kiện phát hiện | Giá cước dưới **5.000 VND**, kể cả giá 0 |
+| Ngưỡng chấp nhận đề xuất | **0 dòng nghi vấn/ngày** |
+| Chu kỳ đề xuất | Hằng ngày, lúc 06:00 |
+| Owner | Trưởng khối Vận hành — theo mapping catalog, chờ xác nhận áp dụng Day 04 |
+| Khi trượt | Cảnh báo Steward dữ liệu chuyến đi để đối chiếu giá và đơn vị tiền; mức sự cố và SLA chờ nghiệp vụ quyết định |
+| Quyết định được bảo vệ | Sử dụng giá cước trong báo cáo doanh thu và đối soát |
+| Phê duyệt | **ĐỀ XUẤT, chưa duyệt**; chưa áp dụng chặn pipeline |
+
+```sql
+-- DQ-R01 | Hợp lệ | chuyen_di.gia_cuoc_vnd
+SELECT COUNT(*) AS so_dong_nghi_van
+FROM chuyen_di
+WHERE trang_thai = 'hoan_thanh'
+  AND date(ket_thuc_luc) = date(:ngay_trich, '-1 day')
+  AND NULLIF(TRIM(ma_khuyen_mai), '') IS NULL
+  AND gia_cuoc_vnd < 5000;
+```
+
+SQL trả số dòng nghi vấn. Nếu cần tỷ lệ, chia số này cho tổng dòng cùng phạm vi có `gia_cuoc_vnd` khác `NULL`; mẫu số bằng 0 thì ghi “không có dữ liệu”. Giá `NULL` cần quy tắc **Đầy đủ** riêng. Chuyến hủy và chuyến có mã khuyến mãi được kiểm tra riêng, không mặc định là hợp lệ.
+
+Mức 5.000 VND lấy từ [ví dụ tham chiếu](.agents/skills/caseco-dq-rule/references/vi-du.md), **không phải giá sàn đã duyệt**; Owner theo [mapping vai trò](.agents/skills/caseco-dq-rule/references/owners.md).
+
+Nhóm xác nhận phạm vi này dùng để bảo vệ báo cáo doanh thu và đối soát, hay một quyết định khác?

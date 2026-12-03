@@ -1,0 +1,1 @@
+Viết quy tắc cho cột ma_khuyen_mai

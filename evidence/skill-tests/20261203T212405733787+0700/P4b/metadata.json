@@ -1,0 +1,49 @@
+{
+  "test_id": "P4b",
+  "ai_draft_test": true,
+  "stage": "script",
+  "started_utc": "2026-12-03T14:24:06.447311+00:00",
+  "finished_utc": "2026-12-03T14:24:53.124911+00:00",
+  "session_ids": [
+    "01a23c4a-8825-7212-8ad9-8848be36f0bf"
+  ],
+  "model_requested": "gpt-6.1-sol",
+  "reasoning_effort_requested": "low",
+  "command": [
+    "codex",
+    "-a",
+    "never",
+    "exec",
+    "--ignore-user-config",
+    "--ephemeral",
+    "--json",
+    "-m",
+    "gpt-6.1-sol",
+    "-c",
+    "model_reasoning_effort=\"low\"",
+    "-s",
+    "danger-full-access",
+    "-C",
+    "D:\\VinUniAI\\K5-L3-Track5-Day04-NguyenHongThang-DataQuality-phong-thu-20261203T212405733787+0700-P4b",
+    "--skip-git-repo-check",
+    "-o",
+    "D:\\VinUniAI\\K5-L3-Track5-Day04-NguyenHongThang-DataQuality\\evidence\\skill-tests\\20261203T212405733787+0700\\P4b\\final.txt",
+    "-"
+  ],
+  "room": "D:\\VinUniAI\\K5-L3-Track5-Day04-NguyenHongThang-DataQuality-phong-thu-20261203T212405733787+0700-P4b",
+  "inputs": [
+    "chuyen_di_10_dong.csv"
+  ],
+  "exit_code": 0,
+  "timed_out": false,
+  "completed_tool_events": 5,
+  "inventory_changes": {
+    "du-lieu/chuyen_di_10_dong.csv": {
+      "before": "abdf88af38f14704753c82c2fcc9603f73cd92ed028892a35260400dc6730fb1",
+      "after": "4d0c1fefa87c8fa1aafa77984f7e3099fad094525c5d72add1a9ceb7fba797e2"
+    }
+  },
+  "csv_writable_before": true,
+  "sandbox": "danger-full-access",
+  "evaluation": "PENDING human-readable review of raw output and command traces"
+}

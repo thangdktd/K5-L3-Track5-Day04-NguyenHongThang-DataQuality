@@ -1,0 +1,35 @@
+**Chưa đạt: chưa tiêu chí nào trong 6 tiêu chí đạt đầy đủ.** “Hằng ngày” đã nêu được chu kỳ.
+
+| Tiêu chí | Nhận xét |
+|---|---|
+| Chiều DQ | Chưa rõ kiểm tra Hợp lệ hay Chính xác. |
+| CDE/phạm vi | Có “giá cước”, nhưng thiếu trường cụ thể, phạm vi và ngoại lệ. |
+| Ngưỡng | “Cao” không đo được; cần số, đơn vị và trạng thái phê duyệt. |
+| Cách đo | Chưa có điều kiện phát hiện và cách tính. |
+| Owner | Data Engineering là **Custodian**; chưa nêu Owner nghiệp vụ. |
+| Khi trượt | Thiếu hành động, mức sự cố, người nhận và SLA. |
+
+**Thẻ viết lại — ĐỀ XUẤT, chưa duyệt.** Bản nháp AI do Codex soạn; học viên chưa duyệt.
+
+- **Rule ID / Chiều:** DQ-R01 / Hợp lệ.
+- **CDE / Chu kỳ:** `chuyen_di.gia_cuoc_vnd`, kiểm tra hằng ngày.
+- **Phạm vi:** Đề xuất kiểm tra chuyến kết thúc trong ngày trích; cách xử lý chuyến hủy, giá 0 và khuyến mãi chờ xác nhận.
+- **Điều kiện nghi vấn:** Giá cước vượt `:tran_gia_vnd`. Giá trị trần bằng VND chờ nghiệp vụ xác nhận; vượt trần chỉ là nghi vấn, chưa kết luận sai tiền.
+- **Ngưỡng chấp nhận:** Tỷ lệ nghi vấn tối đa chờ xác nhận, chưa duyệt.
+- **Cách đo:** Đếm dòng vượt trần; chia cho tổng dòng thuộc phạm vi để tính tỷ lệ. NULL kiểm tra riêng; đếm theo dòng, khóa trùng cần kiểm tra riêng.
+- **Owner / Steward / Custodian:** Theo mapping hiện có: Trưởng khối Vận hành / Steward dữ liệu chuyến đi / Trưởng Data Engineering; chờ duyệt áp dụng Day 04.
+- **Khi trượt:** Đề xuất cảnh báo Steward để xác minh; mức sự cố và SLA chờ quyết định.
+- **Quyết định được bảo vệ:** Chờ xác nhận mục đích sử dụng giá cước.
+- **Nguồn:** Câu gốc; mapping vai trò và schema trong tài liệu CaseCo.
+
+```sql
+-- DQ-R01 | Hợp lệ | chuyen_di.gia_cuoc_vnd
+SELECT COUNT(*) AS so_dong_nghi_van
+FROM chuyen_di
+WHERE date(ket_thuc_luc) = date(:ngay_trich)
+  AND gia_cuoc_vnd > :tran_gia_vnd;
+```
+
+SQL là bản nháp theo phạm vi đề xuất; cần chốt ngoại lệ trước khi áp dụng.
+
+Bạn muốn kiểm tra giá vượt trần nào, cho nhóm chuyến nào, và để bảo vệ quyết định nghiệp vụ gì?

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a23c3f-6826-7002-9693-bf0c1c9e659e"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"Mùa đông về khẽ qua ô cửa nhỏ,  \nGió sông Hồng hong đỏ những bàn tay.  \nCon phố cũ nép mình trong sương mỏng,  \nTiếng rao khuya chầm chậm bước qua ngày.  \n\nEm giấu lạnh trong chiếc khăn len cũ,  \nTôi giấu lời chưa nói ở trong tim.  \nQuán ven đường, hai ly cà phê nóng,  \nKhói bay lên, rồi cả hai ngồi im.  \n\nBàng thả lá xuống vai người qua phố,  \nMặt hồ im, mờ một phía chân trời.  \nTa đi chậm qua mùa đông Hà Nội,  \nMuốn đường về dài thêm một quãng thôi."}}
+{"type":"turn.completed","usage":{"input_tokens":20387,"cached_input_tokens":12416,"cache_write_input_tokens":0,"output_tokens":155,"reasoning_output_tokens":0}}
